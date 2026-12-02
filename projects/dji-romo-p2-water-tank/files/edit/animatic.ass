@@ -1,0 +1,18 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 960
+PlayResY: 540
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,30,&H00F4F5F0,&H00F4F5F0,&H75302921,&H95302921,-1,0,0,0,100,100,0,0,1,1,1,1,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:03.12,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}净，自有章法
+Dialogue: 0,0:00:03.80,0:00:07.76,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}123° 外摆，贴边而行
+Dialogue: 0,0:00:08.35,0:00:11.68,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}看清颗粒，收拢入尘
+Dialogue: 0,0:00:12.15,0:00:13.63,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}自动回仓
+Dialogue: 0,0:00:13.75,0:00:14.97,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}四路冲洗 · 结构示意
+Dialogue: 0,0:00:15.20,0:00:16.44,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}给边角，一次净扫
+Dialogue: 0,0:00:16.50,0:00:17.97,Main,,0,0,0,,{\move(69,473,69,468,0,180)\fad(85,85)}DJI ROMO P2   探索水箱版

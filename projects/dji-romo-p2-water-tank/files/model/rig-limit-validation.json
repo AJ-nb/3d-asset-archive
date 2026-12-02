@@ -1,0 +1,980 @@
+{
+  "pass": true,
+  "scope": "The nine bounded pose channels and two continuous channels on the two named rigs, plus the three normalized RobotRoot properties. Raw RNA values may exceed the interval; mechanical entities are saturated independently.",
+  "range_basis": "Authoring travels only. Tray rises 12 mm and translates 375 mm in this exploded view to clear the modeled front landing. The DJI water-tank maintenance guide describes inspection and wiping of the washboard; whole-tray removal is not specified. No hardware travel or clearance was measured.",
+  "care_guide": "https://support.dji.com/help/content?customId=01700043697&lang=en&paperDocType=ARTICLE&re=DK&spaceId=17",
+  "illustrated_parts_p8": "https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=8",
+  "individual_ranges": {
+    "Mop_Sweep": {
+      "pass": true,
+      "input_channel": "rotation_euler.z",
+      "entity": "RF_MopSwingPivot",
+      "input_range": [
+        0,
+        2.1467549799530254
+      ],
+      "unit": "radians",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.7513642,
+          "abs_error": 1.2e-08
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 2.146755,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 2.146755,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 2.146755,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    "Climbing_Feet": {
+      "pass": true,
+      "input_channel": "rotation_euler.x",
+      "entity": "RF_MechanicalFoot_R",
+      "input_range": [
+        0,
+        0.7
+      ],
+      "unit": "radians",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": -0.245,
+          "abs_error": 5e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": -0.7,
+          "abs_error": 1.2e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": -0.7,
+          "abs_error": 1.2e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": -0.7,
+          "abs_error": 1.2e-08
+        }
+      ]
+    },
+    "Edge_Brush_Slide": {
+      "pass": true,
+      "input_channel": "location.x",
+      "entity": "RF_SideBrushMount_R",
+      "input_range": [
+        0,
+        0.012
+      ],
+      "unit": "metres",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.109,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.109,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.109,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.1132,
+          "abs_error": 4e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 0.121,
+          "abs_error": 2e-09
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 0.121,
+          "abs_error": 2e-09
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 0.121,
+          "abs_error": 2e-09
+        }
+      ]
+    },
+    "Service_Cover": {
+      "pass": true,
+      "input_channel": "rotation_euler.x",
+      "entity": "ST_FrontServiceCover",
+      "input_range": [
+        0,
+        0.8
+      ],
+      "unit": "radians",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.28,
+          "abs_error": 1e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 0.8,
+          "abs_error": 1.2e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 0.8,
+          "abs_error": 1.2e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 0.8,
+          "abs_error": 1.2e-08
+        }
+      ]
+    },
+    "Clean_Tank_Lift": {
+      "pass": true,
+      "input_channel": "location.z",
+      "entity": "ST_TankClean_Lift",
+      "input_range": [
+        0,
+        0.08
+      ],
+      "unit": "metres",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.273,
+          "abs_error": 3e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 0.325,
+          "abs_error": 1.7e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 0.325,
+          "abs_error": 1.7e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 0.325,
+          "abs_error": 1.7e-08
+        }
+      ]
+    },
+    "Clean_Tank_Handle": {
+      "pass": true,
+      "input_channel": "rotation_euler.x",
+      "entity": "ST_TankClean_Handle",
+      "input_range": [
+        0,
+        1.08
+      ],
+      "unit": "radians",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": -0.378,
+          "abs_error": 9e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": -1.08,
+          "abs_error": 4.3e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": -1.08,
+          "abs_error": 4.3e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": -1.08,
+          "abs_error": 4.3e-08
+        }
+      ]
+    },
+    "Dirty_Tank_Lift": {
+      "pass": true,
+      "input_channel": "location.z",
+      "entity": "ST_TankDirty_Lift",
+      "input_range": [
+        0,
+        0.055
+      ],
+      "unit": "metres",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.245,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.26425,
+          "abs_error": 5e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 0.3,
+          "abs_error": 2.3e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 0.3,
+          "abs_error": 2.3e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 0.3,
+          "abs_error": 2.3e-08
+        }
+      ]
+    },
+    "Dirty_Tank_Handle": {
+      "pass": true,
+      "input_channel": "rotation_euler.x",
+      "entity": "ST_TankDirty_Handle",
+      "input_range": [
+        0,
+        0.9
+      ],
+      "unit": "radians",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": 0.0,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": -0.315,
+          "abs_error": 2e-09
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": -0.9,
+          "abs_error": 2.4e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": -0.9,
+          "abs_error": 2.4e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": -0.9,
+          "abs_error": 2.4e-08
+        }
+      ]
+    },
+    "Wash_Tray_Slide": {
+      "pass": true,
+      "input_channel": "location.y",
+      "entity": "ST_WashTray_Remove",
+      "input_range": [
+        0,
+        0.375
+      ],
+      "unit": "metres",
+      "local_transform_constraint": true,
+      "observations": [
+        {
+          "normalized_input": -100,
+          "driven_value": -0.063,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": -0.01,
+          "driven_value": -0.063,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0,
+          "driven_value": -0.063,
+          "abs_error": 0.0
+        },
+        {
+          "normalized_input": 0.35,
+          "driven_value": 0.0642866,
+          "abs_error": 1e-08
+        },
+        {
+          "normalized_input": 1,
+          "driven_value": 0.312,
+          "abs_error": 2.2e-08
+        },
+        {
+          "normalized_input": 1.01,
+          "driven_value": 0.312,
+          "abs_error": 2.2e-08
+        },
+        {
+          "normalized_input": 100,
+          "driven_value": 0.312,
+          "abs_error": 2.2e-08
+        }
+      ]
+    }
+  },
+  "combined_world_matrix_max_element_errors": {
+    "all_low": 0.0,
+    "all_high": 0.0,
+    "mixed": 0.0,
+    "root_-8_bone_0": 0.0,
+    "root_11_bone_0": 0.0,
+    "root_-5_bone_0.5": 4.656612873077393e-10,
+    "root_0.4_bone_-12": 0.0,
+    "root_0.67_bone_0.9": 0.0,
+    "root_-6_bone_18": 0.0,
+    "script_injected_off_axis_and_scale": 0.0
+  },
+  "unbounded_continuous_rotation": {
+    "Wheels_Drive": [
+      {
+        "input_rad": -31.41592653589793,
+        "output_rad": 31.415925979614258,
+        "absolute_error_rad": 5.562836733474796e-07
+      },
+      {
+        "input_rad": 0.42,
+        "output_rad": -0.41999998688697815,
+        "absolute_error_rad": 1.3113021835042815e-08
+      },
+      {
+        "input_rad": 75.39822368615503,
+        "output_rad": -75.39822387695312,
+        "absolute_error_rad": 1.9079809021604888e-07
+      }
+    ],
+    "Brush_Spin": [
+      {
+        "input_rad": -31.41592653589793,
+        "output_rad": 47.1238899230957,
+        "absolute_error_rad": 1.1924880993774423e-07
+      },
+      {
+        "input_rad": 0.42,
+        "output_rad": -0.6299999952316284,
+        "absolute_error_rad": 4.768371586472142e-09
+      },
+      {
+        "input_rad": 75.39822368615503,
+        "output_rad": -113.09733581542969,
+        "absolute_error_rad": 2.861971353240733e-07
+      }
+    ]
+  },
+  "mesh_landmark_directions": {
+    "Clean_handle_grip": {
+      "rise_mm": 39.5468,
+      "height_above_hinge_at_stop_mm": 44.2856,
+      "pass": true
+    },
+    "Dirty_handle_grip": {
+      "rise_mm": 35.6198,
+      "height_above_hinge_at_stop_mm": 40.21,
+      "pass": true
+    },
+    "Service_Cover": {
+      "travel_xyz_mm": [
+        0.0,
+        91.3021,
+        58.0504
+      ],
+      "pass": true
+    },
+    "Wash_Tray_Slide": {
+      "travel_xyz_mm": [
+        0.0,
+        375.0,
+        12.0
+      ],
+      "pass": true
+    },
+    "Clean_Tank_Lift": {
+      "travel_xyz_mm": [
+        0.0,
+        0.0,
+        80.0
+      ],
+      "pass": true
+    },
+    "Dirty_Tank_Lift": {
+      "travel_xyz_mm": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "pass": true
+    }
+  },
+  "wash_tray_exploded_round_trip": {
+    "pass": true,
+    "moving_surfaces": 21,
+    "fixed_station_surfaces": 170,
+    "outbound_samples": 43,
+    "return_samples": 43,
+    "comparison": "BVH polygon-surface intersections against all station display surfaces and same-input return world position; sampled, not continuous collision or physical tolerancing.",
+    "sweep_free_of_surface_intersection_after_initial_lift": true,
+    "all_samples_free_of_surface_intersection_including_seated_pose": true,
+    "fully_extracted_rear_edge_to_station_foremost_edge_mm": 9.0,
+    "raised_group_lowest_to_landing_highest_mm": 2.1605,
+    "max_return_path_difference_mm": 0.0,
+    "outbound_surface_observations": [
+      {
+        "input_mm": 0,
+        "forward_mm": 0.0,
+        "above_seat_mm": 0.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 0.25,
+        "forward_mm": 0.0,
+        "above_seat_mm": 0.06076,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 0.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 0.23611,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 1,
+        "forward_mm": 0.0,
+        "above_seat_mm": 0.88889,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 1.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 1.875,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 2,
+        "forward_mm": 0.0,
+        "above_seat_mm": 3.11111,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 2.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 4.51389,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 3,
+        "forward_mm": 0.0,
+        "above_seat_mm": 6.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 3.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 7.48611,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 4,
+        "forward_mm": 0.0,
+        "above_seat_mm": 8.88889,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 4.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 10.125,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 11.11111,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 5.5,
+        "forward_mm": 0.0,
+        "above_seat_mm": 11.76389,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 6,
+        "forward_mm": 0.0,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 7,
+        "forward_mm": 1.01626,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 8,
+        "forward_mm": 2.03253,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 12,
+        "forward_mm": 6.09756,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 18,
+        "forward_mm": 12.19512,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 25,
+        "forward_mm": 19.30895,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 40,
+        "forward_mm": 34.55284,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 55,
+        "forward_mm": 49.79675,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 65,
+        "forward_mm": 59.95935,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 80,
+        "forward_mm": 75.20325,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 95,
+        "forward_mm": 90.44716,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 110,
+        "forward_mm": 105.69106,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 125,
+        "forward_mm": 120.93496,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 140,
+        "forward_mm": 136.17887,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 155,
+        "forward_mm": 151.42277,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 170,
+        "forward_mm": 166.66667,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 185,
+        "forward_mm": 181.91057,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 200,
+        "forward_mm": 197.15446,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 215,
+        "forward_mm": 212.39838,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 230,
+        "forward_mm": 227.64227,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 245,
+        "forward_mm": 242.88619,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 260,
+        "forward_mm": 258.13007,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 275,
+        "forward_mm": 273.37396,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 290,
+        "forward_mm": 288.61788,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 305,
+        "forward_mm": 303.8618,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 320,
+        "forward_mm": 319.10568,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 335,
+        "forward_mm": 334.3496,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 350,
+        "forward_mm": 349.59349,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 365,
+        "forward_mm": 364.83738,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      },
+      {
+        "input_mm": 375,
+        "forward_mm": 374.99997,
+        "above_seat_mm": 12.0,
+        "surface_contacts": []
+      }
+    ]
+  },
+  "previous_native_clip_comparison": {
+    "pass": true,
+    "frames": 121,
+    "entities_per_frame": 488,
+    "neutral_outer_envelope_max_error_mm": {
+      "RobotRoot": 0.0,
+      "StationRoot": 0.0
+    },
+    "internal_fit_changes": [
+      "ST_Plinth \u2022 wheel ramp",
+      "ST_Plinth \u2022 recessed foot",
+      "ST_Plinth \u2022 lower boundary"
+    ],
+    "neutral_pose_max_world_matrix_element_difference": 0,
+    "max_world_matrix_element_difference": 1.7639156579971313,
+    "permitted_changed_subtrees": [
+      "ST_TankClean_Handle",
+      "ST_TankDirty_Handle",
+      "ST_WashTray_Remove"
+    ],
+    "unexpected_changed_nodes": [],
+    "changed_nodes": {
+      "ST_TankDirty_Handle": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.566653847694397
+      },
+      "ST_Dirty carry handle": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.566653847694397
+      },
+      "ST_Dirty handle pin -1": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.566653847694397
+      },
+      "ST_Dirty handle pin 1": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.566653847694397
+      },
+      "ST_TankClean_Handle": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.7639156579971313
+      },
+      "ST_Clean carry handle": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.7639156579971313
+      },
+      "ST_Clean handle pin -1": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.7639156579971313
+      },
+      "ST_Clean handle pin 1": {
+        "first": 32,
+        "last": 120,
+        "peak_world_matrix_difference": 1.7639156579971313
+      },
+      "ST_WashTray_Remove": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Wash tray recessed collector": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999688565731
+      },
+      "ST_Scalloped twin wash plate with branched gutters": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Waste suction manifold": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Waste suction \u2022 16 mm opening": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Waste suction polished rim": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Dual banks of tapered wash nubs -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Collector fittings -1 12": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Collector fittings -1 23": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Low channel separator -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Jet housing -1 -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Jet nozzle -1 -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Jet housing -1 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Jet nozzle -1 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Dual banks of tapered wash nubs 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Collector fittings 1 12": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Collector fittings 1 23": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Low channel separator 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Jet housing 1 -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Jet nozzle 1 -1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      },
+      "ST_Jet housing 1 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999651312828
+      },
+      "ST_Jet nozzle 1 1": {
+        "first": 52,
+        "last": 120,
+        "peak_world_matrix_difference": 0.3099999576807022
+      }
+    }
+  }
+}

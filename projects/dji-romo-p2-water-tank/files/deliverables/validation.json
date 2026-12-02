@@ -1,0 +1,64 @@
+{
+  "encoder": "nvenc",
+  "sources": [
+    "wide",
+    "vertical"
+  ],
+  "exports": [
+    {
+      "file": "ROMO-P2-wide-clean.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz"
+    },
+    {
+      "file": "ROMO-P2-wide.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz"
+    },
+    {
+      "file": "ROMO-P2-vertical.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1080,
+        1920
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz"
+    },
+    {
+      "file": "ROMO-P2-vertical-clean.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1080,
+        1920
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz"
+    },
+    {
+      "file": "ROMO-P2-feature-6s.mp4",
+      "frames": 144,
+      "seconds": 6.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz"
+    }
+  ]
+}

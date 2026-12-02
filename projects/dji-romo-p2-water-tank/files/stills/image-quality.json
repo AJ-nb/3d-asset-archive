@@ -1,0 +1,331 @@
+{
+  "renderer": "Cycles; AgX Medium High Contrast; OptiX on NVIDIA GeForce RTX 5070",
+  "model_sources_sha256": {
+    "robot.py": "56a454a020d98611ef4ff81bb5f8234326ee23536cc5ecb338944c0fec5cb02c",
+    "station.py": "babcb05dcc75b878a0fcb21c2e8d0b11a0a7bfa4c06baa1b80ee585c05db1091"
+  },
+  "stills": {
+    "01-Hero": {
+      "size_px": [
+        2400,
+        1500
+      ],
+      "mode": "RGB",
+      "bytes": 3344246,
+      "all_rgb_250_or_above_fraction": 0.001434,
+      "any_rgb_255_fraction": 0.001161,
+      "max_channel_99_9_percentile": 255.0
+    },
+    "02-Hero-portrait": {
+      "size_px": [
+        1440,
+        1800
+      ],
+      "mode": "RGB",
+      "bytes": 2387642,
+      "all_rgb_250_or_above_fraction": 0.00308,
+      "any_rgb_255_fraction": 0.002655,
+      "max_channel_99_9_percentile": 255.0
+    },
+    "03-Docked-reference": {
+      "size_px": [
+        1800,
+        1350
+      ],
+      "mode": "RGB",
+      "bytes": 2234245,
+      "all_rgb_250_or_above_fraction": 0.000102,
+      "any_rgb_255_fraction": 5.3e-05,
+      "max_channel_99_9_percentile": 242.0
+    },
+    "04-Arm-and-rollers": {
+      "size_px": [
+        1900,
+        1450
+      ],
+      "mode": "RGB",
+      "bytes": 2610784,
+      "all_rgb_250_or_above_fraction": 2.4e-05,
+      "any_rgb_255_fraction": 2.3e-05,
+      "max_channel_99_9_percentile": 242.0
+    },
+    "05-Optical-window": {
+      "size_px": [
+        1850,
+        1120
+      ],
+      "mode": "RGB",
+      "bytes": 1943338,
+      "all_rgb_250_or_above_fraction": 0.0,
+      "any_rgb_255_fraction": 0.0,
+      "max_channel_99_9_percentile": 232.0
+    },
+    "08-Wash-deck": {
+      "size_px": [
+        1650,
+        1050
+      ],
+      "mode": "RGB",
+      "bytes": 1469814,
+      "all_rgb_250_or_above_fraction": 0.0,
+      "any_rgb_255_fraction": 0.0,
+      "max_channel_99_9_percentile": 224.0
+    },
+    "06-Pair-transparent": {
+      "size_px": [
+        1900,
+        1450
+      ],
+      "mode": "RGBA",
+      "bytes": 2154809,
+      "alpha_box_over_15": [
+        227,
+        115,
+        1744,
+        1306
+      ],
+      "frame_margins_px": [
+        227,
+        115,
+        156,
+        144
+      ],
+      "alpha_zero_fraction": 0.595372,
+      "alpha_partial_fraction": 0.046496,
+      "all_rgb_250_or_above_fraction": 0.004482,
+      "any_rgb_255_fraction": 0.003727,
+      "max_channel_99_9_percentile": 255.0
+    }
+  },
+  "openexr": {
+    "size_px": [
+      1408,
+      880
+    ],
+    "version": 1026,
+    "storage": [
+      "float16",
+      "float32"
+    ],
+    "bytes": 64526595,
+    "groups": [
+      "Combined",
+      "Depth",
+      "Diffuse Color",
+      "Diffuse Direct",
+      "Diffuse Indirect",
+      "Glossy Color",
+      "Glossy Direct",
+      "Glossy Indirect",
+      "Noisy Image",
+      "Normal",
+      "Transmission Color",
+      "Transmission Direct",
+      "Transmission Indirect"
+    ],
+    "channels": [
+      "ViewLayer.Combined.A",
+      "ViewLayer.Combined.B",
+      "ViewLayer.Combined.G",
+      "ViewLayer.Combined.R",
+      "ViewLayer.Depth.Z",
+      "ViewLayer.Diffuse Color.B",
+      "ViewLayer.Diffuse Color.G",
+      "ViewLayer.Diffuse Color.R",
+      "ViewLayer.Diffuse Direct.B",
+      "ViewLayer.Diffuse Direct.G",
+      "ViewLayer.Diffuse Direct.R",
+      "ViewLayer.Diffuse Indirect.B",
+      "ViewLayer.Diffuse Indirect.G",
+      "ViewLayer.Diffuse Indirect.R",
+      "ViewLayer.Glossy Color.B",
+      "ViewLayer.Glossy Color.G",
+      "ViewLayer.Glossy Color.R",
+      "ViewLayer.Glossy Direct.B",
+      "ViewLayer.Glossy Direct.G",
+      "ViewLayer.Glossy Direct.R",
+      "ViewLayer.Glossy Indirect.B",
+      "ViewLayer.Glossy Indirect.G",
+      "ViewLayer.Glossy Indirect.R",
+      "ViewLayer.Noisy Image.A",
+      "ViewLayer.Noisy Image.B",
+      "ViewLayer.Noisy Image.G",
+      "ViewLayer.Noisy Image.R",
+      "ViewLayer.Normal.X",
+      "ViewLayer.Normal.Y",
+      "ViewLayer.Normal.Z",
+      "ViewLayer.Transmission Color.B",
+      "ViewLayer.Transmission Color.G",
+      "ViewLayer.Transmission Color.R",
+      "ViewLayer.Transmission Direct.B",
+      "ViewLayer.Transmission Direct.G",
+      "ViewLayer.Transmission Direct.R",
+      "ViewLayer.Transmission Indirect.B",
+      "ViewLayer.Transmission Indirect.G",
+      "ViewLayer.Transmission Indirect.R"
+    ],
+    "pixel_decode": {
+      "library": "OpenEXR 3.5.5",
+      "all_samples_finite": true,
+      "min_max": {
+        "ViewLayer.Combined.A": [
+          1.0,
+          1.0
+        ],
+        "ViewLayer.Combined.B": [
+          0.005802154541015625,
+          23.953125
+        ],
+        "ViewLayer.Combined.G": [
+          0.007266998291015625,
+          22.984375
+        ],
+        "ViewLayer.Combined.R": [
+          0.00824737548828125,
+          19.015625
+        ],
+        "ViewLayer.Depth.Z": [
+          1.164675235748291,
+          2.950794219970703
+        ],
+        "ViewLayer.Diffuse Color.B": [
+          0.01166534423828125,
+          0.92041015625
+        ],
+        "ViewLayer.Diffuse Color.G": [
+          0.009552001953125,
+          0.8837890625
+        ],
+        "ViewLayer.Diffuse Color.R": [
+          0.00763702392578125,
+          0.86669921875
+        ],
+        "ViewLayer.Diffuse Direct.B": [
+          0.0,
+          19.40625
+        ],
+        "ViewLayer.Diffuse Direct.G": [
+          0.0,
+          17.46875
+        ],
+        "ViewLayer.Diffuse Direct.R": [
+          0.0,
+          13.609375
+        ],
+        "ViewLayer.Diffuse Indirect.B": [
+          0.0,
+          19.78125
+        ],
+        "ViewLayer.Diffuse Indirect.G": [
+          0.0,
+          16.34375
+        ],
+        "ViewLayer.Diffuse Indirect.R": [
+          0.0,
+          18.0
+        ],
+        "ViewLayer.Glossy Color.B": [
+          0.03314208984375,
+          0.7880859375
+        ],
+        "ViewLayer.Glossy Color.G": [
+          0.03314208984375,
+          0.787109375
+        ],
+        "ViewLayer.Glossy Color.R": [
+          0.03314208984375,
+          0.78466796875
+        ],
+        "ViewLayer.Glossy Direct.B": [
+          0.0,
+          243.625
+        ],
+        "ViewLayer.Glossy Direct.G": [
+          0.0,
+          233.0
+        ],
+        "ViewLayer.Glossy Direct.R": [
+          0.0,
+          198.625
+        ],
+        "ViewLayer.Glossy Indirect.B": [
+          0.0,
+          34.53125
+        ],
+        "ViewLayer.Glossy Indirect.G": [
+          0.0,
+          29.421875
+        ],
+        "ViewLayer.Glossy Indirect.R": [
+          0.0,
+          24.8125
+        ],
+        "ViewLayer.Noisy Image.A": [
+          1.0,
+          1.0
+        ],
+        "ViewLayer.Noisy Image.B": [
+          0.0,
+          39.0
+        ],
+        "ViewLayer.Noisy Image.G": [
+          0.0,
+          37.03125
+        ],
+        "ViewLayer.Noisy Image.R": [
+          0.0,
+          31.125
+        ],
+        "ViewLayer.Normal.X": [
+          -1.0,
+          0.84423828125
+        ],
+        "ViewLayer.Normal.Y": [
+          -0.40553826093673706,
+          1.0
+        ],
+        "ViewLayer.Normal.Z": [
+          -0.8114368915557861,
+          1.0
+        ],
+        "ViewLayer.Transmission Color.B": [
+          0.0,
+          0.86572265625
+        ],
+        "ViewLayer.Transmission Color.G": [
+          0.0,
+          0.8427734375
+        ],
+        "ViewLayer.Transmission Color.R": [
+          0.0,
+          0.79443359375
+        ],
+        "ViewLayer.Transmission Direct.B": [
+          -6.127357482910156e-05,
+          62.15625
+        ],
+        "ViewLayer.Transmission Direct.G": [
+          -6.139278411865234e-05,
+          59.0625
+        ],
+        "ViewLayer.Transmission Direct.R": [
+          -4.881620407104492e-05,
+          49.71875
+        ],
+        "ViewLayer.Transmission Indirect.B": [
+          -1.3709068298339844e-05,
+          127.0
+        ],
+        "ViewLayer.Transmission Indirect.G": [
+          -7.987022399902344e-06,
+          111.75
+        ],
+        "ViewLayer.Transmission Indirect.R": [
+          -1.1086463928222656e-05,
+          68.25
+        ]
+      }
+    }
+  },
+  "scope": "Public-reference visual reconstruction. Wash deck internal positions are production estimates."
+}

@@ -1,0 +1,82 @@
+{
+  "Desktop": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "pageWidth": 1440,
+    "heroSource": "01-Hero.webp",
+    "imageBounds": [
+      80,
+      88,
+      1360,
+      888
+    ],
+    "headlineBounds": [
+      146.546875,
+      175.390625,
+      535.03125,
+      242.703125
+    ],
+    "decodedImages": [
+      "01-Hero.webp",
+      "03-Docked-reference.webp",
+      "04-Arm-and-rollers.webp",
+      "05-Optical-window.webp",
+      "08-Wash-deck.webp"
+    ],
+    "downloadFiles": [
+      "Contact-sheet.jpg",
+      "03-Docked-reference.png",
+      "04-Arm-and-rollers.png",
+      "05-Optical-window.png",
+      "08-Wash-deck.png",
+      "01-Hero.png",
+      "02-Hero-portrait.png",
+      "06-Pair-transparent.png",
+      "07-Hero-passes.exr",
+      "Lighting-studio.blend"
+    ],
+    "runtimeErrors": []
+  },
+  "Mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "pageWidth": 390,
+    "heroSource": "02-Hero-portrait.webp",
+    "imageBounds": [
+      16,
+      65,
+      374,
+      512.5
+    ],
+    "headlineBounds": [
+      37.46875,
+      108.5,
+      245.34375,
+      144.515625
+    ],
+    "decodedImages": [
+      "02-Hero-portrait.webp",
+      "03-Docked-reference.webp",
+      "04-Arm-and-rollers.webp",
+      "05-Optical-window.webp",
+      "08-Wash-deck.webp"
+    ],
+    "downloadFiles": [
+      "Contact-sheet.jpg",
+      "03-Docked-reference.png",
+      "04-Arm-and-rollers.png",
+      "05-Optical-window.png",
+      "08-Wash-deck.png",
+      "01-Hero.png",
+      "02-Hero-portrait.png",
+      "06-Pair-transparent.png",
+      "07-Hero-passes.exr",
+      "Lighting-studio.blend"
+    ],
+    "runtimeErrors": []
+  }
+}

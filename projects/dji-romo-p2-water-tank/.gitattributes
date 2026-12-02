@@ -1,0 +1,1 @@
+files/** -text -filter -ident -working-tree-encoding

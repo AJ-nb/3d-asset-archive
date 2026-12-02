@@ -1,0 +1,161 @@
+{
+  "scope": "Edit pipeline self-test with two temporary JPEG sequences derived from the animatic. These are distinct from the full-resolution CG renders.",
+  "source_frames_per_layout": 432,
+  "software": {
+    "encoder": "software",
+    "sources": [
+      "wide",
+      "vertical"
+    ],
+    "exports": [
+      {
+        "file": "ROMO-P2-wide-clean.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-wide.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-vertical.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          216,
+          384
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-feature-6s.mp4",
+        "frames": 144,
+        "seconds": 6.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      }
+    ]
+  },
+  "hardware": {
+    "encoder": "nvenc",
+    "sources": [
+      "wide",
+      "vertical"
+    ],
+    "exports": [
+      {
+        "file": "ROMO-P2-wide-clean.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-wide.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-vertical.mp4",
+        "frames": 432,
+        "seconds": 18.0,
+        "size": [
+          216,
+          384
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      },
+      {
+        "file": "ROMO-P2-feature-6s.mp4",
+        "frames": 144,
+        "seconds": 6.0,
+        "size": [
+          384,
+          216
+        ],
+        "video": "H.264 yuv420p BT.709 limited",
+        "audio": "AAC stereo 48000 Hz"
+      }
+    ]
+  },
+  "previs": {
+    "file": "animatic.mp4",
+    "frames": 432,
+    "seconds": 18.0,
+    "size": [
+      960,
+      540
+    ],
+    "video": "H.264 yuv420p BT.709 limited",
+    "audio": "AAC stereo 48000 Hz"
+  },
+  "audio": {
+    "max_additive_difference_pcm24_lsb": 1,
+    "mix": {
+      "duration_seconds": 18,
+      "sample_rate": 48000,
+      "channels": 2,
+      "pcm_bits": 24,
+      "loudness_lufs": -16.5,
+      "true_peak_dbtp": -1.5,
+      "tempo_bpm": 120,
+      "noise_seed": 240123,
+      "stems": [
+        "music.wav",
+        "foley.wav",
+        "ambience.wav"
+      ]
+    },
+    "levels": {
+      "music": {
+        "peak_dbfs": -1.58,
+        "rms_dbfs": -19.33,
+        "lr_correlation": 0.792
+      },
+      "foley": {
+        "peak_dbfs": -7.54,
+        "rms_dbfs": -25.24,
+        "lr_correlation": 0.904
+      },
+      "ambience": {
+        "peak_dbfs": -23.49,
+        "rms_dbfs": -38.61,
+        "lr_correlation": 0.259
+      },
+      "mix": {
+        "peak_dbfs": -1.52,
+        "rms_dbfs": -18.3,
+        "lr_correlation": 0.807
+      }
+    }
+  }
+}

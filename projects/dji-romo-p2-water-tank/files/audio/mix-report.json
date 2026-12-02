@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 18,
+  "sample_rate": 48000,
+  "channels": 2,
+  "pcm_bits": 24,
+  "loudness_lufs": -16.5,
+  "true_peak_dbtp": -1.5,
+  "tempo_bpm": 120,
+  "noise_seed": 240123,
+  "stems": [
+    "music.wav",
+    "foley.wav",
+    "ambience.wav"
+  ]
+}

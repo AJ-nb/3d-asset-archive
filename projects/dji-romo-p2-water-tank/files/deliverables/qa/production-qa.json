@@ -1,0 +1,741 @@
+{
+  "all_technical_checks_passed": true,
+  "method": "Decoded every delivered video/audio stream. Compared low-resolution RGB samples of each decoded frame with the corresponding native Blender JPEG. Checked step changes and exact repeats within each planned shot. Compared each AAC program to its PCM source. Contact sheets extracted from titled H.264 masters.",
+  "planned_shot_starts": [
+    1,
+    43,
+    85,
+    115,
+    160,
+    193,
+    241,
+    289,
+    331,
+    361,
+    385
+  ],
+  "source_motion": {
+    "wide": {
+      "layout": "wide",
+      "native_pixels": [
+        1920,
+        1080
+      ],
+      "sequence_sha256_of_ordered_frame_hashes": "cc07463e7952679573d5651db07feec73d781cf0b4eb775afbfb2c8d79a5e4ca",
+      "frames": 432,
+      "black_frames": [],
+      "flat_frames": [],
+      "mean_luma_range_0_to_255": [
+        116.69,
+        175.49
+      ],
+      "planned_hold_frames": [
+        385,
+        432
+      ],
+      "planned_hold_byte_identical": true,
+      "unexpected_duplicate_runs": [],
+      "motion_review_candidates": [
+        {
+          "kind": "low visual change for at least 0.75 s",
+          "frames": [
+            332,
+            360
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "frames": [
+            1,
+            42
+          ],
+          "shot": "外壳透光",
+          "median_adjacent_luma_mae": 1.821,
+          "max_adjacent_luma_mae": 2.333,
+          "p99_change_median": 25.356,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": []
+        },
+        {
+          "frames": [
+            43,
+            84
+          ],
+          "shot": "套装揭示",
+          "median_adjacent_luma_mae": 0.332,
+          "max_adjacent_luma_mae": 0.567,
+          "p99_change_median": 3.189,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 48.17
+        },
+        {
+          "frames": [
+            85,
+            114
+          ],
+          "shot": "接近柜边",
+          "median_adjacent_luma_mae": 2.391,
+          "max_adjacent_luma_mae": 2.924,
+          "p99_change_median": 48.764,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 56.89
+        },
+        {
+          "frames": [
+            115,
+            159
+          ],
+          "shot": "拖布沿边",
+          "median_adjacent_luma_mae": 5.098,
+          "max_adjacent_luma_mae": 7.43,
+          "p99_change_median": 61.157,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 65.93
+        },
+        {
+          "frames": [
+            160,
+            192
+          ],
+          "shot": "擦过的边缘",
+          "median_adjacent_luma_mae": 2.435,
+          "max_adjacent_luma_mae": 2.843,
+          "p99_change_median": 38.325,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 41.59
+        },
+        {
+          "frames": [
+            193,
+            240
+          ],
+          "shot": "前部感知窗",
+          "median_adjacent_luma_mae": 2.397,
+          "max_adjacent_luma_mae": 4.587,
+          "p99_change_median": 38.068,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 69.1
+        },
+        {
+          "frames": [
+            241,
+            288
+          ],
+          "shot": "收拢颗粒",
+          "median_adjacent_luma_mae": 3.765,
+          "max_adjacent_luma_mae": 4.353,
+          "p99_change_median": 65.029,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 69.73
+        },
+        {
+          "frames": [
+            289,
+            330
+          ],
+          "shot": "后退回仓",
+          "median_adjacent_luma_mae": 1.635,
+          "max_adjacent_luma_mae": 2.825,
+          "p99_change_median": 35.356,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 47.74
+        },
+        {
+          "frames": [
+            331,
+            360
+          ],
+          "shot": "清洗盘示意",
+          "median_adjacent_luma_mae": 0.076,
+          "max_adjacent_luma_mae": 0.087,
+          "p99_change_median": 1.0,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [
+            332,
+            360
+          ],
+          "cut_luma_mae": 60.08
+        },
+        {
+          "frames": [
+            361,
+            384
+          ],
+          "shot": "主视觉光线",
+          "median_adjacent_luma_mae": 1.021,
+          "max_adjacent_luma_mae": 1.315,
+          "p99_change_median": 11.619,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 59.54
+        },
+        {
+          "frames": [
+            385,
+            432
+          ],
+          "shot": "片尾定格",
+          "median_adjacent_luma_mae": 0.0,
+          "max_adjacent_luma_mae": 0.0,
+          "p99_change_median": 0.0,
+          "longest_exact_duplicate_interval": [
+            386,
+            432
+          ],
+          "longest_near_static_interval": [
+            386,
+            432
+          ],
+          "cut_luma_mae": 0.03
+        }
+      ]
+    },
+    "vertical": {
+      "layout": "vertical",
+      "native_pixels": [
+        1080,
+        1920
+      ],
+      "sequence_sha256_of_ordered_frame_hashes": "22c12597d0fed34054a355edec6f8f32096d63ca790d140339979b485787cdf3",
+      "frames": 432,
+      "black_frames": [],
+      "flat_frames": [],
+      "mean_luma_range_0_to_255": [
+        111.8,
+        199.07
+      ],
+      "planned_hold_frames": [
+        385,
+        432
+      ],
+      "planned_hold_byte_identical": true,
+      "unexpected_duplicate_runs": [],
+      "motion_review_candidates": [
+        {
+          "kind": "low visual change for at least 0.75 s",
+          "frames": [
+            332,
+            360
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "frames": [
+            1,
+            42
+          ],
+          "shot": "外壳透光",
+          "median_adjacent_luma_mae": 1.16,
+          "max_adjacent_luma_mae": 1.516,
+          "p99_change_median": 11.14,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": []
+        },
+        {
+          "frames": [
+            43,
+            84
+          ],
+          "shot": "套装揭示",
+          "median_adjacent_luma_mae": 0.466,
+          "max_adjacent_luma_mae": 0.855,
+          "p99_change_median": 5.0,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 43.21
+        },
+        {
+          "frames": [
+            85,
+            114
+          ],
+          "shot": "接近柜边",
+          "median_adjacent_luma_mae": 1.72,
+          "max_adjacent_luma_mae": 2.206,
+          "p99_change_median": 35.624,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 37.72
+        },
+        {
+          "frames": [
+            115,
+            159
+          ],
+          "shot": "拖布沿边",
+          "median_adjacent_luma_mae": 4.753,
+          "max_adjacent_luma_mae": 5.194,
+          "p99_change_median": 65.834,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 38.07
+        },
+        {
+          "frames": [
+            160,
+            192
+          ],
+          "shot": "擦过的边缘",
+          "median_adjacent_luma_mae": 1.838,
+          "max_adjacent_luma_mae": 2.183,
+          "p99_change_median": 32.723,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 52.87
+        },
+        {
+          "frames": [
+            193,
+            240
+          ],
+          "shot": "前部感知窗",
+          "median_adjacent_luma_mae": 1.507,
+          "max_adjacent_luma_mae": 3.01,
+          "p99_change_median": 28.852,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 50.93
+        },
+        {
+          "frames": [
+            241,
+            288
+          ],
+          "shot": "收拢颗粒",
+          "median_adjacent_luma_mae": 2.565,
+          "max_adjacent_luma_mae": 3.249,
+          "p99_change_median": 50.493,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 39.43
+        },
+        {
+          "frames": [
+            289,
+            330
+          ],
+          "shot": "后退回仓",
+          "median_adjacent_luma_mae": 3.544,
+          "max_adjacent_luma_mae": 5.55,
+          "p99_change_median": 76.573,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 34.91
+        },
+        {
+          "frames": [
+            331,
+            360
+          ],
+          "shot": "清洗盘示意",
+          "median_adjacent_luma_mae": 0.048,
+          "max_adjacent_luma_mae": 0.053,
+          "p99_change_median": 1.0,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [
+            332,
+            360
+          ],
+          "cut_luma_mae": 82.98
+        },
+        {
+          "frames": [
+            361,
+            384
+          ],
+          "shot": "主视觉光线",
+          "median_adjacent_luma_mae": 0.965,
+          "max_adjacent_luma_mae": 1.205,
+          "p99_change_median": 12.424,
+          "longest_exact_duplicate_interval": [],
+          "longest_near_static_interval": [],
+          "cut_luma_mae": 78.12
+        },
+        {
+          "frames": [
+            385,
+            432
+          ],
+          "shot": "片尾定格",
+          "median_adjacent_luma_mae": 0.0,
+          "max_adjacent_luma_mae": 0.0,
+          "p99_change_median": 0.0,
+          "longest_exact_duplicate_interval": [
+            386,
+            432
+          ],
+          "longest_near_static_interval": [
+            386,
+            432
+          ],
+          "cut_luma_mae": 0.03
+        }
+      ]
+    }
+  },
+  "source_layouts_have_distinct_hashes": true,
+  "title_visibility": {
+    "wide": [
+      {
+        "frame": 48,
+        "text": "说明字幕",
+        "changed_pixels": 89
+      },
+      {
+        "frame": 123,
+        "text": "说明字幕",
+        "changed_pixels": 135
+      },
+      {
+        "frame": 229,
+        "text": "说明字幕",
+        "changed_pixels": 122
+      },
+      {
+        "frame": 303,
+        "text": "说明字幕",
+        "changed_pixels": 74
+      },
+      {
+        "frame": 345,
+        "text": "说明字幕",
+        "changed_pixels": 137
+      },
+      {
+        "frame": 379,
+        "text": "型号",
+        "changed_pixels": 305
+      },
+      {
+        "frame": 379,
+        "text": "利益点",
+        "changed_pixels": 86
+      },
+      {
+        "frame": 379,
+        "text": "CTA",
+        "changed_pixels": 87
+      },
+      {
+        "frame": 412,
+        "text": "型号",
+        "changed_pixels": 304
+      },
+      {
+        "frame": 412,
+        "text": "利益点",
+        "changed_pixels": 85
+      },
+      {
+        "frame": 412,
+        "text": "CTA",
+        "changed_pixels": 88
+      },
+      {
+        "frame": 430,
+        "text": "型号",
+        "changed_pixels": 304
+      },
+      {
+        "frame": 430,
+        "text": "利益点",
+        "changed_pixels": 85
+      },
+      {
+        "frame": 430,
+        "text": "CTA",
+        "changed_pixels": 88
+      }
+    ],
+    "feature": [
+      {
+        "frame": 49,
+        "text": "说明字幕",
+        "changed_pixels": 141
+      },
+      {
+        "frame": 123,
+        "text": "型号",
+        "changed_pixels": 305
+      },
+      {
+        "frame": 123,
+        "text": "利益点",
+        "changed_pixels": 86
+      },
+      {
+        "frame": 123,
+        "text": "CTA",
+        "changed_pixels": 88
+      },
+      {
+        "frame": 142,
+        "text": "型号",
+        "changed_pixels": 305
+      },
+      {
+        "frame": 142,
+        "text": "利益点",
+        "changed_pixels": 86
+      },
+      {
+        "frame": 142,
+        "text": "CTA",
+        "changed_pixels": 88
+      }
+    ],
+    "vertical": [
+      {
+        "frame": 48,
+        "text": "说明字幕",
+        "changed_pixels": 100
+      },
+      {
+        "frame": 123,
+        "text": "说明字幕",
+        "changed_pixels": 149
+      },
+      {
+        "frame": 229,
+        "text": "说明字幕",
+        "changed_pixels": 141
+      },
+      {
+        "frame": 303,
+        "text": "说明字幕",
+        "changed_pixels": 71
+      },
+      {
+        "frame": 345,
+        "text": "说明字幕",
+        "changed_pixels": 146
+      },
+      {
+        "frame": 379,
+        "text": "型号",
+        "changed_pixels": 259
+      },
+      {
+        "frame": 379,
+        "text": "利益点",
+        "changed_pixels": 67
+      },
+      {
+        "frame": 379,
+        "text": "CTA",
+        "changed_pixels": 87
+      },
+      {
+        "frame": 412,
+        "text": "型号",
+        "changed_pixels": 259
+      },
+      {
+        "frame": 412,
+        "text": "利益点",
+        "changed_pixels": 69
+      },
+      {
+        "frame": 412,
+        "text": "CTA",
+        "changed_pixels": 87
+      },
+      {
+        "frame": 430,
+        "text": "型号",
+        "changed_pixels": 259
+      },
+      {
+        "frame": 430,
+        "text": "利益点",
+        "changed_pixels": 69
+      },
+      {
+        "frame": 430,
+        "text": "CTA",
+        "changed_pixels": 87
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "file": "ROMO-P2-wide.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz",
+      "fully_decoded_video_frames": 432,
+      "source_frame_mapping": "1–432",
+      "source_roi_height_fraction_before_endboard": 0.685,
+      "endboard_image_comparison": "full image for clean masters, below the upper title area for titled versions",
+      "source_to_decoded_rgb_mae": {
+        "mean": 4.192,
+        "worst": 4.428,
+        "worst_output_frame": 193
+      },
+      "audio_check": {
+        "program_samples_per_channel": 864000,
+        "original_mix_correlation_lr": [
+          0.99949,
+          0.99968
+        ],
+        "worst_aac_sample_error_dbfs": -22.5,
+        "quietest_half_second_rms_dbfs": -28.6,
+        "integrated_lufs": -16.5,
+        "true_peak_dbtp": -1.5
+      },
+      "sha256": "ca045e034b9acf880437338a2247de5ac00cea3578b781fd4fb85a5ea398a1db",
+      "bytes": 24852382,
+      "checks_passed": true
+    },
+    {
+      "file": "ROMO-P2-wide-clean.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz",
+      "fully_decoded_video_frames": 432,
+      "source_frame_mapping": "1–432",
+      "source_roi_height_fraction_before_endboard": 1.0,
+      "endboard_image_comparison": "full image for clean masters, below the upper title area for titled versions",
+      "source_to_decoded_rgb_mae": {
+        "mean": 4.206,
+        "worst": 4.396,
+        "worst_output_frame": 331
+      },
+      "audio_check": {
+        "program_samples_per_channel": 864000,
+        "original_mix_correlation_lr": [
+          0.99949,
+          0.99968
+        ],
+        "worst_aac_sample_error_dbfs": -22.5,
+        "quietest_half_second_rms_dbfs": -28.6,
+        "integrated_lufs": -16.5,
+        "true_peak_dbtp": -1.5
+      },
+      "sha256": "3d8f150164b4d652ba48206f0a40e982d86a0e9b35cea896da92ef1c0bb689c4",
+      "bytes": 24707401,
+      "checks_passed": true
+    },
+    {
+      "file": "ROMO-P2-feature-6s.mp4",
+      "frames": 144,
+      "seconds": 6.0,
+      "size": [
+        1920,
+        1080
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz",
+      "fully_decoded_video_frames": 144,
+      "source_frame_mapping": "85–192 + 397–432",
+      "source_roi_height_fraction_before_endboard": 0.685,
+      "endboard_image_comparison": "full image for clean masters, below the upper title area for titled versions",
+      "source_to_decoded_rgb_mae": {
+        "mean": 4.151,
+        "worst": 4.298,
+        "worst_output_frame": 134
+      },
+      "audio_check": {
+        "program_samples_per_channel": 288000,
+        "original_mix_correlation_lr": [
+          0.99988,
+          0.99988
+        ],
+        "worst_aac_sample_error_dbfs": -21.2,
+        "quietest_half_second_rms_dbfs": -28.6,
+        "integrated_lufs": -16.5,
+        "true_peak_dbtp": -2.9
+      },
+      "sha256": "30e68c7425acf1b9cdf0ada2350e5f2affa1332de6344e5316310b533c4bc126",
+      "bytes": 7985792,
+      "checks_passed": true
+    },
+    {
+      "file": "ROMO-P2-vertical.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1080,
+        1920
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz",
+      "fully_decoded_video_frames": 432,
+      "source_frame_mapping": "1–432",
+      "source_roi_height_fraction_before_endboard": 0.688,
+      "endboard_image_comparison": "full image for clean masters, below the upper title area for titled versions",
+      "source_to_decoded_rgb_mae": {
+        "mean": 4.165,
+        "worst": 4.398,
+        "worst_output_frame": 237
+      },
+      "audio_check": {
+        "program_samples_per_channel": 864000,
+        "original_mix_correlation_lr": [
+          0.99949,
+          0.99968
+        ],
+        "worst_aac_sample_error_dbfs": -22.5,
+        "quietest_half_second_rms_dbfs": -28.6,
+        "integrated_lufs": -16.5,
+        "true_peak_dbtp": -1.5
+      },
+      "sha256": "d0a74394a70e13a90fbeab68aaac286a3bcd39f40fb37c4e5e1d762c6dc16360",
+      "bytes": 22773523,
+      "checks_passed": true
+    },
+    {
+      "file": "ROMO-P2-vertical-clean.mp4",
+      "frames": 432,
+      "seconds": 18.0,
+      "size": [
+        1080,
+        1920
+      ],
+      "video": "H.264 yuv420p BT.709 limited",
+      "audio": "AAC stereo 48000 Hz",
+      "fully_decoded_video_frames": 432,
+      "source_frame_mapping": "1–432",
+      "source_roi_height_fraction_before_endboard": 1.0,
+      "endboard_image_comparison": "full image for clean masters, below the upper title area for titled versions",
+      "source_to_decoded_rgb_mae": {
+        "mean": 4.119,
+        "worst": 4.304,
+        "worst_output_frame": 231
+      },
+      "audio_check": {
+        "program_samples_per_channel": 864000,
+        "original_mix_correlation_lr": [
+          0.99949,
+          0.99968
+        ],
+        "worst_aac_sample_error_dbfs": -22.5,
+        "quietest_half_second_rms_dbfs": -28.6,
+        "integrated_lufs": -16.5,
+        "true_peak_dbtp": -1.5
+      },
+      "sha256": "dd03ed42d7a4fe52acd1555885d7afdb17003b8284912e741c2c96e4eeeca7a3",
+      "bytes": 22548527,
+      "checks_passed": true
+    }
+  ]
+}

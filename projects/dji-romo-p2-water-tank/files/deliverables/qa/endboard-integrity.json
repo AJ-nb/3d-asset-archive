@@ -1,0 +1,42 @@
+{
+  "ROMO-P2-feature-6s.mp4": {
+    "original_audio_packet_sha256": "c6ba5e87d0262ea309dc2ef663cb86ec2660991753ee6c540c55554b305fb00b",
+    "original_file_sha256": "228b52547e90a414577f48d7dbf372bee25ee14f16005943238ab4dd2b65a40f",
+    "final_file_sha256": "30e68c7425acf1b9cdf0ada2350e5f2affa1332de6344e5316310b533c4bc126",
+    "final_audio_packet_sha256": "c6ba5e87d0262ea309dc2ef663cb86ec2660991753ee6c540c55554b305fb00b",
+    "audio_packets_unchanged": true,
+    "clean_version_byte_identical": null
+  },
+  "ROMO-P2-vertical-clean.mp4": {
+    "original_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "original_file_sha256": "dd03ed42d7a4fe52acd1555885d7afdb17003b8284912e741c2c96e4eeeca7a3",
+    "final_file_sha256": "dd03ed42d7a4fe52acd1555885d7afdb17003b8284912e741c2c96e4eeeca7a3",
+    "final_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "audio_packets_unchanged": true,
+    "clean_version_byte_identical": true
+  },
+  "ROMO-P2-vertical.mp4": {
+    "original_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "original_file_sha256": "12e1a5285120f2044458e99e650e0080124dcb29acab0eff54ef3c33c5d11650",
+    "final_file_sha256": "d0a74394a70e13a90fbeab68aaac286a3bcd39f40fb37c4e5e1d762c6dc16360",
+    "final_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "audio_packets_unchanged": true,
+    "clean_version_byte_identical": null
+  },
+  "ROMO-P2-wide-clean.mp4": {
+    "original_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "original_file_sha256": "3d8f150164b4d652ba48206f0a40e982d86a0e9b35cea896da92ef1c0bb689c4",
+    "final_file_sha256": "3d8f150164b4d652ba48206f0a40e982d86a0e9b35cea896da92ef1c0bb689c4",
+    "final_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "audio_packets_unchanged": true,
+    "clean_version_byte_identical": true
+  },
+  "ROMO-P2-wide.mp4": {
+    "original_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "original_file_sha256": "a457a2c116e8e24b0259ac8f72d04955d69ae42c57c592cb83aa65016139e2a8",
+    "final_file_sha256": "ca045e034b9acf880437338a2247de5ac00cea3578b781fd4fb85a5ea398a1db",
+    "final_audio_packet_sha256": "35dd661cc4ae0669cd37f991826101da8396c8c5c845eea4c59a02fcfbec8044",
+    "audio_packets_unchanged": true,
+    "clean_version_byte_identical": null
+  }
+}

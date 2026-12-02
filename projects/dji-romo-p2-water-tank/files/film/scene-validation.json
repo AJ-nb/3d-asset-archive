@@ -1,0 +1,1284 @@
+{
+  "Wide": {
+    "pass": true,
+    "file": "ROMO-P2-Film-Wide.blend",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "product_root_docked_m": [
+      0.0,
+      0.026,
+      0.012
+    ],
+    "extended_mop_center_world_m_at_114": [
+      3.189,
+      -0.12878,
+      0.0
+    ],
+    "tea_contact_range_frames": [
+      109.6515565731453,
+      155.09165532309208
+    ],
+    "dynamic_jets_per_frame": {
+      "330": 0,
+      "331": 4,
+      "345": 4,
+      "360": 4,
+      "361": 0
+    },
+    "all_visible_at_193": true,
+    "all_collected_at_288": true,
+    "debris": [
+      {
+        "object": "FX_Crumb 01",
+        "start": 231,
+        "collected": 239,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 02",
+        "start": 219,
+        "collected": 227,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 03",
+        "start": 232,
+        "collected": 240,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 04",
+        "start": 246,
+        "collected": 254,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 05",
+        "start": 228,
+        "collected": 236,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 06",
+        "start": 249,
+        "collected": 257,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 07",
+        "start": 251,
+        "collected": 259,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 08",
+        "start": 258,
+        "collected": 266,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 09",
+        "start": 243,
+        "collected": 246,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 10",
+        "start": 248,
+        "collected": 251,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 11",
+        "start": 253,
+        "collected": 256,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 12",
+        "start": 260,
+        "collected": 263,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 13",
+        "start": 264,
+        "collected": 267,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 14",
+        "start": 269,
+        "collected": 272,
+        "type": "Roller intake"
+      }
+    ],
+    "cameras": [
+      {
+        "frame": 1,
+        "name": "CAM wide | Detail reveal",
+        "horizontal_lens_mm": 56.105,
+        "camera_world_m": [
+          -0.404,
+          0.838,
+          0.228
+        ]
+      },
+      {
+        "frame": 43,
+        "name": "CAM wide | Hero in residence",
+        "horizontal_lens_mm": 39.821,
+        "camera_world_m": [
+          -0.64,
+          1.14,
+          0.53
+        ]
+      },
+      {
+        "frame": 85,
+        "name": "CAM wide | Cabinet approach",
+        "horizontal_lens_mm": 41.637,
+        "camera_world_m": [
+          2.515,
+          0.522,
+          0.37
+        ]
+      },
+      {
+        "frame": 115,
+        "name": "CAM wide | Edge contact",
+        "horizontal_lens_mm": 50.402,
+        "camera_world_m": [
+          3.152,
+          0.51,
+          0.487
+        ]
+      },
+      {
+        "frame": 160,
+        "name": "CAM wide | Clean track",
+        "horizontal_lens_mm": 51.251,
+        "camera_world_m": [
+          2.675,
+          -0.69,
+          0.61
+        ]
+      },
+      {
+        "frame": 193,
+        "name": "CAM wide | Sensor and debris",
+        "horizontal_lens_mm": 50.078,
+        "camera_world_m": [
+          5.898,
+          0.721,
+          0.175
+        ]
+      },
+      {
+        "frame": 241,
+        "name": "CAM wide | Sweep and collect",
+        "horizontal_lens_mm": 51.354,
+        "camera_world_m": [
+          5.55,
+          0.84,
+          0.51
+        ]
+      },
+      {
+        "frame": 289,
+        "name": "CAM wide | Reverse docking",
+        "horizontal_lens_mm": 32.178,
+        "camera_world_m": [
+          -0.55,
+          0.86,
+          0.4
+        ]
+      },
+      {
+        "frame": 331,
+        "name": "CAM wide | Wash mechanism",
+        "horizontal_lens_mm": 47.292,
+        "camera_world_m": [
+          0.052,
+          0.32,
+          0.208
+        ]
+      },
+      {
+        "frame": 361,
+        "name": "CAM wide | Hero lockup",
+        "horizontal_lens_mm": 36.547,
+        "camera_world_m": [
+          -0.5528,
+          0.9881,
+          0.4118
+        ]
+      }
+    ],
+    "camera_motion": {
+      "CAM wide | Detail reveal": {
+        "pass": true,
+        "shot_frames": [
+          1,
+          42
+        ],
+        "lens_mm": 56.105,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": true,
+        "f_stop": 13.0,
+        "camera_translation_mm": 73.00684,
+        "first_middle_last_step_mm": [
+          0.12816,
+          2.67046,
+          0.12818
+        ],
+        "operator": "Truck tangentially and ease forward across the transparent crown.",
+        "focus_direction": "Crown and the heat spreader beneath it; two marks in robot space.",
+        "samples": [
+          {
+            "frame": 1,
+            "eye_m": [
+              -0.404,
+              0.838,
+              0.228
+            ],
+            "heading": [
+              0.655753,
+              -0.728894,
+              -0.196726
+            ],
+            "focus_m": 0.75384,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 2,
+            "eye_m": [
+              -0.403909,
+              0.83791,
+              0.228009
+            ],
+            "heading": [
+              0.65578,
+              -0.728863,
+              -0.196753
+            ],
+            "focus_m": 0.75375,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 21,
+            "eye_m": [
+              -0.378951,
+              0.813433,
+              0.230409
+            ],
+            "heading": [
+              0.663115,
+              -0.720128,
+              -0.204192
+            ],
+            "focus_m": 0.73044,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 22,
+            "eye_m": [
+              -0.377049,
+              0.811567,
+              0.230591
+            ],
+            "heading": [
+              0.663668,
+              -0.719457,
+              -0.204758
+            ],
+            "focus_m": 0.72867,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 41,
+            "eye_m": [
+              -0.352091,
+              0.78709,
+              0.232991
+            ],
+            "heading": [
+              0.670838,
+              -0.710601,
+              -0.212185
+            ],
+            "focus_m": 0.70536,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 42,
+            "eye_m": [
+              -0.352,
+              0.787,
+              0.233
+            ],
+            "heading": [
+              0.670864,
+              -0.710568,
+              -0.212212
+            ],
+            "focus_m": 0.70527,
+            "exposure_ev": -0.48
+          }
+        ]
+      },
+      "CAM wide | Sensor and debris": {
+        "pass": true,
+        "shot_frames": [
+          193,
+          240
+        ],
+        "lens_mm": 50.078,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": true,
+        "f_stop": 9.0,
+        "camera_translation_mm": 51.86529,
+        "first_middle_last_step_mm": [
+          0.06956,
+          1.65499,
+          0.0693
+        ],
+        "operator": "Push in over the approach and tilt from the optical window toward the debris.",
+        "focus_direction": "Front optical glass through f205; pull to the visible physical FX_Crumb 12 by f232.",
+        "samples": [
+          {
+            "frame": 193,
+            "eye_m": [
+              5.898,
+              0.721,
+              0.175
+            ],
+            "heading": [
+              0.123604,
+              -0.983983,
+              -0.128451
+            ],
+            "focus_m": 0.82714,
+            "exposure_ev": -0.48,
+            "focal_subject": "Front optical glass",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.5,
+              0.4555
+            ]
+          },
+          {
+            "frame": 194,
+            "eye_m": [
+              5.898031,
+              0.720941,
+              0.17502
+            ],
+            "heading": [
+              0.123602,
+              -0.983974,
+              -0.128522
+            ],
+            "focus_m": 0.82571,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 205,
+            "eye_m": [
+              5.901732,
+              0.71386,
+              0.177434
+            ],
+            "heading": [
+              0.123282,
+              -0.982856,
+              -0.137098
+            ],
+            "focus_m": 0.7543,
+            "exposure_ev": -0.48,
+            "focal_subject": "Front optical glass",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.4896,
+              0.4337
+            ]
+          },
+          {
+            "frame": 216,
+            "eye_m": [
+              5.909133,
+              0.699702,
+              0.182261
+            ],
+            "heading": [
+              0.122618,
+              -0.9804,
+              -0.15421
+            ],
+            "focus_m": 0.68223,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 217,
+            "eye_m": [
+              5.909867,
+              0.698298,
+              0.182739
+            ],
+            "heading": [
+              0.12255,
+              -0.98014,
+              -0.155905
+            ],
+            "focus_m": 0.67144,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 232,
+            "eye_m": [
+              5.919228,
+              0.68039,
+              0.188844
+            ],
+            "heading": [
+              0.121656,
+              -0.976576,
+              -0.177478
+            ],
+            "focus_m": 0.5556,
+            "exposure_ev": -0.48,
+            "focal_subject": "FX_Crumb 12",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.3281,
+              0.1029
+            ],
+            "first_geometry_from_lens": "FX_Crumb 12"
+          },
+          {
+            "frame": 239,
+            "eye_m": [
+              5.920969,
+              0.677059,
+              0.18998
+            ],
+            "heading": [
+              0.121484,
+              -0.975862,
+              -0.181482
+            ],
+            "focus_m": 0.55278,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 240,
+            "eye_m": [
+              5.921,
+              0.677,
+              0.19
+            ],
+            "heading": [
+              0.121481,
+              -0.975849,
+              -0.181553
+            ],
+            "focus_m": 0.55265,
+            "exposure_ev": -0.48,
+            "focal_subject": "FX_Crumb 12",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.3304,
+              0.1031
+            ],
+            "first_geometry_from_lens": "FX_Crumb 12"
+          }
+        ]
+      },
+      "CAM wide | Hero lockup": {
+        "pass": true,
+        "shot_frames": [
+          361,
+          384
+        ],
+        "lens_mm": 36.547,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": false,
+        "f_stop": null,
+        "camera_translation_mm": 74.00001,
+        "first_middle_last_step_mm": [
+          0.40746,
+          4.82302,
+          0.40756
+        ],
+        "operator": "Ease back and finish at the locked endboard pose on f384.",
+        "focus_direction": "Deep-focus product pair; the settled final plate matches the fixed heading and focal length.",
+        "samples": [
+          {
+            "frame": 361,
+            "eye_m": [
+              -0.552813,
+              0.988104,
+              0.411815
+            ],
+            "heading": [
+              0.504949,
+              -0.833355,
+              -0.224826
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 362,
+            "eye_m": [
+              -0.553017,
+              0.988444,
+              0.411905
+            ],
+            "heading": [
+              0.504936,
+              -0.833372,
+              -0.224792
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 372,
+            "eye_m": [
+              -0.570194,
+              1.017035,
+              0.41938
+            ],
+            "heading": [
+              0.503823,
+              -0.834801,
+              -0.221968
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 373,
+            "eye_m": [
+              -0.572618,
+              1.021069,
+              0.420435
+            ],
+            "heading": [
+              0.503666,
+              -0.835002,
+              -0.221569
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 383,
+            "eye_m": [
+              -0.589795,
+              1.049659,
+              0.427911
+            ],
+            "heading": [
+              0.502544,
+              -0.836422,
+              -0.218743
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 384,
+            "eye_m": [
+              -0.59,
+              1.05,
+              0.428
+            ],
+            "heading": [
+              0.502531,
+              -0.836438,
+              -0.218709
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 385,
+            "eye_m": [
+              -0.59,
+              1.05,
+              0.428
+            ],
+            "heading": [
+              0.502531,
+              -0.836438,
+              -0.218709
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 432,
+            "eye_m": [
+              -0.59,
+              1.05,
+              0.428
+            ],
+            "heading": [
+              0.502531,
+              -0.836438,
+              -0.218709
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          }
+        ]
+      }
+    }
+  },
+  "Vertical": {
+    "pass": true,
+    "file": "ROMO-P2-Film-Vertical.blend",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "product_root_docked_m": [
+      0.0,
+      0.026,
+      0.012
+    ],
+    "extended_mop_center_world_m_at_114": [
+      3.189,
+      -0.12878,
+      0.0
+    ],
+    "tea_contact_range_frames": [
+      109.6515565731453,
+      155.09165532309208
+    ],
+    "dynamic_jets_per_frame": {
+      "330": 0,
+      "331": 4,
+      "345": 4,
+      "360": 4,
+      "361": 0
+    },
+    "all_visible_at_193": true,
+    "all_collected_at_288": true,
+    "debris": [
+      {
+        "object": "FX_Crumb 01",
+        "start": 231,
+        "collected": 239,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 02",
+        "start": 219,
+        "collected": 227,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 03",
+        "start": 232,
+        "collected": 240,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 04",
+        "start": 246,
+        "collected": 254,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 05",
+        "start": 228,
+        "collected": 236,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 06",
+        "start": 249,
+        "collected": 257,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 07",
+        "start": 251,
+        "collected": 259,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 08",
+        "start": 258,
+        "collected": 266,
+        "type": "Side-bristle sweep"
+      },
+      {
+        "object": "FX_Crumb 09",
+        "start": 243,
+        "collected": 246,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 10",
+        "start": 248,
+        "collected": 251,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 11",
+        "start": 253,
+        "collected": 256,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 12",
+        "start": 260,
+        "collected": 263,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 13",
+        "start": 264,
+        "collected": 267,
+        "type": "Roller intake"
+      },
+      {
+        "object": "FX_Crumb 14",
+        "start": 269,
+        "collected": 272,
+        "type": "Roller intake"
+      }
+    ],
+    "cameras": [
+      {
+        "frame": 1,
+        "name": "CAM vertical | Detail reveal",
+        "horizontal_lens_mm": 58.425,
+        "camera_world_m": [
+          0.395,
+          0.795,
+          0.48
+        ]
+      },
+      {
+        "frame": 43,
+        "name": "CAM vertical | Hero in residence",
+        "horizontal_lens_mm": 70.681,
+        "camera_world_m": [
+          0.64,
+          0.89,
+          0.74
+        ]
+      },
+      {
+        "frame": 85,
+        "name": "CAM vertical | Cabinet approach",
+        "horizontal_lens_mm": 71.023,
+        "camera_world_m": [
+          2.84,
+          0.78,
+          0.66
+        ]
+      },
+      {
+        "frame": 115,
+        "name": "CAM vertical | Edge contact",
+        "horizontal_lens_mm": 74.37,
+        "camera_world_m": [
+          3.185,
+          0.5,
+          0.57
+        ]
+      },
+      {
+        "frame": 160,
+        "name": "CAM vertical | Clean track",
+        "horizontal_lens_mm": 75.93,
+        "camera_world_m": [
+          2.91,
+          -0.67,
+          0.68
+        ]
+      },
+      {
+        "frame": 193,
+        "name": "CAM vertical | Sensor and debris",
+        "horizontal_lens_mm": 71.336,
+        "camera_world_m": [
+          6.11,
+          0.784,
+          0.274
+        ]
+      },
+      {
+        "frame": 241,
+        "name": "CAM vertical | Sweep and collect",
+        "horizontal_lens_mm": 81.061,
+        "camera_world_m": [
+          6.104,
+          1.0,
+          0.695
+        ]
+      },
+      {
+        "frame": 289,
+        "name": "CAM vertical | Reverse docking",
+        "horizontal_lens_mm": 64.329,
+        "camera_world_m": [
+          0.22,
+          0.95,
+          0.58
+        ]
+      },
+      {
+        "frame": 331,
+        "name": "CAM vertical | Wash mechanism",
+        "horizontal_lens_mm": 48.497,
+        "camera_world_m": [
+          0.038,
+          0.3,
+          0.255
+        ]
+      },
+      {
+        "frame": 361,
+        "name": "CAM vertical | Hero lockup",
+        "horizontal_lens_mm": 68.828,
+        "camera_world_m": [
+          0.5522,
+          0.821,
+          0.7039
+        ]
+      }
+    ],
+    "camera_motion": {
+      "CAM vertical | Detail reveal": {
+        "pass": true,
+        "shot_frames": [
+          1,
+          42
+        ],
+        "lens_mm": 58.425,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": true,
+        "f_stop": 15.0,
+        "camera_translation_mm": 67.9117,
+        "first_middle_last_step_mm": [
+          0.11922,
+          2.48412,
+          0.11924
+        ],
+        "operator": "Truck tangentially and ease forward across the transparent crown.",
+        "focus_direction": "Crown and the heat spreader beneath it; two marks in robot space.",
+        "samples": [
+          {
+            "frame": 1,
+            "eye_m": [
+              0.395,
+              0.795,
+              0.48
+            ],
+            "heading": [
+              -0.342067,
+              -0.756737,
+              -0.557081
+            ],
+            "focus_m": 0.69417,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 2,
+            "eye_m": [
+              0.394916,
+              0.794916,
+              0.479996
+            ],
+            "heading": [
+              -0.342042,
+              -0.756683,
+              -0.557169
+            ],
+            "focus_m": 0.69401,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 21,
+            "eye_m": [
+              0.371878,
+              0.771878,
+              0.479037
+            ],
+            "heading": [
+              -0.335032,
+              -0.741712,
+              -0.581048
+            ],
+            "focus_m": 0.65004,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 22,
+            "eye_m": [
+              0.370122,
+              0.770122,
+              0.478963
+            ],
+            "heading": [
+              -0.334486,
+              -0.740545,
+              -0.582848
+            ],
+            "focus_m": 0.64669,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 41,
+            "eye_m": [
+              0.347084,
+              0.747084,
+              0.478004
+            ],
+            "heading": [
+              -0.32718,
+              -0.724897,
+              -0.606199
+            ],
+            "focus_m": 0.60272,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 42,
+            "eye_m": [
+              0.347,
+              0.747,
+              0.478
+            ],
+            "heading": [
+              -0.327153,
+              -0.724839,
+              -0.606283
+            ],
+            "focus_m": 0.60256,
+            "exposure_ev": -0.48
+          }
+        ]
+      },
+      "CAM vertical | Sensor and debris": {
+        "pass": true,
+        "shot_frames": [
+          193,
+          240
+        ],
+        "lens_mm": 71.336,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": true,
+        "f_stop": 13.0,
+        "camera_translation_mm": 52.4405,
+        "first_middle_last_step_mm": [
+          0.07013,
+          1.67342,
+          0.07013
+        ],
+        "operator": "Push in over the approach and tilt from the optical window toward the debris.",
+        "focus_direction": "Front optical glass through f205; pull to the visible physical FX_Crumb 12 by f232.",
+        "samples": [
+          {
+            "frame": 193,
+            "eye_m": [
+              6.11,
+              0.784,
+              0.274
+            ],
+            "heading": [
+              -0.125603,
+              -0.959149,
+              -0.253489
+            ],
+            "focus_m": 0.90884,
+            "exposure_ev": -0.48,
+            "focal_subject": "Front optical glass",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.4901,
+              0.5132
+            ]
+          },
+          {
+            "frame": 194,
+            "eye_m": [
+              6.109967,
+              0.78394,
+              0.274013
+            ],
+            "heading": [
+              -0.125552,
+              -0.959134,
+              -0.253574
+            ],
+            "focus_m": 0.90744,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 205,
+            "eye_m": [
+              6.105943,
+              0.776698,
+              0.275623
+            ],
+            "heading": [
+              -0.119479,
+              -0.957167,
+              -0.263735
+            ],
+            "focus_m": 0.83756,
+            "exposure_ev": -0.48,
+            "focal_subject": "Front optical glass",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.5141,
+              0.499
+            ]
+          },
+          {
+            "frame": 216,
+            "eye_m": [
+              6.097899,
+              0.762218,
+              0.27884
+            ],
+            "heading": [
+              -0.107385,
+              -0.952803,
+              -0.283962
+            ],
+            "focus_m": 0.76576,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 217,
+            "eye_m": [
+              6.097101,
+              0.760782,
+              0.27916
+            ],
+            "heading": [
+              -0.10619,
+              -0.952339,
+              -0.285961
+            ],
+            "focus_m": 0.755,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 232,
+            "eye_m": [
+              6.086926,
+              0.742467,
+              0.283229
+            ],
+            "heading": [
+              -0.091019,
+              -0.945927,
+              -0.311348
+            ],
+            "focus_m": 0.63959,
+            "exposure_ev": -0.48,
+            "focal_subject": "FX_Crumb 12",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.4324,
+              0.3503
+            ],
+            "first_geometry_from_lens": "FX_Crumb 12"
+          },
+          {
+            "frame": 239,
+            "eye_m": [
+              6.085033,
+              0.73906,
+              0.283987
+            ],
+            "heading": [
+              -0.088214,
+              -0.944634,
+              -0.316047
+            ],
+            "focus_m": 0.63699,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 240,
+            "eye_m": [
+              6.085,
+              0.739,
+              0.284
+            ],
+            "heading": [
+              -0.088164,
+              -0.944611,
+              -0.31613
+            ],
+            "focus_m": 0.63687,
+            "exposure_ev": -0.48,
+            "focal_subject": "FX_Crumb 12",
+            "focus_plane_error_mm": 0.0,
+            "focus_subject_frame_xy_bottom_left": [
+              0.4323,
+              0.352
+            ],
+            "first_geometry_from_lens": "FX_Crumb 12"
+          }
+        ]
+      },
+      "CAM vertical | Hero lockup": {
+        "pass": true,
+        "shot_frames": [
+          361,
+          384
+        ],
+        "lens_mm": 68.828,
+        "sensor_width_mm": 36.0,
+        "depth_of_field_enabled": false,
+        "f_stop": null,
+        "camera_translation_mm": 55.99997,
+        "first_middle_last_step_mm": [
+          0.30833,
+          3.64995,
+          0.30833
+        ],
+        "operator": "Ease back and finish at the locked endboard pose on f384.",
+        "focus_direction": "Deep-focus product pair; the settled final plate matches the fixed heading and focal length.",
+        "samples": [
+          {
+            "frame": 361,
+            "eye_m": [
+              0.552241,
+              0.820994,
+              0.703949
+            ],
+            "heading": [
+              -0.494032,
+              -0.694928,
+              -0.522501
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 362,
+            "eye_m": [
+              0.552394,
+              0.821209,
+              0.704109
+            ],
+            "heading": [
+              -0.494041,
+              -0.694937,
+              -0.52248
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 372,
+            "eye_m": [
+              0.565216,
+              0.839226,
+              0.717528
+            ],
+            "heading": [
+              -0.49481,
+              -0.695682,
+              -0.520758
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 373,
+            "eye_m": [
+              0.567025,
+              0.841768,
+              0.719421
+            ],
+            "heading": [
+              -0.494919,
+              -0.695787,
+              -0.520515
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 383,
+            "eye_m": [
+              0.579847,
+              0.859785,
+              0.73284
+            ],
+            "heading": [
+              -0.495686,
+              -0.696528,
+              -0.518791
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 384,
+            "eye_m": [
+              0.58,
+              0.86,
+              0.733
+            ],
+            "heading": [
+              -0.495695,
+              -0.696537,
+              -0.51877
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 385,
+            "eye_m": [
+              0.58,
+              0.86,
+              0.733
+            ],
+            "heading": [
+              -0.495695,
+              -0.696537,
+              -0.51877
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          },
+          {
+            "frame": 432,
+            "eye_m": [
+              0.58,
+              0.86,
+              0.733
+            ],
+            "heading": [
+              -0.495695,
+              -0.696537,
+              -0.51877
+            ],
+            "focus_m": 10.0,
+            "exposure_ev": -0.48
+          }
+        ]
+      }
+    }
+  },
+  "all_ten_camera_origins_differ_across_aspects": true,
+  "pass": true
+}

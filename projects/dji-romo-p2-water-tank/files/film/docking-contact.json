@@ -1,0 +1,1120 @@
+{
+  "method": "Evaluated world-space triangle surfaces of the actual 42 animated frames in the final .blend. Surface intersections include elastic ground contacts, trim, and mating parts; positive separation, volumetric containment, compression depth, force and suspension response are outside this test.",
+  "contact_pairs_and_frames": {
+    "RF_Microfiber disk -1 | ST_Plinth • lower boundary": [
+      302,
+      303,
+      304
+    ],
+    "RF_Microfiber disk -1 | ST_Plinth • wheel ramp": [
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary": [
+      302,
+      303,
+      304,
+      305,
+      306
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp": [
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Microfiber disk 1 | ST_Plinth • lower boundary": [
+      302,
+      303,
+      304
+    ],
+    "RF_Microfiber disk 1 | ST_Plinth • wheel ramp": [
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary": [
+      302,
+      303,
+      304,
+      305,
+      306
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp": [
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Microfiber disk -1 | ST_Plinth • recessed foot": [
+      303,
+      304
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Plinth • recessed foot": [
+      303,
+      304,
+      305,
+      306
+    ],
+    "RF_Microfiber disk 1 | ST_Plinth • recessed foot": [
+      303,
+      304
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Plinth • recessed foot": [
+      303,
+      304,
+      305,
+      306
+    ],
+    "RF_Microfiber disk -1 | ST_Wheel-track traction flutes": [
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322
+    ],
+    "RF_Microfiber disk 1 | ST_Wheel-track traction flutes": [
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
+    ],
+    "RF_Mop centre textile patch -1 | ST_Plinth • lower boundary": [
+      306
+    ],
+    "RF_Mop centre textile patch -1 | ST_Plinth • recessed foot": [
+      306
+    ],
+    "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp": [
+      306,
+      307,
+      308,
+      309,
+      321,
+      322,
+      323,
+      324
+    ],
+    "RF_Mop centre textile patch 1 | ST_Plinth • lower boundary": [
+      306
+    ],
+    "RF_Mop centre textile patch 1 | ST_Plinth • recessed foot": [
+      306
+    ],
+    "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp": [
+      306,
+      307,
+      308,
+      309,
+      321,
+      322,
+      323,
+      324
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Wheel-track traction flutes": [
+      308,
+      309,
+      310,
+      311
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Wheel-track traction flutes": [
+      308,
+      309,
+      310,
+      311
+    ],
+    "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes": [
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes": [
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Suspension tire -1 | ST_Plinth • wheel ramp": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325
+    ],
+    "RF_Suspension tire -1 | ST_Wheel-track traction flutes": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Suspension tire 1 | ST_Plinth • wheel ramp": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325
+    ],
+    "RF_Suspension tire 1 | ST_Wheel-track traction flutes": [
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ],
+    "RF_Microfiber disk -1 | ST_Scalloped twin wash plate with branched gutters": [
+      318
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Scalloped twin wash plate with branched gutters": [
+      318,
+      319,
+      320
+    ],
+    "RF_Microfiber disk 1 | ST_Scalloped twin wash plate with branched gutters": [
+      318
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Scalloped twin wash plate with branched gutters": [
+      318,
+      319,
+      320
+    ],
+    "RF_Microfiber disk -1 | ST_Dual banks of tapered wash nubs -1": [
+      321,
+      322
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Dual banks of tapered wash nubs -1": [
+      321,
+      322,
+      323
+    ],
+    "RF_Microfiber disk 1 | ST_Dual banks of tapered wash nubs 1": [
+      321,
+      322
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Dual banks of tapered wash nubs 1": [
+      321,
+      323
+    ],
+    "RF_Side brush filament (-1, 1, 1) | ST_Wheel-track traction flutes": [
+      321,
+      322
+    ],
+    "RF_Side brush filament (-1, 1, 3) | ST_Wheel-track traction flutes": [
+      321,
+      322
+    ],
+    "RF_Side brush filament (-1, 1, 6) | ST_Wheel-track traction flutes": [
+      321,
+      322
+    ],
+    "RF_Helical sweeper fins 1 | ST_Plinth • wheel ramp": [
+      322
+    ],
+    "RF_Side brush filament (-1, 1, 0) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 0) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 10) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 11) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 3) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 4) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 6) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Side brush filament (1, 1, 7) | ST_Wheel-track traction flutes": [
+      322
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Jet housing -1 1": [
+      328,
+      329
+    ],
+    "RF_Raised spun microfiber loops -1 | ST_Jet nozzle -1 1": [
+      328,
+      329
+    ],
+    "RF_Raised spun microfiber loops 1 | ST_Jet housing 1 -1": [
+      328,
+      329
+    ],
+    "RF_Dust port spring door | ST_Dust transfer flap": [
+      330
+    ],
+    "RF_Charging contact -61 | ST_Spring contact -1": [
+      330
+    ],
+    "RF_Charging contact 61 | ST_Spring contact 1": [
+      330
+    ]
+  },
+  "poses": [
+    {
+      "frame": 289,
+      "root_yz_mm": [
+        525.0,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 290,
+      "root_yz_mm": [
+        514.64,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 291,
+      "root_yz_mm": [
+        504.27,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 292,
+      "root_yz_mm": [
+        493.91,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 293,
+      "root_yz_mm": [
+        483.55,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 294,
+      "root_yz_mm": [
+        473.18,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 295,
+      "root_yz_mm": [
+        462.82,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 296,
+      "root_yz_mm": [
+        452.45,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 297,
+      "root_yz_mm": [
+        442.09,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 298,
+      "root_yz_mm": [
+        431.73,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 299,
+      "root_yz_mm": [
+        421.36,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 300,
+      "root_yz_mm": [
+        411.0,
+        0.0
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 301,
+      "root_yz_mm": [
+        396.89,
+        0.47
+      ],
+      "contacts": []
+    },
+    {
+      "frame": 302,
+      "root_yz_mm": [
+        382.79,
+        0.95
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 303,
+      "root_yz_mm": [
+        368.68,
+        1.42
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk -1 | ST_Plinth • recessed foot",
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk 1 | ST_Plinth • recessed foot",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 304,
+      "root_yz_mm": [
+        354.58,
+        1.89
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk -1 | ST_Plinth • recessed foot",
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • lower boundary",
+        "RF_Microfiber disk 1 | ST_Plinth • recessed foot",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 305,
+      "root_yz_mm": [
+        340.47,
+        2.37
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 306,
+      "root_yz_mm": [
+        326.37,
+        2.84
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • lower boundary",
+        "RF_Mop centre textile patch -1 | ST_Plinth • recessed foot",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • lower boundary",
+        "RF_Mop centre textile patch 1 | ST_Plinth • recessed foot",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • lower boundary",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • recessed foot",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 307,
+      "root_yz_mm": [
+        312.26,
+        3.32
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 308,
+      "root_yz_mm": [
+        298.16,
+        3.79
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 309,
+      "root_yz_mm": [
+        284.05,
+        4.26
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 310,
+      "root_yz_mm": [
+        269.95,
+        4.74
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 311,
+      "root_yz_mm": [
+        255.84,
+        5.21
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 312,
+      "root_yz_mm": [
+        241.74,
+        5.68
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 313,
+      "root_yz_mm": [
+        227.63,
+        6.16
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 314,
+      "root_yz_mm": [
+        213.53,
+        6.63
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp"
+      ]
+    },
+    {
+      "frame": 315,
+      "root_yz_mm": [
+        199.42,
+        7.11
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 316,
+      "root_yz_mm": [
+        185.32,
+        7.58
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 317,
+      "root_yz_mm": [
+        171.21,
+        8.05
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 318,
+      "root_yz_mm": [
+        157.11,
+        8.53
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 319,
+      "root_yz_mm": [
+        143.0,
+        9.0
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 320,
+      "root_yz_mm": [
+        132.36,
+        9.27
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Scalloped twin wash plate with branched gutters",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 321,
+      "root_yz_mm": [
+        121.73,
+        9.55
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Dual banks of tapered wash nubs -1",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Dual banks of tapered wash nubs -1",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Dual banks of tapered wash nubs 1",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Dual banks of tapered wash nubs 1",
+        "RF_Side brush filament (-1, 1, 1) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (-1, 1, 3) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (-1, 1, 6) | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 322,
+      "root_yz_mm": [
+        111.09,
+        9.82
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk -1 | ST_Dual banks of tapered wash nubs -1",
+        "RF_Microfiber disk -1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Dual banks of tapered wash nubs -1",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Dual banks of tapered wash nubs 1",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Helical sweeper fins 1 | ST_Plinth • wheel ramp",
+        "RF_Side brush filament (-1, 1, 0) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (-1, 1, 1) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (-1, 1, 3) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (-1, 1, 6) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 0) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 10) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 11) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 3) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 4) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 6) | ST_Wheel-track traction flutes",
+        "RF_Side brush filament (1, 1, 7) | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 323,
+      "root_yz_mm": [
+        100.45,
+        10.09
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Dual banks of tapered wash nubs -1",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Wheel-track traction flutes",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Dual banks of tapered wash nubs 1",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 324,
+      "root_yz_mm": [
+        89.82,
+        10.36
+      ],
+      "contacts": [
+        "RF_Microfiber disk -1 | ST_Plinth • wheel ramp",
+        "RF_Mop centre textile patch -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Microfiber disk 1 | ST_Plinth • wheel ramp",
+        "RF_Mop centre textile patch 1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 325,
+      "root_yz_mm": [
+        79.18,
+        10.64
+      ],
+      "contacts": [
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Plinth • wheel ramp",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 326,
+      "root_yz_mm": [
+        68.55,
+        10.91
+      ],
+      "contacts": [
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 327,
+      "root_yz_mm": [
+        57.91,
+        11.18
+      ],
+      "contacts": [
+        "RF_Raised spun microfiber loops -1 | ST_Plinth • wheel ramp",
+        "RF_Raised spun microfiber loops 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread -1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire -1 | ST_Wheel-track traction flutes",
+        "RF_Broken-chevron wheel tread 1 | ST_Plinth • wheel ramp",
+        "RF_Broken-chevron wheel tread 1 | ST_Wheel-track traction flutes",
+        "RF_Suspension tire 1 | ST_Wheel-track traction flutes"
+      ]
+    },
+    {
+      "frame": 328,
+      "root_yz_mm": [
+        47.27,
+        11.45
+      ],
+      "contacts": [
+        "RF_Raised spun microfiber loops -1 | ST_Jet housing -1 1",
+        "RF_Raised spun microfiber loops -1 | ST_Jet nozzle -1 1",
+        "RF_Raised spun microfiber loops 1 | ST_Jet housing 1 -1"
+      ]
+    },
+    {
+      "frame": 329,
+      "root_yz_mm": [
+        36.64,
+        11.73
+      ],
+      "contacts": [
+        "RF_Raised spun microfiber loops -1 | ST_Jet housing -1 1",
+        "RF_Raised spun microfiber loops -1 | ST_Jet nozzle -1 1",
+        "RF_Raised spun microfiber loops 1 | ST_Jet housing 1 -1"
+      ]
+    },
+    {
+      "frame": 330,
+      "root_yz_mm": [
+        26.0,
+        12.0
+      ],
+      "contacts": [
+        "RF_Dust port spring door | ST_Dust transfer flap",
+        "RF_Charging contact -61 | ST_Spring contact -1",
+        "RF_Charging contact 61 | ST_Spring contact 1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "desktop": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "pageWidth": 1440,
+    "hero": [
+      80,
+      84,
+      1360,
+      884
+    ],
+    "headline": [
+      147.1875,
+      173,
+      573.578125,
+      246.859375
+    ],
+    "playButton": [
+      147.1875,
+      270.859375,
+      245.1875,
+      307.046875
+    ],
+    "currentPoster": "01-Hero.webp",
+    "links": [
+      "deliverables/ROMO-P2-wide.mp4",
+      "stills/index.html",
+      "stills/03-Docked-reference.png",
+      "stills/04-Arm-and-rollers.png",
+      "stills/05-Optical-window.png",
+      "stills/08-Wash-deck.png",
+      "sources/parameters.csv",
+      "model/Dimensional-views.png",
+      "model/Service-positions.png",
+      "model/ROMO-P2-assembly.blend",
+      "model/ROMO-P2-motion.glb",
+      "stills/Lighting-studio.blend",
+      "stills/06-Pair-transparent.png",
+      "stills/07-Hero-passes.exr",
+      "film/ROMO-P2-Film-Wide.blend",
+      "film/ROMO-P2-Film-Vertical.blend",
+      "previs/animatic.mp4",
+      "audio/music.wav",
+      "audio/foley.wav",
+      "audio/ambience.wav",
+      "sources/README.md",
+      "sources/references/DJI-ROMO-P2-A2-UM-zh-CN.pdf",
+      "sources/references/DJI-ROMO-2-QSG-water-tank.pdf",
+      "sources/underside-map.png",
+      "model/compatibility.json",
+      "model/rig-limit-validation.json",
+      "deliverables/validation.json",
+      "stills/image-quality.json"
+    ],
+    "streams": [
+      {
+        "file": "ROMO-P2-wide.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.28868400000000005,
+        "decodedFrameMeanRGB": 151.09,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 24852382,
+        "sha256": "ca045e034b9acf880437338a2247de5ac00cea3578b781fd4fb85a5ea398a1db"
+      },
+      {
+        "file": "ROMO-P2-wide-clean.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.290918,
+        "decodedFrameMeanRGB": 151.22,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 24707401,
+        "sha256": "3d8f150164b4d652ba48206f0a40e982d86a0e9b35cea896da92ef1c0bb689c4"
+      },
+      {
+        "file": "ROMO-P2-vertical.mp4",
+        "size": [
+          1080,
+          1920
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.290833,
+        "decodedFrameMeanRGB": 192.31,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 22773523,
+        "sha256": "d0a74394a70e13a90fbeab68aaac286a3bcd39f40fb37c4e5e1d762c6dc16360"
+      },
+      {
+        "file": "ROMO-P2-vertical-clean.mp4",
+        "size": [
+          1080,
+          1920
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.289952,
+        "decodedFrameMeanRGB": 192.57,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 22548527,
+        "sha256": "dd03ed42d7a4fe52acd1555885d7afdb17003b8284912e741c2c96e4eeeca7a3"
+      },
+      {
+        "file": "ROMO-P2-feature-6s.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 6,
+        "playbackAdvance": 0.29021700000000006,
+        "decodedFrameMeanRGB": 126.85,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 7985792,
+        "sha256": "30e68c7425acf1b9cdf0ada2350e5f2affa1332de6344e5316310b533c4bc126"
+      }
+    ],
+    "runtimeErrors": []
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "pageWidth": 390,
+    "hero": [
+      14,
+      63,
+      376,
+      515.5
+    ],
+    "headline": [
+      35.71875,
+      104.875,
+      243.59375,
+      140.890625
+    ],
+    "playButton": [
+      35.71875,
+      427.171875,
+      129.71875,
+      461.96875
+    ],
+    "currentPoster": "02-Hero-portrait.webp",
+    "links": [
+      "deliverables/ROMO-P2-vertical.mp4",
+      "stills/index.html",
+      "stills/03-Docked-reference.png",
+      "stills/04-Arm-and-rollers.png",
+      "stills/05-Optical-window.png",
+      "stills/08-Wash-deck.png",
+      "sources/parameters.csv",
+      "model/Dimensional-views.png",
+      "model/Service-positions.png",
+      "model/ROMO-P2-assembly.blend",
+      "model/ROMO-P2-motion.glb",
+      "stills/Lighting-studio.blend",
+      "stills/06-Pair-transparent.png",
+      "stills/07-Hero-passes.exr",
+      "film/ROMO-P2-Film-Wide.blend",
+      "film/ROMO-P2-Film-Vertical.blend",
+      "previs/animatic.mp4",
+      "audio/music.wav",
+      "audio/foley.wav",
+      "audio/ambience.wav",
+      "sources/README.md",
+      "sources/references/DJI-ROMO-P2-A2-UM-zh-CN.pdf",
+      "sources/references/DJI-ROMO-2-QSG-water-tank.pdf",
+      "sources/underside-map.png",
+      "model/compatibility.json",
+      "model/rig-limit-validation.json",
+      "deliverables/validation.json",
+      "stills/image-quality.json"
+    ],
+    "streams": [
+      {
+        "file": "ROMO-P2-wide.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.29037500000000005,
+        "decodedFrameMeanRGB": 151.09,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 24852382,
+        "sha256": "ca045e034b9acf880437338a2247de5ac00cea3578b781fd4fb85a5ea398a1db"
+      },
+      {
+        "file": "ROMO-P2-wide-clean.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.2902,
+        "decodedFrameMeanRGB": 151.22,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 24707401,
+        "sha256": "3d8f150164b4d652ba48206f0a40e982d86a0e9b35cea896da92ef1c0bb689c4"
+      },
+      {
+        "file": "ROMO-P2-vertical.mp4",
+        "size": [
+          1080,
+          1920
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.29081900000000005,
+        "decodedFrameMeanRGB": 192.31,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 22773523,
+        "sha256": "d0a74394a70e13a90fbeab68aaac286a3bcd39f40fb37c4e5e1d762c6dc16360"
+      },
+      {
+        "file": "ROMO-P2-vertical-clean.mp4",
+        "size": [
+          1080,
+          1920
+        ],
+        "seconds": 18,
+        "playbackAdvance": 0.29012399999999994,
+        "decodedFrameMeanRGB": 192.24,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 22548527,
+        "sha256": "dd03ed42d7a4fe52acd1555885d7afdb17003b8284912e741c2c96e4eeeca7a3"
+      },
+      {
+        "file": "ROMO-P2-feature-6s.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "seconds": 6,
+        "playbackAdvance": 0.2901689999999999,
+        "decodedFrameMeanRGB": 126.85,
+        "ended": true,
+        "mediaError": null,
+        "bytes": 7985792,
+        "sha256": "30e68c7425acf1b9cdf0ada2350e5f2affa1332de6344e5316310b533c4bc126"
+      }
+    ],
+    "runtimeErrors": []
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "asset": "DJI ROMO P2 / CRB2P conventional water-tank station",
+  "engine": "5.2.2 LTS",
+  "source_file": "scripts/station.py",
+  "units": "m on scene, mm below",
+  "bounds_min_mm": [
+    -212.5,
+    -226.5,
+    0.0
+  ],
+  "bounds_max_mm": [
+    212.5,
+    226.5,
+    440.0
+  ],
+  "envelope_mm": [
+    425.0,
+    453.0,
+    440.0
+  ],
+  "part_objects": 209,
+  "mesh_curve_type_counts": {
+    "MESH": 135,
+    "CURVE": 53,
+    "FONT": 3,
+    "EMPTY": 18
+  },
+  "evaluated_vertices": 72235,
+  "evaluated_triangles": 130680,
+  "missing_materials": [],
+  "robot_dock_center_mm": [
+    0,
+    26,
+    12
+  ],
+  "station_clearance_probe": {
+    "description": "Triangle vertex, midpoint and centroid samples inside 172.5 mm radius, Z 25–109 mm, centres sweeping Y 26–485 mm inclusive. Intentional electrical mating excluded from flagged issues. Not physical tolerance certification.",
+    "hits": {
+      "ST_Waste suction manifold": 148.93,
+      "ST_Waste suction polished rim": 147.08,
+      "ST_Waste suction • 16 mm opening": 147.35
+    },
+    "interpretation": "Three wash-manifold pieces enter the deliberately simplified solid-cylinder proxy. Actual robot geometry clears these at the docked pose; see assembled_robot_bvh_check."
+  },
+  "interface_estimated_mm": {
+    "four_nozzles": [
+      [
+        -128,
+        -101,
+        12.1
+      ],
+      [
+        -30,
+        -101,
+        12.1
+      ],
+      [
+        30,
+        -101,
+        12.1
+      ],
+      [
+        128,
+        -101,
+        12.1
+      ]
+    ],
+    "central_waste_mouth": [
+      0,
+      -122,
+      20
+    ],
+    "wash_zone_centres": [
+      [
+        -79,
+        -64
+      ],
+      [
+        79,
+        -64
+      ]
+    ]
+  },
+  "controls": [
+    {
+      "control": "ST_TankDirty_Lift",
+      "child": "ST_Dirty tank clear shell",
+      "max_vertex_displacement_mm": 190.0
+    },
+    {
+      "control": "ST_TankClean_Lift",
+      "child": "ST_Clean foot valve",
+      "max_vertex_displacement_mm": 190.0
+    },
+    {
+      "control": "ST_TankDirty_Lid",
+      "child": "ST_Dirty crown polished perimeter",
+      "max_vertex_displacement_mm": 118.78
+    },
+    {
+      "control": "ST_TankClean_Lid",
+      "child": "ST_Clean crown polished perimeter",
+      "max_vertex_displacement_mm": 118.79
+    },
+    {
+      "control": "ST_FrontServiceCover",
+      "child": "ST_Clear access lower latch",
+      "max_vertex_displacement_mm": 93.68
+    }
+  ],
+  "limitations": [
+    "Outer dimensions from official specification. Interior and contact locations reconstructed from photos and diagrams.",
+    "Moving parts checked for rigid propagation at 190 mm lift and 38 degree hinge motion; kinematics and material optical constants are not measured.",
+    "The top tanks have translucent, independently modeled lids. Filled clear tank and empty waste tank are staged for the product shot."
+  ],
+  "assembled_robot_bvh_check": {
+    "position_mm": [
+      0,
+      26,
+      12
+    ],
+    "robot_meshes": 251,
+    "station_meshes": 191,
+    "method": "Evaluated-mesh BVH triangle crossings at the docked position. Contacts and brush support reported explicitly.",
+    "touching_mesh_pairs": [
+      [
+        "RF_Dust port spring door",
+        "ST_Dust transfer flap"
+      ],
+      [
+        "RF_Charging contact -61",
+        "ST_Spring contact -1"
+      ],
+      [
+        "RF_Charging contact 61",
+        "ST_Spring contact 1"
+      ]
+    ]
+  },
+  "surface_mesh_review": {
+    "tool": "blender-asset-qa / render profile",
+    "epsilon_mm": 0.02,
+    "object_contact_tolerance_mm": 0.5,
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "hidden back-to-back faces: ST_Optical veil raised crown<->ST_Optical veil cheek 1 (60 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Optical veil raised crown<->ST_Optical veil cheek -1 (60 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Detergent neck<->ST_Detergent refill cap (54 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Disinfectant neck<->ST_Disinfectant refill cap (50 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Optical veil lower bridge<->ST_Optical veil cheek -1 (17 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Optical veil lower bridge<->ST_Optical veil cheek 1 (17 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Wraparound smoke-clear side and rear walls<->ST_Dirty smoked top lid (15 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Wraparound smoke-clear side and rear walls<->ST_Clean smoked top lid (15 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Rear plant enclosure<->ST_Rear bulkhead screw 140 (14 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Rear plant enclosure<->ST_Rear bulkhead screw -120 (14 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Rear plant enclosure<->ST_Rear bulkhead screw -48 (14 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Rear plant enclosure<->ST_Rear bulkhead screw -146 (14 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Plinth • wheel ramp<->ST_Scalloped twin wash plate with branched gutters (6 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Tank shelf channel 1<->ST_Dirty tank clear shell (2 pairs) - delete to save tris",
+      "hidden back-to-back faces: ST_Tank shelf channel -1<->ST_Clean tank clear shell (1 pairs) - delete to save tris",
+      "6 parts fully enclosed, not touching (eyes/internals?): ['ST_Blower grille backing', 'ST_Cowl fastener -125 317', 'ST_Cowl fastener -125 369', 'ST_Cowl fastener 12 317', 'ST_Cowl fastener 12 369']"
+    ],
+    "warning_disposition": "Hidden mating faces and enclosed internal parts of the moulded housings were retained for individually selectable parts, doors and reservoirs. No visible external seam was reported as z-fighting."
+  },
+  "references": {
+    "shell": "DJI CRB2P China manual pp.8-9 and official 3531544/3531474",
+    "wash_plate": "https://www.mynewsdesk.com/uk/dji/images/four-way-high-pressure-water-flow-dot-jpg-3531523"
+  },
+  "actual_robot_approach_check": {
+    "description": "Evaluated mesh-pair BVH intersections at 13 axial approach samples, Z=12 mm, X=0, yaw 0. Contact springs may progressively engage near the final pose. Floor and ramp settling below Z=12 mm were not simulated.",
+    "poses": [
+      {
+        "y_mm": 365,
+        "crossings": []
+      },
+      {
+        "y_mm": 300,
+        "crossings": []
+      },
+      {
+        "y_mm": 251,
+        "crossings": [
+          [
+            "RF_Raised spun microfiber loops -1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Raised spun microfiber loops 1",
+            "ST_Wheel-track traction flutes"
+          ]
+        ]
+      },
+      {
+        "y_mm": 201,
+        "crossings": [
+          [
+            "RF_Raised spun microfiber loops -1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Raised spun microfiber loops 1",
+            "ST_Wheel-track traction flutes"
+          ]
+        ]
+      },
+      {
+        "y_mm": 151,
+        "crossings": [
+          [
+            "RF_Raised spun microfiber loops -1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Raised spun microfiber loops 1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Broken-chevron wheel tread -1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Broken-chevron wheel tread 1",
+            "ST_Wheel-track traction flutes"
+          ]
+        ]
+      },
+      {
+        "y_mm": 117,
+        "crossings": []
+      },
+      {
+        "y_mm": 85,
+        "crossings": [
+          [
+            "RF_Broken-chevron wheel tread -1",
+            "ST_Wheel-track traction flutes"
+          ],
+          [
+            "RF_Broken-chevron wheel tread 1",
+            "ST_Wheel-track traction flutes"
+          ]
+        ]
+      },
+      {
+        "y_mm": 62,
+        "crossings": []
+      },
+      {
+        "y_mm": 47,
+        "crossings": []
+      },
+      {
+        "y_mm": 35,
+        "crossings": []
+      },
+      {
+        "y_mm": 30,
+        "crossings": []
+      },
+      {
+        "y_mm": 27,
+        "crossings": []
+      },
+      {
+        "y_mm": 26,
+        "crossings": [
+          [
+            "RF_Dust port spring door",
+            "ST_Dust transfer flap"
+          ],
+          [
+            "RF_Charging contact -61",
+            "ST_Spring contact -1"
+          ],
+          [
+            "RF_Charging contact 61",
+            "ST_Spring contact 1"
+          ]
+        ]
+      }
+    ]
+  }
+}

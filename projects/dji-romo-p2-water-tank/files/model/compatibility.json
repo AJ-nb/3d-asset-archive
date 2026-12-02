@@ -1,0 +1,876 @@
+{
+  "pass": true,
+  "blender_version": "5.2.2 LTS",
+  "unit_metres_per_blender_unit": 1,
+  "source_script_sha256": {
+    "robot.py": "56a454a020d98611ef4ff81bb5f8234326ee23536cc5ecb338944c0fec5cb02c",
+    "station.py": "babcb05dcc75b878a0fcb21c2e8d0b11a0a7bfa4c06baa1b80ee585c05db1091"
+  },
+  "file_bytes": {
+    "ROMO-P2-assembly.blend": 1370061,
+    "ROMO-P2-motion.glb": 6538088
+  },
+  "file_sha256": {
+    "ROMO-P2-assembly.blend": "ddef64f82c5f081e08117cd08239eff6591facd978cf85839acd77917b0cc10f",
+    "ROMO-P2-motion.glb": "cdf4ee505af51d550884d75683bc49327c6b33e241910f7296f020f43ca52b1b"
+  },
+  "source_counts": {
+    "MESH": 329,
+    "CURVE": 109,
+    "FONT": 4,
+    "ARMATURE": 2,
+    "CAMERA": 0,
+    "LIGHT": 0
+  },
+  "camera_light_free": true,
+  "armature_controls": {
+    "Robot_Mechanical_Rig": [
+      "Mop_Sweep",
+      "Wheels_Drive",
+      "Brush_Spin",
+      "Climbing_Feet",
+      "Edge_Brush_Slide"
+    ],
+    "Station_Service_Rig": [
+      "Service_Cover",
+      "Clean_Tank_Lift",
+      "Clean_Tank_Handle",
+      "Dirty_Tank_Lift",
+      "Dirty_Tank_Handle",
+      "Wash_Tray_Slide"
+    ]
+  },
+  "native_actions": [
+    "01_Robot_motion",
+    "02_Station_service"
+  ],
+  "native_static_frame": 1,
+  "portable_animation": {
+    "clip": "ROMO P2 | Motion and service",
+    "duration_s": 5,
+    "authored_sample_rate_fps": 24,
+    "source_sample_count": 121,
+    "baked_rigid_nodes": [
+      "RF_BodyCarrier",
+      "RF_MechanicalFoot_L",
+      "RF_MechanicalFoot_R",
+      "RF_MopSwingPivot",
+      "RF_Mop_L",
+      "RF_Mop_R",
+      "RF_Roller_L",
+      "RF_Roller_R",
+      "RF_SideBrushMount_R",
+      "RF_SideBrushRotor_L",
+      "RF_SideBrushRotor_R",
+      "RF_Wheel_L",
+      "RF_Wheel_R",
+      "ST_FrontServiceCover",
+      "ST_TankClean_Handle",
+      "ST_TankClean_Lift",
+      "ST_TankDirty_Handle",
+      "ST_TankDirty_Lift",
+      "ST_WashTray_Remove"
+    ],
+    "glTF_animation_target_count": 19,
+    "glTF_channel_count": 19,
+    "skins": 0
+  },
+  "portable_content": {
+    "nodes": 488,
+    "meshes": 442,
+    "materials": 37,
+    "alpha_BLEND_materials": [
+      "RF_Smoked optical mask",
+      "RF_Clear polished lips",
+      "RF_Clear molded shell",
+      "ST | moulded glass edge",
+      "ST | polished optical cover",
+      "ST | clear tank walls",
+      "ST | clean tank fluid",
+      "ST | smoke crown and tank rims"
+    ],
+    "curves_and_text_converted": 113,
+    "extensions_used": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_transmission",
+      "KHR_materials_emissive_strength",
+      "KHR_materials_ior"
+    ],
+    "extensions_required": []
+  },
+  "axis_check": {
+    "source": "+X robot right, +Y forward, +Z up",
+    "glTF": "+X robot right, -Z forward, +Y up",
+    "raw_glTF_node_translations_m": {
+      "RF_Caster cup": [
+        0,
+        0.019200000911951065,
+        -0.13300000131130219
+      ],
+      "RobotRoot": [
+        0,
+        0,
+        0
+      ],
+      "StationRoot": [
+        -0.5049999952316284,
+        0,
+        0.04500000178813934
+      ]
+    }
+  },
+  "neutral_bounds_source": {
+    "RobotRoot": {
+      "min_m": [
+        -0.1754920780658722,
+        -0.17550000548362732,
+        -2.7538174518504377e-10
+      ],
+      "max_m": [
+        0.1754920780658722,
+        0.17550000548362732,
+        0.09799999743700027
+      ],
+      "size_mm": [
+        350.984,
+        351,
+        98
+      ]
+    },
+    "StationRoot": {
+      "min_m": [
+        -0.7174999713897705,
+        -0.27149999141693115,
+        0
+      ],
+      "max_m": [
+        -0.29249998927116394,
+        0.18150000274181366,
+        0.4400000274181366
+      ],
+      "size_mm": [
+        425,
+        453,
+        440
+      ]
+    }
+  },
+  "neutral_bounds_round_trip": {
+    "RobotRoot": {
+      "min_m": [
+        -0.1754920780658722,
+        -0.17550000548362732,
+        -1.7777833649645913e-9
+      ],
+      "max_m": [
+        0.1754920780658722,
+        0.17550000548362732,
+        0.09799999743700027
+      ],
+      "size_mm": [
+        350.984,
+        351,
+        98
+      ]
+    },
+    "StationRoot": {
+      "min_m": [
+        -0.7174999713897705,
+        -0.27149999141693115,
+        0
+      ],
+      "max_m": [
+        -0.29249998927116394,
+        0.18150000274181366,
+        0.4400000274181366
+      ],
+      "size_mm": [
+        425,
+        453,
+        440
+      ]
+    }
+  },
+  "engine_check": "Parsed and sampled independently with the three.js GLTFLoader and AnimationMixer in Node.js, in addition to the Blender round-trip. This tests transforms and animation, with no GPU render. Unity and Unreal were not run.",
+  "round_trip": {
+    "sampled_frames": {
+      "1": {
+        "maximum_translation_error_mm": 0,
+        "maximum_angle_error_degrees": 0,
+        "maximum_scale_vector_error": 0,
+        "world_mop_R_m": [
+          0.069,
+          -0.095,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.245
+        ],
+        "world_front_cover_rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.009
+        ],
+        "world_handles_x_degrees": {
+          "Clean": 0,
+          "Dirty": 0
+        }
+      },
+      "31": {
+        "maximum_translation_error_mm": 0.000027,
+        "maximum_angle_error_degrees": 0.000022,
+        "maximum_scale_vector_error": 1.7e-7,
+        "world_mop_R_m": [
+          0.189,
+          -0.087,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.245
+        ],
+        "world_front_cover_rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.009
+        ],
+        "world_handles_x_degrees": {
+          "Clean": 0,
+          "Dirty": 0
+        }
+      },
+      "51": {
+        "maximum_translation_error_mm": 0.000033,
+        "maximum_angle_error_degrees": 0.000029,
+        "maximum_scale_vector_error": 1.7e-7,
+        "world_mop_R_m": [
+          0.1530444,
+          -0.1216263,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.245
+        ],
+        "world_front_cover_rotation_degrees": [
+          12.6051,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.009
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -61.879444,
+          "Dirty": -51.5662
+        }
+      },
+      "54": {
+        "maximum_translation_error_mm": 0.000033,
+        "maximum_angle_error_degrees": 0.000028,
+        "maximum_scale_vector_error": 2.5e-7,
+        "world_mop_R_m": [
+          0.1593336,
+          -0.1186339,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.2511364
+        ],
+        "world_front_cover_rotation_degrees": [
+          17.1366,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.015
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -61.879444,
+          "Dirty": -51.5662
+        }
+      },
+      "57": {
+        "maximum_translation_error_mm": 0.000015,
+        "maximum_angle_error_degrees": 0.000022,
+        "maximum_scale_vector_error": 8e-8,
+        "world_mop_R_m": [
+          0.1652859,
+          -0.1150177,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.2572727
+        ],
+        "world_front_cover_rotation_degrees": [
+          21.6682,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.021
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -61.879444,
+          "Dirty": -51.5662
+        }
+      },
+      "73": {
+        "maximum_translation_error_mm": 0.00003,
+        "maximum_angle_error_degrees": 0.000023,
+        "maximum_scale_vector_error": 8e-8,
+        "world_mop_R_m": [
+          0.189,
+          -0.087,
+          0.0203446
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.29
+        ],
+        "world_front_cover_rotation_degrees": [
+          45.8366,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.0073902,
+          0.021
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -61.879444,
+          "Dirty": -51.5662
+        }
+      },
+      "97": {
+        "maximum_translation_error_mm": 0.00003,
+        "maximum_angle_error_degrees": 0.000022,
+        "maximum_scale_vector_error": 3.4e-7,
+        "world_mop_R_m": [
+          0.0936153,
+          -0.1182466,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.325
+        ],
+        "world_front_cover_rotation_degrees": [
+          45.8366,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          0.267,
+          0.021
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -61.879444,
+          "Dirty": -51.5662
+        }
+      },
+      "109": {
+        "maximum_translation_error_mm": 0.00003,
+        "maximum_angle_error_degrees": 0.00002,
+        "maximum_scale_vector_error": 8e-8,
+        "world_mop_R_m": [
+          0.0798471,
+          -0.1081698,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.285
+        ],
+        "world_front_cover_rotation_degrees": [
+          22.9183,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          0.017,
+          0.021
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -30.939722,
+          "Dirty": -25.783102
+        }
+      },
+      "115": {
+        "maximum_translation_error_mm": 0.00003,
+        "maximum_angle_error_degrees": 0.000019,
+        "maximum_scale_vector_error": 1.7e-7,
+        "world_mop_R_m": [
+          0.0740115,
+          -0.1019243,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.265
+        ],
+        "world_front_cover_rotation_degrees": [
+          11.4592,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.021
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -15.469863,
+          "Dirty": -12.891552
+        }
+      },
+      "118": {
+        "maximum_translation_error_mm": 0.00003,
+        "maximum_angle_error_degrees": 0.000015,
+        "maximum_scale_vector_error": 8e-8,
+        "world_mop_R_m": [
+          0.0713975,
+          -0.0985405,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.255
+        ],
+        "world_front_cover_rotation_degrees": [
+          5.7296,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.015
+        ],
+        "world_handles_x_degrees": {
+          "Clean": -7.734933,
+          "Dirty": -6.445776
+        }
+      },
+      "121": {
+        "maximum_translation_error_mm": 0,
+        "maximum_angle_error_degrees": 0.000015,
+        "maximum_scale_vector_error": 0,
+        "world_mop_R_m": [
+          0.069,
+          -0.095,
+          0
+        ],
+        "world_clean_tank_m": [
+          -0.5895,
+          -0.157,
+          0.245
+        ],
+        "world_front_cover_rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "world_wash_tray_m": [
+          -0.505,
+          -0.108,
+          0.009
+        ],
+        "world_handles_x_degrees": {
+          "Clean": 0,
+          "Dirty": 0
+        }
+      }
+    },
+    "named_objects_compared": [
+      "RF_BodyCarrier",
+      "RF_Caster cup",
+      "RF_MechanicalFoot_L",
+      "RF_MechanicalFoot_R",
+      "RF_MopSwingPivot",
+      "RF_Mop_L",
+      "RF_Mop_R",
+      "RF_Roller_L",
+      "RF_Roller_R",
+      "RF_SideBrushMount_R",
+      "RF_SideBrushRotor_L",
+      "RF_SideBrushRotor_R",
+      "RF_Wheel_L",
+      "RF_Wheel_R",
+      "RobotRoot",
+      "ST_FrontServiceCover",
+      "ST_TankClean_Handle",
+      "ST_TankClean_Lid",
+      "ST_TankClean_Lift",
+      "ST_TankDirty_Handle",
+      "ST_TankDirty_Lid",
+      "ST_TankDirty_Lift",
+      "ST_WashTray_Remove",
+      "StationRoot"
+    ],
+    "maximum_translation_error_mm": 0.00003332000937312528,
+    "maximum_rotation_error_degrees": 0.00002897803855618533,
+    "maximum_scale_vector_error": 3.371747880871523e-7,
+    "maximum_neutral_extent_error_mm": 0
+  },
+  "compatibility_limits": [
+    "The source keeps native pose controls, NLA, driver expressions, bevels, procedural grain and transparent surface mixes. The GLB carries rigid transform animation and triangulated evaluated geometry; native authoring controls and drivers are only in the BLEND.",
+    "Portable clear shells use glTF alpha blending. Surface micro-noise and fine procedural fiber shading reduce to a PBR base colour/roughness; actual modeled yarn, tread, optical details and lettering remain geometry. Transparent sorting and optical contrast may differ by viewer.",
+    "The reference-based hinge locations and service travel are presentation values; model-format checks do not validate physical tolerances."
+  ],
+  "native_reopen": {
+    "pass": true,
+    "saved_frame": 1,
+    "nla_tracks": [
+      "01_Robot_motion",
+      "02_Station_service"
+    ],
+    "valid_drivers": 20,
+    "total_drivers": 20,
+    "world_mop_R_at_frame_73_m": [
+      0.189,
+      -0.087,
+      0.0203446
+    ],
+    "world_clean_tank_at_frame_73_m": [
+      -0.5895,
+      -0.157,
+      0.29
+    ],
+    "world_mop_R_at_frame_1_root_mop_swing_only_m": [
+      0.189,
+      -0.087,
+      0
+    ]
+  },
+  "manual_edit_limits": {
+    "pass": true,
+    "unit_test_report": "rig-limit-validation.json",
+    "bounded_channels": 9,
+    "continuous_channels": 2,
+    "native_limit_owner_space": "LOCAL",
+    "range_basis": "Authoring travels only. Tray rises 12 mm and translates 375 mm in this exploded view to clear the modeled front landing. The DJI water-tank maintenance guide describes inspection and wiping of the washboard; whole-tray removal is not specified. No hardware travel or clearance was measured."
+  },
+  "three_runtime": {
+    "pass": true,
+    "revision": "180",
+    "mesh_primitives": 442,
+    "animation_tracks": 19,
+    "clip_duration_s": 5,
+    "maximum_reference_point_error_mm": 0.00007400866891653803,
+    "maximum_angle_error_degrees": 0.000051972753610129985,
+    "maximum_neutral_extent_error_mm": 0.00015613174440431976,
+    "axis": "+X robot right, -Z forward, +Y up",
+    "sampled_frames": {
+      "1": {
+        "mop_R_world_xyz_m": [
+          0.0690000057220459,
+          0,
+          0.0949999988079071
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.24500000476837158,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 0,
+        "handle_angles_degrees": {
+          "Clean": 0,
+          "Dirty": 0
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.009000000543892384,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.000012268715201622196,
+        "angle_error_degrees": 0
+      },
+      "31": {
+        "mop_R_world_xyz_m": [
+          0.18900000886405072,
+          0,
+          0.08699997590972593
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.24500000476837158,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 0,
+        "handle_angles_degrees": {
+          "Clean": 0,
+          "Dirty": 0
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.009000000543892384,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.000025669294881718864,
+        "angle_error_degrees": 0
+      },
+      "51": {
+        "mop_R_world_xyz_m": [
+          0.15304445220990007,
+          0,
+          0.12162635245387889
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.24500000866975535,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 12.605078503505759,
+        "handle_angles_degrees": {
+          "Clean": -61.87946473084392,
+          "Dirty": -51.566213835075175
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.009000002239309846,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.00007400866891653803,
+        "angle_error_degrees": 0.000021496494241546316
+      },
+      "54": {
+        "mop_R_world_xyz_m": [
+          0.15933357278067292,
+          0,
+          0.11863394578909597
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.2511363664540266,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 17.13665197275361,
+        "handle_angles_degrees": {
+          "Clean": -61.87946473084392,
+          "Dirty": -51.566218073761135
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.015000005174835511,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.00005326849984924606,
+        "angle_error_degrees": 0.000051972753610129985
+      },
+      "57": {
+        "mop_R_world_xyz_m": [
+          0.16528591355806177,
+          0,
+          0.11501773507901239
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.25727272423829783,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 21.668227845118068,
+        "handle_angles_degrees": {
+          "Clean": -61.87945319854496,
+          "Dirty": -51.566218073761135
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.020999999716877937,
+          0.10799999080783505
+        ],
+        "position_error_mm": 0.000037607953265306414,
+        "angle_error_degrees": 0.000027845118069080854
+      },
+      "73": {
+        "mop_R_world_xyz_m": [
+          0.1890000042468375,
+          0.02034461870789528,
+          0.08699999542993156
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.28999999165534973,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 45.836615634761046,
+        "handle_angles_degrees": {
+          "Clean": -61.87945319854496,
+          "Dirty": -51.566218073761135
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.020999999716877937,
+          0.007390249520540237
+        ],
+        "position_error_mm": 0.000049750391265349204,
+        "angle_error_degrees": 0.000018073761133052813
+      },
+      "97": {
+        "mop_R_world_xyz_m": [
+          0.09361530567993168,
+          0,
+          0.11824660473287774
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.32499998807907104,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 45.836615634761046,
+        "handle_angles_degrees": {
+          "Clean": -61.87945319854496,
+          "Dirty": -51.566218073761135
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.020999999716877937,
+          -0.2669999748468399
+        ],
+        "position_error_mm": 0.000025602714489383283,
+        "angle_error_degrees": 0.000018073761133052813
+      },
+      "109": {
+        "mop_R_world_xyz_m": [
+          0.07984712926652815,
+          0,
+          0.10816982321495519
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.2849999964237213,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 22.9183102281305,
+        "handle_angles_degrees": {
+          "Clean": -30.93971850073522,
+          "Dirty": -25.783116372760738
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.020999999716877937,
+          -0.017000004649162292
+        ],
+        "position_error_mm": 0.000037355907355577145,
+        "angle_error_degrees": 0.000014372760738012857
+      },
+      "115": {
+        "mop_R_world_xyz_m": [
+          0.07401147077592665,
+          0,
+          0.10192432263914888
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.26500001549720764,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 11.459152256699216,
+        "handle_angles_degrees": {
+          "Clean": -15.469864484490438,
+          "Dirty": -12.891554986491064
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.020999999716877937,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.00003696724935807248,
+        "angle_error_degrees": 0.00004774330078305411
+      },
+      "118": {
+        "mop_R_world_xyz_m": [
+          0.07139751120300392,
+          0,
+          0.09854049139888355
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.2549999952316284,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 5.729575820143092,
+        "handle_angles_degrees": {
+          "Clean": -7.734932422275668,
+          "Dirty": -6.445778642610431
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.015000001527369022,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.000014123969024597894,
+        "angle_error_degrees": 0.00002417985690783553
+      },
+      "121": {
+        "mop_R_world_xyz_m": [
+          0.06900000565391506,
+          0,
+          0.09499999870019336
+        ],
+        "clean_tank_world_xyz_m": [
+          -0.5895000100135803,
+          0.24500000476837158,
+          0.15700000524520874
+        ],
+        "front_cover_angle_degrees": 0,
+        "handle_angles_degrees": {
+          "Clean": 0,
+          "Dirty": -2.1344384411833514e-7
+        },
+        "wash_tray_world_xyz_m": [
+          -0.5049999952316284,
+          0.009000000543892384,
+          0.1080000028014183
+        ],
+        "position_error_mm": 0.000012268715201622196,
+        "angle_error_degrees": 2.1344384411833514e-7
+      }
+    }
+  },
+  "khronos_validator": {
+    "version": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 115,
+    "hints": 0,
+    "truncated": false,
+    "message_counts": {
+      "UNUSED_OBJECT": 115
+    },
+    "UV_sets_preserved_without_textures": 115,
+    "examples": []
+  }
+}

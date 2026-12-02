@@ -1,0 +1,111 @@
+{
+  "wide": {
+    "pass": true,
+    "frames": 432,
+    "native_dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "duration_seconds": 18,
+    "distinct_binary_frames": 385,
+    "final_static_range": [
+      385,
+      432
+    ],
+    "endboard_384_to_385_mean_change_0_to_255": 0.03707,
+    "shot_pixel_change_mean_0_to_255": {
+      "1": 1.6261,
+      "43": 0.3373,
+      "85": 2.3147,
+      "115": 5.3107,
+      "160": 2.2244,
+      "193": 2.5158,
+      "241": 3.5185,
+      "289": 1.8529,
+      "331": 0.0785,
+      "361": 0.8712,
+      "385": 0.0
+    },
+    "errors": [],
+    "camera_revision_check": {
+      "approved_intervals": [
+        [
+          1,
+          42
+        ],
+        [
+          193,
+          240
+        ],
+        [
+          361,
+          384
+        ]
+      ],
+      "changed_frames_in_intervals": [
+        42,
+        48,
+        24
+      ],
+      "unaffected_frames_binary_identical": 318,
+      "unexpected_changes": [],
+      "original_hold_binary_identical": true
+    }
+  },
+  "vertical": {
+    "pass": true,
+    "frames": 432,
+    "native_dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "duration_seconds": 18,
+    "distinct_binary_frames": 385,
+    "final_static_range": [
+      385,
+      432
+    ],
+    "endboard_384_to_385_mean_change_0_to_255": 0.03284,
+    "shot_pixel_change_mean_0_to_255": {
+      "1": 1.0106,
+      "43": 0.4783,
+      "85": 1.5231,
+      "115": 4.1002,
+      "160": 1.4225,
+      "193": 1.4169,
+      "241": 2.2689,
+      "289": 3.1838,
+      "331": 0.0499,
+      "361": 0.7609,
+      "385": 0.0
+    },
+    "errors": [],
+    "camera_revision_check": {
+      "approved_intervals": [
+        [
+          1,
+          42
+        ],
+        [
+          193,
+          240
+        ],
+        [
+          361,
+          384
+        ]
+      ],
+      "changed_frames_in_intervals": [
+        42,
+        48,
+        24
+      ],
+      "unaffected_frames_binary_identical": 318,
+      "unexpected_changes": [],
+      "original_hold_binary_identical": true
+    }
+  },
+  "pass": true
+}
