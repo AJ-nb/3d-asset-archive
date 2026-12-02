@@ -1,0 +1,11 @@
+{
+  "plate": "tall.mp4",
+  "width": 1080,
+  "height": 1920,
+  "frames": 288,
+  "rate": 24,
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "bundle_sha256": "9a275fbd615eda79dd3f82ea1ae9e5e302240aee56ecdbb084615011f65053fa",
+  "video_sha256": "a1309b82efda5d9da034bb4a84f64269b9c54f61b2c8819696fa163f096cc3ab",
+  "complete": true
+}

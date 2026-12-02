@@ -1,0 +1,689 @@
+{
+  "wide": {
+    "file": "wide.mp4",
+    "sha256": "da92c4f54a46286c5ed7eaf39ece133eaf003815aa22283e7ceb32b76bbdd34b",
+    "video": {
+      "codec": "h264",
+      "raster": [
+        1920,
+        1080
+      ],
+      "decodedFrames": 576,
+      "seconds": 24.0,
+      "fps": "24/1",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "colorTransfer": "bt709",
+      "colorPrimaries": "bt709",
+      "firstPts": 0.0,
+      "lastPts": 23.958333,
+      "maximumFrameStepErrorMicroseconds": 0.666666667349658,
+      "minLumaStdDEV": 40.97382092333215,
+      "minP99MinusP01": 161.0,
+      "endHoldStartFrame": 528,
+      "endHoldFrames": 48,
+      "endHoldMaxAdjacentMeanAbsRGB": 0.030381944444444444,
+      "endHoldMaxMeanAbsRGBFromItsStart": 0.05375514403292181,
+      "flatFrameCount": 0
+    },
+    "audio": {
+      "reference": "wide-mix.wav",
+      "referenceSHA256": "621a4046cb9580bb7aa8bb27448e5496c0df8469402c9693426a01e026e87f2d",
+      "referenceSamples": 1152000,
+      "decodedSamples": 1152000,
+      "decodedPaddingSamples": 0,
+      "sampleLags": [
+        0,
+        0,
+        0
+      ],
+      "windowStartSeconds": [
+        0.35,
+        9.84,
+        21.45
+      ],
+      "medianLagSamples": 0,
+      "positiveLagMeans": "movie audio is late",
+      "streamStartDifferenceMS": 0.0,
+      "presentationLagMS": 0.0,
+      "alignedPearsonPerChannel": [
+        0.999960590900748,
+        0.9999597407885428
+      ],
+      "alignedSignalToErrorDB": [
+        40.993645235902385,
+        40.90999869603357
+      ],
+      "latestSoundCueCorrelations": {
+        "stamp": [
+          0.9997299421029247,
+          0.9999444313930618
+        ],
+        "send": [
+          0.9998125755455468,
+          0.9998211440585877
+        ],
+        "receipt": [
+          0.9994491111991125,
+          0.9997303537041148
+        ]
+      },
+      "movieAACPacketSHA256": "34edb902669505652369a66b2912fc44c58196a0af42b0fc80dd9b6c62f7c0fe",
+      "fresh256kAACPacketSHA256": "34edb902669505652369a66b2912fc44c58196a0af42b0fc80dd9b6c62f7c0fe",
+      "AACPacketPayloadMatchesFreshReferenceEncode": true
+    },
+    "previous": "X7-Max-film.mp4",
+    "matchedTimeComparisons": [
+      {
+        "frame": 40,
+        "seconds": 1.6667,
+        "meanAbsoluteRGB": 117.57275591563786,
+        "centralMeanAbsoluteRGB": 110.95907636031093,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9931520061728395,
+        "centralGradientHashDifferences": 282,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 127,
+        "seconds": 5.2917,
+        "meanAbsoluteRGB": 60.24402006172839,
+        "centralMeanAbsoluteRGB": 54.219393004115226,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9123746141975309,
+        "centralGradientHashDifferences": 247,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 195,
+        "seconds": 8.125,
+        "meanAbsoluteRGB": 48.33921682098765,
+        "centralMeanAbsoluteRGB": 52.88585962505716,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8299093364197531,
+        "centralGradientHashDifferences": 253,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 329,
+        "seconds": 13.7083,
+        "meanAbsoluteRGB": 49.51475694444444,
+        "centralMeanAbsoluteRGB": 54.037379972565155,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.6749131944444444,
+        "centralGradientHashDifferences": 266,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 401,
+        "seconds": 16.7083,
+        "meanAbsoluteRGB": 51.87188143004115,
+        "centralMeanAbsoluteRGB": 57.327389117512574,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.6721643518518519,
+        "centralGradientHashDifferences": 272,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 540,
+        "seconds": 22.5,
+        "meanAbsoluteRGB": 26.507298096707817,
+        "centralMeanAbsoluteRGB": 28.890460676726107,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.6600115740740741,
+        "centralGradientHashDifferences": 166,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      }
+    ],
+    "titledVsCleanMeanAbsoluteRGBAtSampleFrames": [
+      21.131237139917694,
+      27.485500257201647,
+      13.59079218106996,
+      15.300958076131687,
+      14.500080375514404,
+      14.603459362139917
+    ]
+  },
+  "wide-clean": {
+    "file": "wide-clean.mp4",
+    "sha256": "00e26a6c7726359b883a046b56ede07ab4dab08640700dcbaf9aadd3222f8ab3",
+    "video": {
+      "codec": "h264",
+      "raster": [
+        1920,
+        1080
+      ],
+      "decodedFrames": 576,
+      "seconds": 24.0,
+      "fps": "24/1",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "colorTransfer": "bt709",
+      "colorPrimaries": "bt709",
+      "firstPts": 0.0,
+      "lastPts": 23.958333,
+      "maximumFrameStepErrorMicroseconds": 0.666666667349658,
+      "minLumaStdDEV": 35.25814811012261,
+      "minP99MinusP01": 161.0,
+      "endHoldStartFrame": 528,
+      "endHoldFrames": 48,
+      "endHoldMaxAdjacentMeanAbsRGB": 0.026572145061728395,
+      "endHoldMaxMeanAbsRGBFromItsStart": 0.03893389917695473,
+      "flatFrameCount": 0
+    },
+    "audio": {
+      "reference": "wide-mix.wav",
+      "referenceSHA256": "621a4046cb9580bb7aa8bb27448e5496c0df8469402c9693426a01e026e87f2d",
+      "referenceSamples": 1152000,
+      "decodedSamples": 1152000,
+      "decodedPaddingSamples": 0,
+      "sampleLags": [
+        0,
+        0,
+        0
+      ],
+      "windowStartSeconds": [
+        0.35,
+        9.84,
+        21.45
+      ],
+      "medianLagSamples": 0,
+      "positiveLagMeans": "movie audio is late",
+      "streamStartDifferenceMS": 0.0,
+      "presentationLagMS": 0.0,
+      "alignedPearsonPerChannel": [
+        0.999960590900748,
+        0.9999597407885428
+      ],
+      "alignedSignalToErrorDB": [
+        40.993645235902385,
+        40.90999869603357
+      ],
+      "latestSoundCueCorrelations": {
+        "stamp": [
+          0.9997299421029247,
+          0.9999444313930618
+        ],
+        "send": [
+          0.9998125755455468,
+          0.9998211440585877
+        ],
+        "receipt": [
+          0.9994491111991125,
+          0.9997303537041148
+        ]
+      },
+      "movieAACPacketSHA256": "34edb902669505652369a66b2912fc44c58196a0af42b0fc80dd9b6c62f7c0fe",
+      "fresh256kAACPacketSHA256": "34edb902669505652369a66b2912fc44c58196a0af42b0fc80dd9b6c62f7c0fe",
+      "AACPacketPayloadMatchesFreshReferenceEncode": true
+    },
+    "previous": "X7-Max-film-clean.mp4",
+    "matchedTimeComparisons": [
+      {
+        "frame": 40,
+        "seconds": 1.6667,
+        "meanAbsoluteRGB": 101.50205761316873,
+        "centralMeanAbsoluteRGB": 98.36168267032464,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9703896604938271,
+        "centralGradientHashDifferences": 267,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 127,
+        "seconds": 5.2917,
+        "meanAbsoluteRGB": 47.77043145576132,
+        "centralMeanAbsoluteRGB": 48.767861225422955,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9273726851851852,
+        "centralGradientHashDifferences": 250,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 195,
+        "seconds": 8.125,
+        "meanAbsoluteRGB": 42.024160879629626,
+        "centralMeanAbsoluteRGB": 46.34127800640146,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.7339409722222222,
+        "centralGradientHashDifferences": 246,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 329,
+        "seconds": 13.7083,
+        "meanAbsoluteRGB": 53.905365869341566,
+        "centralMeanAbsoluteRGB": 56.031007087334245,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9383198302469136,
+        "centralGradientHashDifferences": 237,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 401,
+        "seconds": 16.7083,
+        "meanAbsoluteRGB": 54.71026234567901,
+        "centralMeanAbsoluteRGB": 56.14911979881116,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.7827932098765432,
+        "centralGradientHashDifferences": 265,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 540,
+        "seconds": 22.5,
+        "meanAbsoluteRGB": 29.429092721193417,
+        "centralMeanAbsoluteRGB": 31.75837334247828,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8860918209876543,
+        "centralGradientHashDifferences": 149,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      }
+    ]
+  },
+  "tall": {
+    "file": "tall.mp4",
+    "sha256": "ac6551b3b2c3cbf77a90ac1a2bdf16472e3384a81310f7a77f590d6dcfbf2552",
+    "video": {
+      "codec": "h264",
+      "raster": [
+        1080,
+        1920
+      ],
+      "decodedFrames": 288,
+      "seconds": 12.0,
+      "fps": "24/1",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "colorTransfer": "bt709",
+      "colorPrimaries": "bt709",
+      "firstPts": 0.0,
+      "lastPts": 11.958333,
+      "maximumFrameStepErrorMicroseconds": 0.666666667349658,
+      "minLumaStdDEV": 38.53681284238638,
+      "minP99MinusP01": 149.0,
+      "endHoldStartFrame": 261,
+      "endHoldFrames": 27,
+      "endHoldMaxAdjacentMeanAbsRGB": 0.07671039094650206,
+      "endHoldMaxMeanAbsRGBFromItsStart": 0.10887667181069959,
+      "flatFrameCount": 0
+    },
+    "audio": {
+      "reference": "tall-mix.wav",
+      "referenceSHA256": "fe62583fcfffc56a5a0b187dec2ec5f20268d53ae1f3f12fda652c9ee2264f3a",
+      "referenceSamples": 576000,
+      "decodedSamples": 576000,
+      "decodedPaddingSamples": 0,
+      "sampleLags": [
+        0,
+        0,
+        0
+      ],
+      "windowStartSeconds": [
+        0.35,
+        4.92,
+        9.45
+      ],
+      "medianLagSamples": 0,
+      "positiveLagMeans": "movie audio is late",
+      "streamStartDifferenceMS": 0.0,
+      "presentationLagMS": 0.0,
+      "alignedPearsonPerChannel": [
+        0.999981351274412,
+        0.9999786093377481
+      ],
+      "alignedSignalToErrorDB": [
+        44.24320074267051,
+        43.64157709252164
+      ],
+      "latestSoundCueCorrelations": {
+        "stamp": [
+          0.9997767999391065,
+          0.999710615527195
+        ],
+        "send": [
+          0.9999731083412033,
+          0.9999806481798718
+        ],
+        "receipt": [
+          0.9999441995322744,
+          0.9999548111249515
+        ]
+      },
+      "movieAACPacketSHA256": "5254b20a652f281f30f00584bcff3064bdde0477dd5e6c0cf770036933709636",
+      "fresh256kAACPacketSHA256": "5254b20a652f281f30f00584bcff3064bdde0477dd5e6c0cf770036933709636",
+      "AACPacketPayloadMatchesFreshReferenceEncode": true
+    },
+    "previous": "X7-Max-feature.mp4",
+    "matchedTimeComparisons": [
+      {
+        "frame": 33,
+        "seconds": 1.375,
+        "meanAbsoluteRGB": 58.07852687757202,
+        "centralMeanAbsoluteRGB": 64.28032121627801,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9344618055555556,
+        "centralGradientHashDifferences": 296,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 100,
+        "seconds": 4.1667,
+        "meanAbsoluteRGB": 92.85426311728395,
+        "centralMeanAbsoluteRGB": 95.144890260631,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9583815586419753,
+        "centralGradientHashDifferences": 269,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 151,
+        "seconds": 6.2917,
+        "meanAbsoluteRGB": 69.7876478909465,
+        "centralMeanAbsoluteRGB": 76.478252171925,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.7670717592592593,
+        "centralGradientHashDifferences": 257,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 227,
+        "seconds": 9.4583,
+        "meanAbsoluteRGB": 49.980838477366255,
+        "centralMeanAbsoluteRGB": 65.4325845907636,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9127121913580247,
+        "centralGradientHashDifferences": 263,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 243,
+        "seconds": 10.125,
+        "meanAbsoluteRGB": 41.57934670781893,
+        "centralMeanAbsoluteRGB": 53.43509945130315,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8573495370370371,
+        "centralGradientHashDifferences": 258,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 272,
+        "seconds": 11.3333,
+        "meanAbsoluteRGB": 38.48242991255144,
+        "centralMeanAbsoluteRGB": 49.67704046639232,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8086902006172839,
+        "centralGradientHashDifferences": 242,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      }
+    ],
+    "titledVsCleanMeanAbsoluteRGBAtSampleFrames": [
+      16.354134516460906,
+      5.337962962962963,
+      14.152665252057613,
+      6.724713863168724,
+      17.598508230452676,
+      16.80732381687243
+    ]
+  },
+  "tall-clean": {
+    "file": "tall-clean.mp4",
+    "sha256": "cacc7b4374ea3552e2436a5056d43e6f0ba56bd3ce1fd897ab908e0be9b3cedb",
+    "video": {
+      "codec": "h264",
+      "raster": [
+        1080,
+        1920
+      ],
+      "decodedFrames": 288,
+      "seconds": 12.0,
+      "fps": "24/1",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "colorTransfer": "bt709",
+      "colorPrimaries": "bt709",
+      "firstPts": 0.0,
+      "lastPts": 11.958333,
+      "maximumFrameStepErrorMicroseconds": 0.666666667349658,
+      "minLumaStdDEV": 32.20221281143841,
+      "minP99MinusP01": 137.0,
+      "endHoldStartFrame": 261,
+      "endHoldFrames": 27,
+      "endHoldMaxAdjacentMeanAbsRGB": 0.04293659979423868,
+      "endHoldMaxMeanAbsRGBFromItsStart": 0.08413708847736626,
+      "flatFrameCount": 0
+    },
+    "audio": {
+      "reference": "tall-mix.wav",
+      "referenceSHA256": "fe62583fcfffc56a5a0b187dec2ec5f20268d53ae1f3f12fda652c9ee2264f3a",
+      "referenceSamples": 576000,
+      "decodedSamples": 576000,
+      "decodedPaddingSamples": 0,
+      "sampleLags": [
+        0,
+        0,
+        0
+      ],
+      "windowStartSeconds": [
+        0.35,
+        4.92,
+        9.45
+      ],
+      "medianLagSamples": 0,
+      "positiveLagMeans": "movie audio is late",
+      "streamStartDifferenceMS": 0.0,
+      "presentationLagMS": 0.0,
+      "alignedPearsonPerChannel": [
+        0.999981351274412,
+        0.9999786093377481
+      ],
+      "alignedSignalToErrorDB": [
+        44.24320074267051,
+        43.64157709252164
+      ],
+      "latestSoundCueCorrelations": {
+        "stamp": [
+          0.9997767999391065,
+          0.999710615527195
+        ],
+        "send": [
+          0.9999731083412033,
+          0.9999806481798718
+        ],
+        "receipt": [
+          0.9999441995322744,
+          0.9999548111249515
+        ]
+      },
+      "movieAACPacketSHA256": "5254b20a652f281f30f00584bcff3064bdde0477dd5e6c0cf770036933709636",
+      "fresh256kAACPacketSHA256": "5254b20a652f281f30f00584bcff3064bdde0477dd5e6c0cf770036933709636",
+      "AACPacketPayloadMatchesFreshReferenceEncode": true
+    },
+    "previous": "X7-Max-feature-clean.mp4",
+    "matchedTimeComparisons": [
+      {
+        "frame": 33,
+        "seconds": 1.375,
+        "meanAbsoluteRGB": 63.34506815843621,
+        "centralMeanAbsoluteRGB": 64.36402606310014,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9771894290123457,
+        "centralGradientHashDifferences": 285,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 100,
+        "seconds": 4.1667,
+        "meanAbsoluteRGB": 93.67115162037037,
+        "centralMeanAbsoluteRGB": 95.92709762231367,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9569347993827161,
+        "centralGradientHashDifferences": 246,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 151,
+        "seconds": 6.2917,
+        "meanAbsoluteRGB": 76.36649627057614,
+        "centralMeanAbsoluteRGB": 87.71799268404207,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8286554783950617,
+        "centralGradientHashDifferences": 274,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 227,
+        "seconds": 9.4583,
+        "meanAbsoluteRGB": 46.625369727366255,
+        "centralMeanAbsoluteRGB": 62.854252400548695,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.9311824845679012,
+        "centralGradientHashDifferences": 263,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 243,
+        "seconds": 10.125,
+        "meanAbsoluteRGB": 45.639274691358025,
+        "centralMeanAbsoluteRGB": 53.460419524462736,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8914930555555556,
+        "centralGradientHashDifferences": 260,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      },
+      {
+        "frame": 272,
+        "seconds": 11.3333,
+        "meanAbsoluteRGB": 43.98622363683128,
+        "centralMeanAbsoluteRGB": 50.44593049839963,
+        "fractionPixelsMaxChannelDeltaAtLeast16": 0.8684895833333334,
+        "centralGradientHashDifferences": 249,
+        "hashBits": 544,
+        "tinyFrameExactMatch": false
+      }
+    ]
+  },
+  "motionPreview": {
+    "source": "wide.mp4",
+    "frameRangesExclusiveEnd": [
+      [
+        32,
+        46
+      ],
+      [
+        120,
+        144
+      ],
+      [
+        174,
+        190
+      ],
+      [
+        268,
+        284
+      ],
+      [
+        320,
+        342
+      ],
+      [
+        386,
+        400
+      ],
+      [
+        506,
+        532
+      ]
+    ],
+    "sourceFrames": [
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      268,
+      270,
+      272,
+      274,
+      276,
+      278,
+      280,
+      282,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330,
+      332,
+      334,
+      336,
+      338,
+      340,
+      386,
+      388,
+      390,
+      392,
+      394,
+      396,
+      398,
+      506,
+      508,
+      510,
+      512,
+      514,
+      516,
+      518,
+      520,
+      522,
+      524,
+      526,
+      528,
+      530
+    ],
+    "framesEncoded": 65,
+    "durationMS": 5500,
+    "size": [
+      640,
+      360
+    ],
+    "bytes": 775576,
+    "sha256": "a6ce4a97607ea9dfce867d7c2e0f557d4a99465d32be850d63d57184f7088703"
+  },
+  "storyContact": {
+    "source": "wide.mp4",
+    "frames": [
+      40,
+      127,
+      195,
+      329,
+      401,
+      540
+    ],
+    "sha256": "2d9d85ac87d3fdff2082ad64abc3290abeca330ae0021336f1e92cf248a659d6"
+  },
+  "failures": [],
+  "comparisonScope": "24 matched-time RGB comparisons across four files; the clean comparisons exclude differences due to text overlays. This temporal sample cannot prove every scene or asset is new. Pixel values are 8-bit RGB. Numerical check: center-crop RGB MAE >6/255 and at least 10 of 544 directional-gradient hash bits differ."
+}

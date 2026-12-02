@@ -1,0 +1,25 @@
+{
+  "description": "Digital film rig, measured on the neutral and animated Three.js scene; units mm and degrees.",
+  "wide": {
+    "checkedFrames": 576,
+    "keyHoldFrames": 72,
+    "maxTipToModeledKeyCenterMm": 0.6046486583132316,
+    "continuousFootContactFrames": 92,
+    "maxTipToShellVertexMm": 0,
+    "railTravelMm": 138.99999999999997,
+    "rotationDegrees": 145,
+    "maxFoldChangeDegreesPerFrame": 8.05187217395725,
+    "prematureFoldFrames": 0
+  },
+  "tall": {
+    "checkedFrames": 288,
+    "keyHoldFrames": 72,
+    "maxTipToModeledKeyCenterMm": 0.6046486583132316,
+    "continuousFootContactFrames": 48,
+    "maxTipToShellVertexMm": 0,
+    "railTravelMm": 138.99999999999997,
+    "rotationDegrees": 145,
+    "maxFoldChangeDegreesPerFrame": 16.697769685935384,
+    "prematureFoldFrames": 0
+  }
+}

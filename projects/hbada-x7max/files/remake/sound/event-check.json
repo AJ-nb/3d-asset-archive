@@ -1,0 +1,244 @@
+{
+  "wide": {
+    "工位催办通知 1": {
+      "rmsDBFS": -18.26,
+      "centroidHz": 503.3,
+      "sfxVsMusicRmsDB": 0.38
+    },
+    "工位催办通知 2": {
+      "rmsDBFS": -23.32,
+      "centroidHz": 1112.2,
+      "sfxVsMusicRmsDB": 1.45
+    },
+    "工位催办通知 3": {
+      "rmsDBFS": -23.16,
+      "centroidHz": 1174.3,
+      "sfxVsMusicRmsDB": 2.39
+    },
+    "退回章落纸": {
+      "rmsDBFS": -18.26,
+      "centroidHz": 503.3,
+      "sfxVsMusicRmsDB": 0.38
+    },
+    "手指接触；持续按压": {
+      "rmsDBFS": -18.28,
+      "centroidHz": 140.2,
+      "sfxVsMusicRmsDB": 3.59,
+      "quarterSecondRmsDBFS": [
+        -19.15,
+        -19.52,
+        -19.89,
+        -19.43,
+        -18.73,
+        -18.14,
+        -18.37,
+        -17.64,
+        -17.19,
+        -17.01,
+        -17.27,
+        -18.27
+      ]
+    },
+    "长按第1秒反馈": {
+      "rmsDBFS": -18.97,
+      "centroidHz": 164.4,
+      "sfxVsMusicRmsDB": 1.36
+    },
+    "长按第2秒反馈": {
+      "rmsDBFS": -16.8,
+      "centroidHz": 164.9,
+      "sfxVsMusicRmsDB": 7.62
+    },
+    "长按满三秒": {
+      "rmsDBFS": -21.63,
+      "centroidHz": 792.0,
+      "sfxVsMusicRmsDB": -5.4
+    },
+    "腰托软性位移": {
+      "rmsDBFS": -20.38,
+      "centroidHz": 462.3,
+      "sfxVsMusicRmsDB": 0.18
+    },
+    "腰托回弹落位": {
+      "rmsDBFS": -16.71,
+      "centroidHz": 151.5,
+      "sfxVsMusicRmsDB": 1.48
+    },
+    "脚托拉轨": {
+      "rmsDBFS": -17.66,
+      "centroidHz": 1652.7,
+      "sfxVsMusicRmsDB": 5.37
+    },
+    "拉轨终点": {
+      "rmsDBFS": -22.0,
+      "centroidHz": 216.0,
+      "sfxVsMusicRmsDB": 2.62
+    },
+    "脚托绕轴翻转": {
+      "rmsDBFS": -19.87,
+      "centroidHz": 561.1,
+      "sfxVsMusicRmsDB": -0.17
+    },
+    "脚托锁扣落位": {
+      "rmsDBFS": -17.97,
+      "centroidHz": 309.6,
+      "sfxVsMusicRmsDB": 4.31
+    },
+    "点击发送终稿": {
+      "rmsDBFS": -27.25,
+      "centroidHz": 1286.8,
+      "sfxVsMusicRmsDB": -1.92
+    },
+    "任务完成回执与撕纸": {
+      "rmsDBFS": -19.46,
+      "centroidHz": 1994.4,
+      "sfxVsMusicRmsDB": -4.6
+    },
+    "品牌音 D5": {
+      "rmsDBFS": -11.95,
+      "centroidHz": 901.6,
+      "sfxVsMusicRmsDB": 10.09
+    },
+    "品牌音 A4": {
+      "rmsDBFS": -13.85,
+      "centroidHz": 724.0,
+      "sfxVsMusicRmsDB": 8.31
+    },
+    "品牌音 B4": {
+      "rmsDBFS": -12.51,
+      "centroidHz": 722.5,
+      "sfxVsMusicRmsDB": 13.1
+    },
+    "品牌音 F♯5": {
+      "rmsDBFS": -12.16,
+      "centroidHz": 1105.5,
+      "sfxVsMusicRmsDB": 14.72
+    },
+    "稳定余响": {
+      "rmsDBFS": -27.59,
+      "centroidHz": 984.9,
+      "sfxVsMusicRmsDB": -3.42,
+      "first100msMixDBFS": -19.61,
+      "last100msMixDBFS": -43.36
+    }
+  },
+  "tall": {
+    "工位催办通知 1": {
+      "rmsDBFS": -19.96,
+      "centroidHz": 471.8,
+      "sfxVsMusicRmsDB": 0.76
+    },
+    "工位催办通知 2": {
+      "rmsDBFS": -24.94,
+      "centroidHz": 1112.2,
+      "sfxVsMusicRmsDB": -1.04
+    },
+    "退回章落纸": {
+      "rmsDBFS": -19.96,
+      "centroidHz": 471.8,
+      "sfxVsMusicRmsDB": 0.76
+    },
+    "手指接触；持续按压": {
+      "rmsDBFS": -19.89,
+      "centroidHz": 141.6,
+      "sfxVsMusicRmsDB": 3.29,
+      "quarterSecondRmsDBFS": [
+        -20.55,
+        -21.27,
+        -21.08,
+        -21.52,
+        -20.64,
+        -19.75,
+        -19.97,
+        -19.13,
+        -18.37,
+        -18.75,
+        -19.12,
+        -19.91
+      ]
+    },
+    "长按第1秒反馈": {
+      "rmsDBFS": -20.96,
+      "centroidHz": 175.9,
+      "sfxVsMusicRmsDB": 3.22
+    },
+    "长按第2秒反馈": {
+      "rmsDBFS": -17.81,
+      "centroidHz": 153.8,
+      "sfxVsMusicRmsDB": 4.65
+    },
+    "长按满三秒": {
+      "rmsDBFS": -23.23,
+      "centroidHz": 791.4,
+      "sfxVsMusicRmsDB": -5.24
+    },
+    "腰托软性位移": {
+      "rmsDBFS": -21.95,
+      "centroidHz": 452.5,
+      "sfxVsMusicRmsDB": -1.11
+    },
+    "腰托回弹落位": {
+      "rmsDBFS": -18.15,
+      "centroidHz": 146.9,
+      "sfxVsMusicRmsDB": 8.22
+    },
+    "脚托拉轨": {
+      "rmsDBFS": -19.34,
+      "centroidHz": 1649.4,
+      "sfxVsMusicRmsDB": 3.48
+    },
+    "拉轨终点": {
+      "rmsDBFS": -23.97,
+      "centroidHz": 222.6,
+      "sfxVsMusicRmsDB": 0.06
+    },
+    "脚托绕轴翻转": {
+      "rmsDBFS": -22.02,
+      "centroidHz": 554.3,
+      "sfxVsMusicRmsDB": -1.33
+    },
+    "脚托锁扣落位": {
+      "rmsDBFS": -19.74,
+      "centroidHz": 306.0,
+      "sfxVsMusicRmsDB": 0.85
+    },
+    "点击发送终稿": {
+      "rmsDBFS": -28.11,
+      "centroidHz": 1285.2,
+      "sfxVsMusicRmsDB": -3.96
+    },
+    "任务完成回执与撕纸": {
+      "rmsDBFS": -21.32,
+      "centroidHz": 1576.1,
+      "sfxVsMusicRmsDB": -0.26
+    },
+    "品牌音 D5": {
+      "rmsDBFS": -13.39,
+      "centroidHz": 923.8,
+      "sfxVsMusicRmsDB": 11.37
+    },
+    "品牌音 A4": {
+      "rmsDBFS": -14.54,
+      "centroidHz": 706.7,
+      "sfxVsMusicRmsDB": 10.58
+    },
+    "品牌音 B4": {
+      "rmsDBFS": -13.76,
+      "centroidHz": 737.3,
+      "sfxVsMusicRmsDB": 11.74
+    },
+    "品牌音 F♯5": {
+      "rmsDBFS": -13.12,
+      "centroidHz": 1094.4,
+      "sfxVsMusicRmsDB": 13.56
+    },
+    "稳定余响": {
+      "rmsDBFS": -21.22,
+      "centroidHz": 1286.4,
+      "sfxVsMusicRmsDB": 4.84,
+      "first100msMixDBFS": -17.02,
+      "last100msMixDBFS": -32.5
+    }
+  },
+  "method": "FFmpeg decode. Stereo unweighted RMS by annotated region; a 100 ms window for point events. Spectral centroid uses a Hann-windowed mono fold. Levels describe delivered audio, not hardware measurements or a listening-panel evaluation."
+}

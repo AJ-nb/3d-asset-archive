@@ -1,0 +1,242 @@
+{
+  "signature": "3601d2941faa2513ff8f3f7b887cc6fc49241143253a2edf534df897b192f10f",
+  "titlesBoundsPixels": {
+    "clock": [
+      101,
+      127,
+      1199,
+      669
+    ],
+    "key": [
+      103,
+      230,
+      516,
+      468
+    ],
+    "waist": [
+      104,
+      230,
+      559,
+      562
+    ],
+    "foot": [
+      103,
+      230,
+      527,
+      808
+    ],
+    "receipt": [
+      104,
+      230,
+      1327,
+      808
+    ],
+    "hero": [
+      103,
+      230,
+      619,
+      546
+    ]
+  },
+  "typeSafeBoxPixels": [
+    80,
+    54,
+    1840,
+    1026
+  ],
+  "trackingVisibility": {
+    "key": {
+      "inFrame": 72,
+      "frames": 72,
+      "withinMarkerSafeArea": 72
+    },
+    "lumbarL": {
+      "inFrame": 96,
+      "frames": 96,
+      "withinMarkerSafeArea": 96
+    },
+    "lumbarCenter": {
+      "inFrame": 96,
+      "frames": 96,
+      "withinMarkerSafeArea": 96
+    },
+    "lumbarR": {
+      "inFrame": 96,
+      "frames": 96,
+      "withinMarkerSafeArea": 96
+    },
+    "foot": {
+      "inFrame": 120,
+      "frames": 120,
+      "withinMarkerSafeArea": 120
+    }
+  },
+  "master": {
+    "file": "wide.mp4",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "fps": 24,
+    "frames": 576,
+    "seconds": 24.0,
+    "color": "BT.709",
+    "bytes": 23451574,
+    "sha256": "da92c4f54a46286c5ed7eaf39ece133eaf003815aa22283e7ceb32b76bbdd34b"
+  },
+  "clean": {
+    "file": "wide-clean.mp4",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "fps": 24,
+    "frames": 576,
+    "seconds": 24.0,
+    "color": "BT.709",
+    "bytes": 30013944,
+    "sha256": "00e26a6c7726359b883a046b56ede07ab4dab08640700dcbaf9aadd3222f8ab3"
+  },
+  "captionFile": "wide.zh-CN.srt",
+  "holdFrames": 72,
+  "stableEndSeconds": 2,
+  "copy": [
+    [
+      0,
+      33,
+      "交付倒计时。附件版本有误，任务被退回。"
+    ],
+    [
+      33,
+      72,
+      "工作群：请补发最终版。"
+    ],
+    [
+      72,
+      144,
+      "长按 AI 键 3 秒。"
+    ],
+    [
+      144,
+      240,
+      "三分区腰托随姿态贴合。"
+    ],
+    [
+      240,
+      312,
+      "手动抽出脚托。"
+    ],
+    [
+      312,
+      337,
+      "再将托面翻起。"
+    ],
+    [
+      337,
+      360,
+      "在工作台点击“发送终稿”。"
+    ],
+    [
+      360,
+      456,
+      "终版已送达，收件人已签收。"
+    ],
+    [
+      456,
+      576,
+      "黑白调 X7 Max。把工位切到主场。"
+    ]
+  ],
+  "matchingCleanPicturePacketSHA256": "3518205dab9fbcff8ec5ac61060a159ab9c66b492acd9addaab91d6c934ab7bd",
+  "identicalMasterAudioPacketSHA256": "34edb902669505652369a66b2912fc44c58196a0af42b0fc80dd9b6c62f7c0fe",
+  "mixWavSHA256": "621a4046cb9580bb7aa8bb27448e5496c0df8469402c9693426a01e026e87f2d",
+  "gestureFrames": {
+    "notificationAndRedStamp": 9,
+    "holdDown": 72,
+    "holdConfirmed": 144,
+    "workstationSubmitClick": 356,
+    "signedReceipt": 360
+  },
+  "featuredPartCenterOverlay": {
+    "scale": "RGBA alpha, 0 transparent to 255 opaque, at the tracked centre only",
+    "maximumAlpha": {
+      "key": 0,
+      "lumbarL": 45,
+      "lumbarR": 0,
+      "lumbarCenter": 0,
+      "foot": 0
+    }
+  },
+  "decodedTitleContrastSamples": [
+    {
+      "frame": 12,
+      "text": "退回印章",
+      "luminancePercentileContrast": 6.88
+    },
+    {
+      "frame": 52,
+      "text": "00:22",
+      "luminancePercentileContrast": 17.48
+    },
+    {
+      "frame": 125,
+      "text": "长按 AI 键",
+      "luminancePercentileContrast": 17.63
+    },
+    {
+      "frame": 198,
+      "text": "三分区腰托",
+      "luminancePercentileContrast": 17.46
+    },
+    {
+      "frame": 277,
+      "text": "抽出脚托",
+      "luminancePercentileContrast": 17.5
+    },
+    {
+      "frame": 336,
+      "text": "翻起托面",
+      "luminancePercentileContrast": 17.46
+    },
+    {
+      "frame": 356,
+      "text": "翻起托面",
+      "luminancePercentileContrast": 17.6
+    },
+    {
+      "frame": 365,
+      "text": "签收印章",
+      "luminancePercentileContrast": 15.01
+    },
+    {
+      "frame": 408,
+      "text": "终版已送达",
+      "luminancePercentileContrast": 17.06
+    },
+    {
+      "frame": 535,
+      "text": "X7 Max",
+      "luminancePercentileContrast": 17.02
+    }
+  ],
+  "editableLosslessLayer": {
+    "file": "layers/wide-graphics.mkv",
+    "codec": "FFV1 level 3",
+    "pixelFormat": "BGRA, straight alpha",
+    "fps": 24,
+    "identicalDecodedFrames": 576,
+    "decodedFrameMD5SequenceSHA256": "24f46d1d128bc61a6354c9c4e633db7af2a4ca9600b5d65fe6555b41a85ed84b",
+    "fileSHA256": "668a441e114a7832deaacf74ccb4cdc82be750f7b0711336566828fe51c2c4bc",
+    "bytes": 62763063
+  },
+  "plateFileSHA256": "7d280fe99d297f9eef8490bdb22af9e338efec9adcdbf27cfaf6a8296a3dc0b9",
+  "lockedCameraBundleSHA256": "9a275fbd615eda79dd3f82ea1ae9e5e302240aee56ecdbb084615011f65053fa"
+}

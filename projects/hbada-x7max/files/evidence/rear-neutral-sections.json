@@ -1,0 +1,31 @@
+{
+  "target": "Digital mesh at authored neutral and after stop/reset of caster animation; physical chair tolerances unmeasured.",
+  "clip": "X7_Ground_Roll",
+  "clipCount": 4,
+  "exercisedAtSeconds": 1.645,
+  "observedTravelZmm": 159.95062464328555,
+  "firstYmm": 0,
+  "lastYmm": 1107,
+  "layers": 1108,
+  "emptyLayers": 0,
+  "segments": 944952,
+  "coordinateScalars": 3779808,
+  "meshInstances": 198,
+  "triangles": 122292,
+  "vertices": 97140,
+  "maxNeutralVertexDistanceMm": 1.1368683772161603e-13,
+  "authoredSectionPayloadsByteIdentical": true,
+  "archiveUncompressedSha256": "0db8e93cc3a64fc78f97eb5e16dc932a8154a43b1997fea37e6ea26473f55350",
+  "rigMaxResidualAgainstAuthoringMm": 2.091837814077735e-11,
+  "rigMaxResidualAgainstArchiveMm": 0.0000152587890625,
+  "rigFloat32CoordinateValuesDifferent": 0,
+  "verification": "The authored payload was regenerated and all coordinates were compared byte-for-byte at every integer height. The animation was played, stopped and reset. World coordinates in the rigged hierarchy were sliced again in authored part order. All SVG paths were reparsed and checked against the validated binary payload.",
+  "svg": {
+    "layers": 1108,
+    "segments": 944952,
+    "zipCRC": "pass",
+    "maxSvgRoundingVsBinaryMm": 0.000005000000001587068,
+    "commonViewBox": "-337 -336 662 700",
+    "sha256": "1d15b8c99fd9279449b2ea75b6134ff6a50d6538359372b1659ba3c0d07d935d"
+  }
+}

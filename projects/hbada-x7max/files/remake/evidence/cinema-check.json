@@ -1,0 +1,92 @@
+[
+  {
+    "name": "desktop",
+    "initial": {
+      "src": "wide.mp4",
+      "time": 0,
+      "length": 24,
+      "w": 1920,
+      "h": 1080,
+      "started": false,
+      "error": null
+    },
+    "jump": {
+      "src": "wide.mp4",
+      "time": 6,
+      "length": 24,
+      "w": 1920,
+      "h": 1080,
+      "started": true,
+      "error": null
+    },
+    "clean": {
+      "src": "wide-clean.mp4",
+      "time": 6,
+      "length": 24,
+      "w": 1920,
+      "h": 1080,
+      "started": true,
+      "error": null
+    },
+    "other": {
+      "src": "tall-clean.mp4",
+      "time": 0,
+      "length": 12,
+      "w": 1080,
+      "h": 1920,
+      "started": true,
+      "error": null
+    },
+    "exit": {
+      "overflow": false,
+      "fallback": "none",
+      "download": "tall-clean.mp4"
+    },
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "initial": {
+      "src": "tall.mp4",
+      "time": 0,
+      "length": 12,
+      "w": 1080,
+      "h": 1920,
+      "started": false,
+      "error": null
+    },
+    "jump": {
+      "src": "tall.mp4",
+      "time": 5,
+      "length": 12,
+      "w": 1080,
+      "h": 1920,
+      "started": true,
+      "error": null
+    },
+    "clean": {
+      "src": "tall-clean.mp4",
+      "time": 5.077794,
+      "length": 12,
+      "w": 1080,
+      "h": 1920,
+      "started": true,
+      "error": null
+    },
+    "other": {
+      "src": "wide-clean.mp4",
+      "time": 0,
+      "length": 24,
+      "w": 1920,
+      "h": 1080,
+      "started": true,
+      "error": null
+    },
+    "exit": {
+      "overflow": false,
+      "fallback": "none",
+      "download": "wide-clean.mp4"
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "hbada-x7-max-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node remake/experience/build.mjs",
+    "camera": "node remake/camera/capture.mjs movie wide tall",
+    "qa": "node remake/tools/check-experience.mjs --film",
+    "validate": "node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.56.1"
+  }
+}

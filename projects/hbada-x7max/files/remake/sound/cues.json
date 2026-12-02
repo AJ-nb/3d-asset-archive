@@ -1,0 +1,310 @@
+{
+  "fps": 24,
+  "sampleRate": 48000,
+  "zeroBased": true,
+  "samplesPerFrame": 2000,
+  "tempoBPM": 120,
+  "wide": {
+    "durationSeconds": 24,
+    "sceneCutsFrames": [
+      0,
+      72,
+      144,
+      240,
+      360,
+      456,
+      576
+    ],
+    "events": [
+      {
+        "event": "工位催办通知 1",
+        "frame": 9,
+        "seconds": 0.375,
+        "sample": 18000
+      },
+      {
+        "event": "工位催办通知 2",
+        "frame": 33,
+        "seconds": 1.375,
+        "sample": 66000
+      },
+      {
+        "event": "工位催办通知 3",
+        "frame": 57,
+        "seconds": 2.375,
+        "sample": 114000
+      },
+      {
+        "event": "退回章落纸",
+        "frame": 9,
+        "seconds": 0.375,
+        "sample": 18000
+      },
+      {
+        "event": "手指接触；持续按压",
+        "frame": 72,
+        "seconds": 3.0,
+        "sample": 144000,
+        "endFrame": 144,
+        "endSecond": 6.0,
+        "endSample": 288000
+      },
+      {
+        "event": "长按第1秒反馈",
+        "frame": 96,
+        "seconds": 4.0,
+        "sample": 192000
+      },
+      {
+        "event": "长按第2秒反馈",
+        "frame": 120,
+        "seconds": 5.0,
+        "sample": 240000
+      },
+      {
+        "event": "长按满三秒",
+        "frame": 144,
+        "seconds": 6.0,
+        "sample": 288000
+      },
+      {
+        "event": "腰托软性位移",
+        "frame": 152,
+        "seconds": 6.33333,
+        "sample": 304000,
+        "endFrame": 198,
+        "endSecond": 8.25,
+        "endSample": 396000
+      },
+      {
+        "event": "腰托回弹落位",
+        "frame": 198,
+        "seconds": 8.25,
+        "sample": 396000
+      },
+      {
+        "event": "脚托拉轨",
+        "frame": 248,
+        "seconds": 10.33333,
+        "sample": 496000,
+        "endFrame": 294,
+        "endSecond": 12.25,
+        "endSample": 588000
+      },
+      {
+        "event": "拉轨终点",
+        "frame": 294,
+        "seconds": 12.25,
+        "sample": 588000
+      },
+      {
+        "event": "脚托绕轴翻转",
+        "frame": 312,
+        "seconds": 13.0,
+        "sample": 624000,
+        "endFrame": 339,
+        "endSecond": 14.125,
+        "endSample": 678000
+      },
+      {
+        "event": "脚托锁扣落位",
+        "frame": 339,
+        "seconds": 14.125,
+        "sample": 678000
+      },
+      {
+        "event": "点击发送终稿",
+        "frame": 356,
+        "seconds": 14.83333,
+        "sample": 712000
+      },
+      {
+        "event": "任务完成回执与撕纸",
+        "frame": 360,
+        "seconds": 15.0,
+        "sample": 720000
+      },
+      {
+        "event": "品牌音 D5",
+        "frame": 456,
+        "seconds": 19.0,
+        "sample": 912000
+      },
+      {
+        "event": "品牌音 A4",
+        "frame": 466,
+        "seconds": 19.41667,
+        "sample": 932000
+      },
+      {
+        "event": "品牌音 B4",
+        "frame": 480,
+        "seconds": 20.0,
+        "sample": 960000
+      },
+      {
+        "event": "品牌音 F♯5",
+        "frame": 504,
+        "seconds": 21.0,
+        "sample": 1008000
+      },
+      {
+        "event": "稳定余响",
+        "frame": 528,
+        "seconds": 22.0,
+        "sample": 1056000,
+        "endFrame": 576,
+        "endSecond": 24.0,
+        "endSample": 1152000
+      }
+    ]
+  },
+  "tall": {
+    "durationSeconds": 12,
+    "sceneCutsFrames": [
+      0,
+      48,
+      120,
+      180,
+      240,
+      288
+    ],
+    "events": [
+      {
+        "event": "工位催办通知 1",
+        "frame": 6,
+        "seconds": 0.25,
+        "sample": 12000
+      },
+      {
+        "event": "工位催办通知 2",
+        "frame": 30,
+        "seconds": 1.25,
+        "sample": 60000
+      },
+      {
+        "event": "退回章落纸",
+        "frame": 6,
+        "seconds": 0.25,
+        "sample": 12000
+      },
+      {
+        "event": "手指接触；持续按压",
+        "frame": 48,
+        "seconds": 2.0,
+        "sample": 96000,
+        "endFrame": 120,
+        "endSecond": 5.0,
+        "endSample": 240000
+      },
+      {
+        "event": "长按第1秒反馈",
+        "frame": 72,
+        "seconds": 3.0,
+        "sample": 144000
+      },
+      {
+        "event": "长按第2秒反馈",
+        "frame": 96,
+        "seconds": 4.0,
+        "sample": 192000
+      },
+      {
+        "event": "长按满三秒",
+        "frame": 120,
+        "seconds": 5.0,
+        "sample": 240000
+      },
+      {
+        "event": "腰托软性位移",
+        "frame": 124,
+        "seconds": 5.16667,
+        "sample": 248000,
+        "endFrame": 151,
+        "endSecond": 6.29167,
+        "endSample": 302000
+      },
+      {
+        "event": "腰托回弹落位",
+        "frame": 151,
+        "seconds": 6.29167,
+        "sample": 302000
+      },
+      {
+        "event": "脚托拉轨",
+        "frame": 184,
+        "seconds": 7.66667,
+        "sample": 368000,
+        "endFrame": 208,
+        "endSecond": 8.66667,
+        "endSample": 416000
+      },
+      {
+        "event": "拉轨终点",
+        "frame": 208,
+        "seconds": 8.66667,
+        "sample": 416000
+      },
+      {
+        "event": "脚托绕轴翻转",
+        "frame": 218,
+        "seconds": 9.08333,
+        "sample": 436000,
+        "endFrame": 231,
+        "endSecond": 9.625,
+        "endSample": 462000
+      },
+      {
+        "event": "脚托锁扣落位",
+        "frame": 231,
+        "seconds": 9.625,
+        "sample": 462000
+      },
+      {
+        "event": "点击发送终稿",
+        "frame": 237,
+        "seconds": 9.875,
+        "sample": 474000
+      },
+      {
+        "event": "任务完成回执与撕纸",
+        "frame": 240,
+        "seconds": 10.0,
+        "sample": 480000
+      },
+      {
+        "event": "品牌音 D5",
+        "frame": 244,
+        "seconds": 10.16667,
+        "sample": 488000
+      },
+      {
+        "event": "品牌音 A4",
+        "frame": 249,
+        "seconds": 10.375,
+        "sample": 498000
+      },
+      {
+        "event": "品牌音 B4",
+        "frame": 255,
+        "seconds": 10.625,
+        "sample": 510000
+      },
+      {
+        "event": "品牌音 F♯5",
+        "frame": 263,
+        "seconds": 10.95833,
+        "sample": 526000
+      },
+      {
+        "event": "稳定余响",
+        "frame": 267,
+        "seconds": 11.125,
+        "sample": 534000,
+        "endFrame": 288,
+        "endSecond": 12.0,
+        "endSample": 576000
+      }
+    ]
+  }
+}

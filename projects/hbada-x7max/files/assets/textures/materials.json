@@ -1,0 +1,110 @@
+[
+  {
+    "file": "00-rough-metal.png",
+    "uses": [
+      {
+        "material": "抛光铝合金",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "01-rough-metal.png",
+    "uses": [
+      {
+        "material": "珍珠银背杆",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "02-rough-metal.png",
+    "uses": [
+      {
+        "material": "浅灰聚氨酯轮面",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "03-rough-metal.png",
+    "uses": [
+      {
+        "material": "暖白色注塑外壳",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "04-rough-metal.png",
+    "uses": [
+      {
+        "material": "石墨色接缝",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "05-albedo.png",
+    "uses": [
+      {
+        "material": "灰白承托织面",
+        "role": "albedo"
+      }
+    ]
+  },
+  {
+    "file": "06-normal.png",
+    "uses": [
+      {
+        "material": "灰白承托织面",
+        "role": "normal"
+      }
+    ]
+  },
+  {
+    "file": "07-rough-metal.png",
+    "uses": [
+      {
+        "material": "灰褐色包边",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "08-albedo.png",
+    "uses": [
+      {
+        "material": "灰白网面 · 开孔",
+        "role": "albedo"
+      }
+    ]
+  },
+  {
+    "file": "09-normal.png",
+    "uses": [
+      {
+        "material": "灰白网面 · 开孔",
+        "role": "normal"
+      }
+    ]
+  },
+  {
+    "file": "10-rough-metal.png",
+    "uses": [
+      {
+        "material": "座下防护罩 · 深灰",
+        "role": "rough-metal"
+      }
+    ]
+  },
+  {
+    "file": "11-rough-metal.png",
+    "uses": [
+      {
+        "material": "灰白细纹软包",
+        "role": "rough-metal"
+      }
+    ]
+  }
+]

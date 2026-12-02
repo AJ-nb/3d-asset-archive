@@ -1,0 +1,33 @@
+{
+  "size": [
+    2160,
+    3840
+  ],
+  "format": "sRGB PNG, straight alpha",
+  "source": "portrait camera, actual hero frame 270",
+  "shadow": "192 samples around original key light, integrated as a separate floor matte",
+  "layers": {
+    "product": {
+      "pixelBounds": [
+        252,
+        859,
+        2000,
+        3164
+      ],
+      "nonzeroAlpha": 1827446,
+      "maxAlpha": 255,
+      "fraction": 0.2203
+    },
+    "shadow": {
+      "pixelBounds": [
+        781,
+        2621,
+        2160,
+        3487
+      ],
+      "nonzeroAlpha": 781227,
+      "maxAlpha": 96,
+      "fraction": 0.0942
+    }
+  }
+}

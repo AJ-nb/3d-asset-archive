@@ -1,0 +1,66 @@
+{
+  "product": "黑白调 X7 Max 智能人体工学椅",
+  "finish": "星轨白",
+  "pose": "星轨白、无人、直立、脚托收起。该姿态用于外观和全部 1 mm 截面。",
+  "source_files": [
+    {
+      "file": "references/china/guide-white-quarter.png",
+      "role": "首选白色整椅外观与脚托，原始1920×1080同型号官方使用指南封面无损裁切；封面标出 HBYX702GMB-1001 / HBYX702GMV-1001",
+      "source": "https://www.bilibili.com/video/BV1DttT65EzV/"
+    },
+    {
+      "file": "references/china/nav-2026.jpg",
+      "role": "官网同型号斜前轮廓，300×300",
+      "source": "https://www.heibaidiao.com/ProductRtgxy/info/180"
+    },
+    {
+      "file": "references/global/hk-x7max-black.jpg",
+      "role": "正面轮廓，同型号黑色；从带图案背景的图像人工描边",
+      "source": "https://www.homeworker.com.hk/products/homeworker-hbada-x7-max"
+    },
+    {
+      "file": "references/china/tmall-exact-side.jpg",
+      "role": "同款黑色侧视图，脚托、座壳和背部机构。商品图在天猫 CDN 的地址来自第三方索引。",
+      "source": "https://img.alicdn.com/bao/uploaded/O1CN01y8NUKFjNGzH1chua_!!6000000001514-0-yinhe.jpg"
+    },
+    {
+      "file": "references/china/tmall-exact-rear.jpg",
+      "role": "同型号黑色斜后图，复核连续实心背杆、外壳与头像支架。商品图在天猫 CDN 的地址来自第三方索引。",
+      "source": "https://img.alicdn.com/i2/608709275/O1CN01OXUenf76KmD1chua_!!608709275.jpg"
+    }
+  ],
+  "photoAssetIndex": "references/china/image-index.json",
+  "dimensional_reference": {
+    "source": "https://fitmart.com.hk/products/hbada-x7-max-ergonomic-chair",
+    "seatWidthMm": 490,
+    "seatDepthMm": 415,
+    "seatHeightRangeMm": [
+      470,
+      550
+    ],
+    "armHeightRangeMm": [
+      660,
+      810
+    ],
+    "overallHeightRangeMm": [
+      1070,
+      1420
+    ],
+    "baseDiameterMm": 670,
+    "sourceStatesManualMeasurementErrorMm": [
+      10,
+      20
+    ]
+  },
+  "excluded": "海外常规 X7 图片及与新版背杆冲突的旧版商品页配图，不用于新版外形计分。",
+  "scope": "可见外观与材料、刚性调节、脚轮转向和直行。内部按摩驱动、传感器、载荷与柔性变形未经核验。行程依据见 evidence/motion-notes.md。",
+  "comparison_targets": {
+    "wholeChairSilhouetteIoU": 0.9,
+    "interpretation": "工程内图像轮廓目标，固定相机复检；不可换算实物三维表面误差。"
+  },
+  "metrology": {
+    "sliceStepMm": 1,
+    "groundTruth3D": null,
+    "physicalToleranceMm": null
+  }
+}

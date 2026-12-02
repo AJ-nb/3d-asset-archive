@@ -1,0 +1,216 @@
+{
+  "signature": "1ca2fa5dfe47a32f81bb69531ae02e127cc53ee3fddc7123655505c73eea71aa",
+  "titlesBoundsPixels": {
+    "clock": [
+      75,
+      145,
+      978,
+      644
+    ],
+    "key": [
+      77,
+      145,
+      490,
+      359
+    ],
+    "waist": [
+      78,
+      145,
+      473,
+      435
+    ],
+    "foot": [
+      77,
+      145,
+      475,
+      582
+    ],
+    "hero": [
+      77,
+      145,
+      975,
+      660
+    ]
+  },
+  "typeSafeBoxPixels": [
+    61,
+    104,
+    1008,
+    1715
+  ],
+  "trackingVisibility": {
+    "key": {
+      "inFrame": 72,
+      "frames": 72,
+      "withinMarkerSafeArea": 72
+    },
+    "lumbarL": {
+      "inFrame": 60,
+      "frames": 60,
+      "withinMarkerSafeArea": 60
+    },
+    "lumbarCenter": {
+      "inFrame": 60,
+      "frames": 60,
+      "withinMarkerSafeArea": 60
+    },
+    "lumbarR": {
+      "inFrame": 60,
+      "frames": 60,
+      "withinMarkerSafeArea": 60
+    },
+    "foot": {
+      "inFrame": 60,
+      "frames": 60,
+      "withinMarkerSafeArea": 60
+    }
+  },
+  "master": {
+    "file": "tall.mp4",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "fps": 24,
+    "frames": 288,
+    "seconds": 12.0,
+    "color": "BT.709",
+    "bytes": 11896994,
+    "sha256": "ac6551b3b2c3cbf77a90ac1a2bdf16472e3384a81310f7a77f590d6dcfbf2552"
+  },
+  "clean": {
+    "file": "tall-clean.mp4",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "fps": 24,
+    "frames": 288,
+    "seconds": 12.0,
+    "color": "BT.709",
+    "bytes": 15964130,
+    "sha256": "cacc7b4374ea3552e2436a5056d43e6f0ba56bd3ce1fd897ab908e0be9b3cedb"
+  },
+  "captionFile": "tall.zh-CN.srt",
+  "holdFrames": 72,
+  "stableEndSeconds": 1.08,
+  "copy": [
+    [
+      0,
+      48,
+      "交付倒计时。附件被退回，请补发最终版。"
+    ],
+    [
+      48,
+      120,
+      "长按 AI 键 3 秒。"
+    ],
+    [
+      120,
+      180,
+      "三分区腰托随姿态贴合。"
+    ],
+    [
+      180,
+      218,
+      "手动抽出脚托。"
+    ],
+    [
+      218,
+      240,
+      "翻起托面，再在工作台发送终稿。"
+    ],
+    [
+      240,
+      288,
+      "终稿已签收。黑白调 X7 Max，把工位切到主场。"
+    ]
+  ],
+  "matchingCleanPicturePacketSHA256": "50b673c1f0b25cb190dc372f6c8b7cc99a31803602b25fe79fdb6695b912a4b5",
+  "identicalMasterAudioPacketSHA256": "5254b20a652f281f30f00584bcff3064bdde0477dd5e6c0cf770036933709636",
+  "mixWavSHA256": "fe62583fcfffc56a5a0b187dec2ec5f20268d53ae1f3f12fda652c9ee2264f3a",
+  "gestureFrames": {
+    "notificationAndRedStamp": 6,
+    "holdDown": 48,
+    "holdConfirmed": 120,
+    "workstationSubmitClick": 237,
+    "signedReceipt": 240
+  },
+  "featuredPartCenterOverlay": {
+    "scale": "RGBA alpha, 0 transparent to 255 opaque, at the tracked centre only",
+    "maximumAlpha": {
+      "key": 0,
+      "lumbarL": 0,
+      "lumbarR": 0,
+      "lumbarCenter": 0,
+      "foot": 0
+    }
+  },
+  "decodedTitleContrastSamples": [
+    {
+      "frame": 8,
+      "text": "退回印章",
+      "luminancePercentileContrast": 6.52
+    },
+    {
+      "frame": 38,
+      "text": "00:11",
+      "luminancePercentileContrast": 17.55
+    },
+    {
+      "frame": 95,
+      "text": "长按 AI 键",
+      "luminancePercentileContrast": 17.55
+    },
+    {
+      "frame": 150,
+      "text": "三分区腰托",
+      "luminancePercentileContrast": 17.6
+    },
+    {
+      "frame": 200,
+      "text": "抽出脚托",
+      "luminancePercentileContrast": 17.55
+    },
+    {
+      "frame": 230,
+      "text": "翻起托面",
+      "luminancePercentileContrast": 17.64
+    },
+    {
+      "frame": 237,
+      "text": "翻起托面",
+      "luminancePercentileContrast": 17.64
+    },
+    {
+      "frame": 244,
+      "text": "签收印章",
+      "luminancePercentileContrast": 14.92
+    },
+    {
+      "frame": 275,
+      "text": "X7 Max",
+      "luminancePercentileContrast": 16.56
+    }
+  ],
+  "editableLosslessLayer": {
+    "file": "layers/tall-graphics.mkv",
+    "codec": "FFV1 level 3",
+    "pixelFormat": "BGRA, straight alpha",
+    "fps": 24,
+    "identicalDecodedFrames": 288,
+    "decodedFrameMD5SequenceSHA256": "7c22990605f0a1e1c09b767141372be06e9021340d5e487b5c2ca3c2b99f2344",
+    "fileSHA256": "49f9b35f1015bba5b2d7511cdba410af11ed9d349538f393e28fcd9fd7e0c8d9",
+    "bytes": 30651951
+  },
+  "plateFileSHA256": "a1309b82efda5d9da034bb4a84f64269b9c54f61b2c8819696fa163f096cc3ab",
+  "lockedCameraBundleSHA256": "9a275fbd615eda79dd3f82ea1ae9e5e302240aee56ecdbb084615011f65053fa"
+}

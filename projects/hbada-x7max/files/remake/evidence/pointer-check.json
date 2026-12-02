@@ -1,0 +1,82 @@
+[
+  {
+    "input": "mouse pointer events",
+    "actualMeshHotspots": [
+      {
+        "scene": 2,
+        "start": {
+          "x": 884.3125,
+          "y": 434.859375
+        },
+        "gesture": [
+          168,
+          0
+        ]
+      },
+      {
+        "scene": 3,
+        "start": {
+          "x": 818.703125,
+          "y": 572.390625
+        },
+        "gesture": [
+          -168,
+          0
+        ]
+      },
+      {
+        "scene": 4,
+        "start": {
+          "x": 679.09375,
+          "y": 583.828125
+        },
+        "gesture": [
+          0,
+          -168
+        ]
+      }
+    ],
+    "hold": 3,
+    "result": "delivered"
+  },
+  {
+    "input": "CDP touch events",
+    "actualMeshHotspots": [
+      {
+        "scene": 2,
+        "start": {
+          "x": 191.09375,
+          "y": 265.4375
+        },
+        "gesture": [
+          94,
+          0
+        ]
+      },
+      {
+        "scene": 3,
+        "start": {
+          "x": 172.03125,
+          "y": 327.875
+        },
+        "gesture": [
+          -94,
+          0
+        ]
+      },
+      {
+        "scene": 4,
+        "start": {
+          "x": 106.40625,
+          "y": 333.203125
+        },
+        "gesture": [
+          0,
+          -94
+        ]
+      }
+    ],
+    "hold": 3,
+    "result": "delivered"
+  }
+]

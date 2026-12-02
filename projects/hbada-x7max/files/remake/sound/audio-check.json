@@ -1,0 +1,98 @@
+{
+  "wide": {
+    "sampleFrames": 1152000,
+    "videoFrames": 576,
+    "channels": 2,
+    "sampledHz": 48000,
+    "bitDepth": 24,
+    "addedStemMaxErrorPCMUnits": 0,
+    "firstLastSamples": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "tracks": {
+      "music": {
+        "file": "wide-music.wav",
+        "sha256": "ca59eba365bfb1465dec947dd8de795fc8ffb5d68117ace2617d3eb4db9742dc",
+        "integratedLUFS": -19.4,
+        "truePeakDBTP": -5.35,
+        "rangeLU": 5.3,
+        "samplePeakDBFS": -5.355,
+        "stereoCorrelation": 0.9455
+      },
+      "sfx": {
+        "file": "wide-sfx.wav",
+        "sha256": "e0e8fca4deb1a32522ab1536889f341d13b03ba4b875a5afcd783d769ba93d7e",
+        "integratedLUFS": -16.86,
+        "truePeakDBTP": -3.7,
+        "rangeLU": 9.5,
+        "samplePeakDBFS": -3.697,
+        "stereoCorrelation": 0.9869
+      },
+      "mix": {
+        "file": "wide-mix.wav",
+        "sha256": "621a4046cb9580bb7aa8bb27448e5496c0df8469402c9693426a01e026e87f2d",
+        "integratedLUFS": -16.0,
+        "truePeakDBTP": -3.52,
+        "rangeLU": 4.1,
+        "samplePeakDBFS": -3.535,
+        "stereoCorrelation": 0.9636
+      }
+    }
+  },
+  "tall": {
+    "sampleFrames": 576000,
+    "videoFrames": 288,
+    "channels": 2,
+    "sampledHz": 48000,
+    "bitDepth": 24,
+    "addedStemMaxErrorPCMUnits": 0,
+    "firstLastSamples": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "tracks": {
+      "music": {
+        "file": "tall-music.wav",
+        "sha256": "4b92862870dab24979fe20c612b8c3b3bb61cef8bc8c1b612ffc9c471ad9c4c6",
+        "integratedLUFS": -21.2,
+        "truePeakDBTP": -8.8,
+        "rangeLU": 2.6,
+        "samplePeakDBFS": -8.796,
+        "stereoCorrelation": 0.957
+      },
+      "sfx": {
+        "file": "tall-sfx.wav",
+        "sha256": "cdcf55cd9e32a5edcdb350f839feb108aecbd795855684452b222bf9bf3cd729",
+        "integratedLUFS": -16.8,
+        "truePeakDBTP": -4.16,
+        "rangeLU": 5.4,
+        "samplePeakDBFS": -4.167,
+        "stereoCorrelation": 0.9875
+      },
+      "mix": {
+        "file": "tall-mix.wav",
+        "sha256": "fe62583fcfffc56a5a0b187dec2ec5f20268d53ae1f3f12fda652c9ee2264f3a",
+        "integratedLUFS": -16.0,
+        "truePeakDBTP": -4.43,
+        "rangeLU": 3.4,
+        "samplePeakDBFS": -4.428,
+        "stereoCorrelation": 0.9741
+      }
+    }
+  },
+  "wideTallLoudnessDifferenceLU": 0.0,
+  "meter": "FFmpeg loudnorm first-pass input_i, input_tp and input_lra, measured from decoded WAV samples."
+}

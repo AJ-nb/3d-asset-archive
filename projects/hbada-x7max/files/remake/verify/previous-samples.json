@@ -1,0 +1,70 @@
+{
+  "wide": {
+    "file": "X7-Max-film.mp4",
+    "sha256": "609e2e2d7ec39f6f82e0c633506ff00b82e92af6b767279347c151d18dd80697",
+    "size": [
+      1920,
+      1080
+    ],
+    "sampleFrames": [
+      40,
+      127,
+      195,
+      329,
+      401,
+      540
+    ],
+    "rgbSampleSha256": "862d1c1396d17a5efc1b79b5a9f4f70906e002fdb3be7297e39f86f55739f34e"
+  },
+  "wide-clean": {
+    "file": "X7-Max-film-clean.mp4",
+    "sha256": "3db2d9967f01d31d996a439678dea5f223717a56b89ae3a293f749f1661e2840",
+    "size": [
+      1920,
+      1080
+    ],
+    "sampleFrames": [
+      40,
+      127,
+      195,
+      329,
+      401,
+      540
+    ],
+    "rgbSampleSha256": "3be83b3d9f806ebb21acdc1e001b9b44603624b32c2d7b0a939b4525013c79dd"
+  },
+  "tall": {
+    "file": "X7-Max-feature.mp4",
+    "sha256": "36874ff712be9baa056e1bd8049aa579e0c0c9efb8ebad2a3f2999450578fba8",
+    "size": [
+      1080,
+      1920
+    ],
+    "sampleFrames": [
+      33,
+      100,
+      151,
+      227,
+      243,
+      272
+    ],
+    "rgbSampleSha256": "6edc06c93e97a6aaf7b4af56101852abeec9afbd444ba9280384e0f0d404800b"
+  },
+  "tall-clean": {
+    "file": "X7-Max-feature-clean.mp4",
+    "sha256": "420a316c6c6dc184d7b8dc33f267cc73cfc73b19e970238af80558277cfe6a99",
+    "size": [
+      1080,
+      1920
+    ],
+    "sampleFrames": [
+      33,
+      100,
+      151,
+      227,
+      243,
+      272
+    ],
+    "rgbSampleSha256": "2d7ad949114d8e41f2e1236f512e422335ae3cb80bc60d6a84c02609273e61a6"
+  }
+}

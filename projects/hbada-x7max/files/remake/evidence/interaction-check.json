@@ -1,0 +1,42 @@
+[
+  {
+    "viewport": "desktop",
+    "size": {
+      "width": 1440,
+      "height": 900
+    },
+    "backend": "WebGL2",
+    "earlyRelease": "reset",
+    "completedHoldMs": 3124,
+    "railTravel": 138.99999999999997,
+    "foldDegrees": -145.00000000000003,
+    "lumbarTranslation": 14,
+    "reset": true,
+    "overlaps": {
+      "horizontal": false,
+      "overlap": false
+    },
+    "cinema": true,
+    "errors": []
+  },
+  {
+    "viewport": "mobile",
+    "size": {
+      "width": 390,
+      "height": 844
+    },
+    "backend": "WebGL2",
+    "earlyRelease": "reset",
+    "completedHoldMs": 3195,
+    "railTravel": 138.99999999999997,
+    "foldDegrees": -145.00000000000003,
+    "lumbarTranslation": 14,
+    "reset": true,
+    "overlaps": {
+      "horizontal": false,
+      "overlap": false
+    },
+    "cinema": true,
+    "errors": []
+  }
+]

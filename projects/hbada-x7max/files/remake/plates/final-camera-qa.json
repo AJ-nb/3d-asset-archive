@@ -1,0 +1,62 @@
+[
+  {
+    "movie": "wide.mp4",
+    "file_sha256": "7d280fe99d297f9eef8490bdb22af9e338efec9adcdbf27cfaf6a8296a3dc0b9",
+    "bundle_sha256": "9a275fbd615eda79dd3f82ea1ae9e5e302240aee56ecdbb084615011f65053fa",
+    "stream": {
+      "width": 1920,
+      "height": 1080,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "duration": "24.000000",
+      "nb_frames": "576"
+    },
+    "decoded_to_eof": true,
+    "proof_frame_indices_zero_based": [
+      8,
+      56,
+      78,
+      131,
+      162,
+      202,
+      250,
+      297,
+      341,
+      366,
+      411,
+      450,
+      473,
+      538
+    ]
+  },
+  {
+    "movie": "tall.mp4",
+    "file_sha256": "a1309b82efda5d9da034bb4a84f64269b9c54f61b2c8819696fa163f096cc3ab",
+    "bundle_sha256": "9a275fbd615eda79dd3f82ea1ae9e5e302240aee56ecdbb084615011f65053fa",
+    "stream": {
+      "width": 1080,
+      "height": 1920,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    "decoded_to_eof": true,
+    "proof_frame_indices_zero_based": [
+      12,
+      50,
+      114,
+      141,
+      187,
+      211,
+      232,
+      266
+    ]
+  }
+]
