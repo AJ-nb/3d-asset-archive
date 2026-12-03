@@ -1,0 +1,372 @@
+{
+  "state": "release presentation",
+  "browser": "Edg/158.0.4370.33",
+  "transport": "loopback HTTP with byte ranges",
+  "device_scope": "Desktop browser and emulated mobile viewport at DPR 1. Physical phone playback and browser-specific safe areas require device testing.",
+  "viewports": [
+    {
+      "label": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "document_width": 1425,
+      "viewport_content_width": 1425,
+      "overflowing": [],
+      "photos": [
+        {
+          "file": "assembly.jpg",
+          "pixels": [
+            1200,
+            863
+          ],
+          "box": {
+            "x": 566.05,
+            "y": 136.67,
+            "width": 786.45,
+            "height": 565.25
+          }
+        },
+        {
+          "file": "robot-top.jpg",
+          "pixels": [
+            640,
+            640
+          ],
+          "box": {
+            "x": 72.5,
+            "y": 872.59,
+            "width": 415.33,
+            "height": 311.48
+          }
+        },
+        {
+          "file": "station-front.jpg",
+          "pixels": [
+            640,
+            640
+          ],
+          "box": {
+            "x": 504.83,
+            "y": 872.59,
+            "width": 415.33,
+            "height": 311.48
+          }
+        },
+        {
+          "file": "robot-profile.jpg",
+          "pixels": [
+            720,
+            297
+          ],
+          "box": {
+            "x": 937.16,
+            "y": 872.59,
+            "width": 415.34,
+            "height": 311.5
+          }
+        }
+      ],
+      "videos": [
+        {
+          "file": "../deliverables/ROMO-P2-wide.mp4",
+          "poster": "poster-wide.jpg",
+          "poster_pixels": [
+            1140,
+            641
+          ],
+          "box": {
+            "x": 72.5,
+            "y": 1396.59,
+            "width": 955.59,
+            "height": 537.52
+          },
+          "controls": true,
+          "plays_inline": true
+        },
+        {
+          "file": "../deliverables/ROMO-P2-vertical.mp4",
+          "poster": "poster-vertical.jpg",
+          "poster_pixels": [
+            641,
+            1140
+          ],
+          "box": {
+            "x": 1050.09,
+            "y": 1396.59,
+            "width": 302.41,
+            "height": 537.61
+          },
+          "controls": true,
+          "plays_inline": true
+        }
+      ],
+      "nonvideo_targets": {
+        "../model/ROMO-P2-V2.blend": 200,
+        "../stills/01-Assembly.png": 200,
+        "../stills/02-Robot-top.png": 200,
+        "../stills/03-Station-front.png": 200,
+        "../stills/08-Robot-profile.png": 200,
+        "../qa/revision/v1-v2-neutral.jpg": 200
+      },
+      "zoom_views": [
+        {
+          "title": "主机俯视",
+          "opened": true,
+          "source": "02-Robot-top.png",
+          "pixels": [
+            1400,
+            1400
+          ],
+          "within_viewport": true,
+          "closed": true
+        },
+        {
+          "title": "基站正视",
+          "opened": true,
+          "source": "03-Station-front.png",
+          "pixels": [
+            1400,
+            1400
+          ],
+          "within_viewport": true,
+          "closed": true
+        },
+        {
+          "title": "主机侧视",
+          "opened": true,
+          "source": "08-Robot-profile.png",
+          "pixels": [
+            1600,
+            660
+          ],
+          "within_viewport": true,
+          "closed": true
+        }
+      ],
+      "screenshots": [
+        "web-desktop-hero.jpg",
+        "web-desktop-films.jpg"
+      ],
+      "playback": [
+        {
+          "file": "../deliverables/ROMO-P2-wide.mp4",
+          "played_to": 0.320058,
+          "seek_to": 6.75,
+          "duration": 18,
+          "video_pixels": [
+            1920,
+            1080
+          ],
+          "ready_state": 4,
+          "played_and_seeked": true
+        },
+        {
+          "file": "../deliverables/ROMO-P2-vertical.mp4",
+          "played_to": 0.321548,
+          "seek_to": 6.75,
+          "duration": 18,
+          "video_pixels": [
+            1080,
+            1920
+          ],
+          "ready_state": 4,
+          "played_and_seeked": true
+        }
+      ],
+      "checks": {
+        "no_overflow": true,
+        "assets": true,
+        "zoom": true,
+        "native_controls": true,
+        "dedicated_posters": true,
+        "media_layout": true,
+        "playback": true
+      },
+      "passed": true
+    },
+    {
+      "label": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "document_width": 390,
+      "viewport_content_width": 390,
+      "overflowing": [],
+      "photos": [
+        {
+          "file": "assembly.jpg",
+          "pixels": [
+            1200,
+            863
+          ],
+          "box": {
+            "x": 16,
+            "y": 258.86,
+            "width": 358,
+            "height": 257.31
+          }
+        },
+        {
+          "file": "robot-top.jpg",
+          "pixels": [
+            640,
+            640
+          ],
+          "box": {
+            "x": 16,
+            "y": 621.17,
+            "width": 173,
+            "height": 129.75
+          }
+        },
+        {
+          "file": "station-front.jpg",
+          "pixels": [
+            640,
+            640
+          ],
+          "box": {
+            "x": 201,
+            "y": 621.17,
+            "width": 173,
+            "height": 129.75
+          }
+        },
+        {
+          "file": "robot-profile.jpg",
+          "pixels": [
+            720,
+            297
+          ],
+          "box": {
+            "x": 16,
+            "y": 793.92,
+            "width": 358,
+            "height": 154.3
+          }
+        }
+      ],
+      "videos": [
+        {
+          "file": "../deliverables/ROMO-P2-wide.mp4",
+          "poster": "poster-wide.jpg",
+          "poster_pixels": [
+            1140,
+            641
+          ],
+          "box": {
+            "x": 16,
+            "y": 1110.22,
+            "width": 358,
+            "height": 201.38
+          },
+          "controls": true,
+          "plays_inline": true
+        },
+        {
+          "file": "../deliverables/ROMO-P2-vertical.mp4",
+          "poster": "poster-vertical.jpg",
+          "poster_pixels": [
+            641,
+            1140
+          ],
+          "box": {
+            "x": 31.22,
+            "y": 1393.39,
+            "width": 327.56,
+            "height": 582.33
+          },
+          "controls": true,
+          "plays_inline": true
+        }
+      ],
+      "nonvideo_targets": {
+        "../model/ROMO-P2-V2.blend": 200,
+        "../stills/01-Assembly.png": 200,
+        "../stills/02-Robot-top.png": 200,
+        "../stills/03-Station-front.png": 200,
+        "../stills/08-Robot-profile.png": 200,
+        "../qa/revision/v1-v2-neutral.jpg": 200
+      },
+      "zoom_views": [
+        {
+          "title": "主机俯视",
+          "opened": true,
+          "source": "02-Robot-top.png",
+          "pixels": [
+            1400,
+            1400
+          ],
+          "within_viewport": true,
+          "closed": true
+        },
+        {
+          "title": "基站正视",
+          "opened": true,
+          "source": "03-Station-front.png",
+          "pixels": [
+            1400,
+            1400
+          ],
+          "within_viewport": true,
+          "closed": true
+        },
+        {
+          "title": "主机侧视",
+          "opened": true,
+          "source": "08-Robot-profile.png",
+          "pixels": [
+            1600,
+            660
+          ],
+          "within_viewport": true,
+          "closed": true
+        }
+      ],
+      "screenshots": [
+        "web-mobile-hero.jpg",
+        "web-mobile-portrait.jpg"
+      ],
+      "playback": [
+        {
+          "file": "../deliverables/ROMO-P2-wide.mp4",
+          "played_to": 0.321482,
+          "seek_to": 6.75,
+          "duration": 18,
+          "video_pixels": [
+            1920,
+            1080
+          ],
+          "ready_state": 4,
+          "played_and_seeked": true
+        },
+        {
+          "file": "../deliverables/ROMO-P2-vertical.mp4",
+          "played_to": 0.321497,
+          "seek_to": 6.75,
+          "duration": 18,
+          "video_pixels": [
+            1080,
+            1920
+          ],
+          "ready_state": 4,
+          "played_and_seeked": true
+        }
+      ],
+      "checks": {
+        "no_overflow": true,
+        "assets": true,
+        "zoom": true,
+        "native_controls": true,
+        "dedicated_posters": true,
+        "media_layout": true,
+        "playback": true
+      },
+      "passed": true
+    }
+  ],
+  "status": "PASS",
+  "media": "Native controls, browser decode, progressing presentation clock and subsequent seek verified for both edits at both viewport sizes."
+}

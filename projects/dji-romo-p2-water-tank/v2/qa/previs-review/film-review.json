@@ -1,0 +1,339 @@
+{
+  "mode": "previs",
+  "technical_checks_pass": true,
+  "streams": {
+    "previs": {
+      "file": "animatic.mp4",
+      "sha256": "5a70e833d90099732da3c1a3c0f7acc61fca52afb95b8d20664150bf2cfc52ff",
+      "source_size": [
+        728,
+        410
+      ],
+      "sample_size": [
+        640,
+        360
+      ],
+      "decoded_frames": 432,
+      "expected_frames": 432,
+      "video_duration": "18.000000",
+      "audio_duration": "18.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.7,
+        "max_true_peak_dBTP": -2.03,
+        "loudness_range_LU": 2.3
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          1,
+          10
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          25,
+          44
+        ],
+        [
+          56,
+          78
+        ],
+        [
+          101,
+          120
+        ],
+        [
+          121,
+          150
+        ],
+        [
+          151,
+          181
+        ],
+        [
+          193,
+          200
+        ],
+        [
+          205,
+          225
+        ],
+        [
+          226,
+          250
+        ],
+        [
+          251,
+          262
+        ],
+        [
+          271,
+          279
+        ],
+        [
+          284,
+          314
+        ],
+        [
+          315,
+          343
+        ],
+        [
+          351,
+          366
+        ],
+        [
+          370,
+          393
+        ],
+        [
+          402,
+          430
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          33.42,
+          101
+        ],
+        [
+          27.4,
+          151
+        ],
+        [
+          23.05,
+          315
+        ],
+        [
+          22.1,
+          25
+        ],
+        [
+          18.59,
+          226
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          68.01,
+          49
+        ],
+        [
+          67.13,
+          121
+        ],
+        [
+          65.31,
+          85
+        ],
+        [
+          61.22,
+          193
+        ],
+        [
+          54.54,
+          271
+        ],
+        [
+          39.73,
+          351
+        ]
+      ],
+      "decode_and_format_pass": true
+    }
+  },
+  "subtitles": {
+    "previs": {
+      "layout_pixel_check": "all frames, libass template on black at native raster, area-downsampled for bounds",
+      "bounds_evaluation_size": [
+        640,
+        360
+      ],
+      "minimum_ink_threshold_of_255": 24,
+      "real_burn_in_check": "not independently checked; no matching clean storyboard",
+      "all_planned_cues_have_pixels": true,
+      "sampled_real_burn_ins_pass": null,
+      "overlapping_settled_end_card_text_boxes": [],
+      "active_frames": 351,
+      "frames_touching_canvas": [],
+      "frames_inside_canvas_but_crossing_five_percent_guide": 0,
+      "visible_union_border_clearance_percent_left_top_right_bottom": [
+        7.03,
+        81.67,
+        62.34,
+        13.06
+      ],
+      "five_percent_guide_is_advisory": true,
+      "per_cue": [
+        {
+          "text": "净，自有章法",
+          "style": "Main",
+          "frame": 32,
+          "glyph_bbox_review_px": [
+            45,
+            294,
+            138,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            81.67,
+            78.44,
+            13.89
+          ]
+        },
+        {
+          "text": "双目感知",
+          "style": "Main",
+          "frame": 69,
+          "glyph_bbox_review_px": [
+            45,
+            295,
+            107,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            81.94,
+            83.28,
+            13.89
+          ]
+        },
+        {
+          "text": "123° 拖布外摆，贴近柜边",
+          "style": "Main",
+          "frame": 148,
+          "glyph_bbox_review_px": [
+            46,
+            294,
+            223,
+            311
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.67,
+            65.16,
+            13.61
+          ]
+        },
+        {
+          "text": "透明水箱基站",
+          "style": "Main",
+          "frame": 238,
+          "glyph_bbox_review_px": [
+            45,
+            294,
+            138,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            81.67,
+            78.44,
+            13.89
+          ]
+        },
+        {
+          "text": "自动回仓",
+          "style": "Main",
+          "frame": 318,
+          "glyph_bbox_review_px": [
+            46,
+            294,
+            108,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.67,
+            83.12,
+            13.89
+          ]
+        },
+        {
+          "text": "给边角，一次净扫",
+          "style": "Main",
+          "frame": 383,
+          "glyph_bbox_review_px": [
+            45,
+            294,
+            168,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            81.67,
+            73.75,
+            13.89
+          ]
+        },
+        {
+          "text": "DJI ROMO P2   探索水箱版",
+          "style": "Main",
+          "frame": 418,
+          "glyph_bbox_review_px": [
+            46,
+            294,
+            241,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.67,
+            62.34,
+            13.89
+          ]
+        }
+      ]
+    }
+  },
+  "shot_ranges_1_based": [
+    [
+      1,
+      48,
+      27,
+      "Transparent crown"
+    ],
+    [
+      49,
+      84,
+      66,
+      "Stereo optics"
+    ],
+    [
+      85,
+      120,
+      104,
+      "Mop arm"
+    ],
+    [
+      121,
+      192,
+      169,
+      "Cleaning at the edge"
+    ],
+    [
+      193,
+      270,
+      237,
+      "Water tank station"
+    ],
+    [
+      271,
+      350,
+      321,
+      "Return to dock"
+    ],
+    [
+      351,
+      432,
+      406,
+      "Product and call to action"
+    ]
+  ],
+  "review_limit": "Decoded continuity and sampled text/shot checks do not certify every frame for visual or artistic defects. A 5% graphic guide is advisory and does not simulate platform UI."
+}

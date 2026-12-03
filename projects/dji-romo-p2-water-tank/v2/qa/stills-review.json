@@ -1,0 +1,137 @@
+{
+  "png": [
+    {
+      "view": "01-Assembly",
+      "pixels": [
+        1920,
+        1380
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 2649600,
+      "all_rgb_channels_at_255_fraction": 0.00049
+    },
+    {
+      "view": "02-Robot-top",
+      "pixels": [
+        1400,
+        1400
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1960000,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "03-Station-front",
+      "pixels": [
+        1400,
+        1400
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1960000,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "04-Docked",
+      "pixels": [
+        1536,
+        1280
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1966080,
+      "all_rgb_channels_at_255_fraction": 8.2e-05
+    },
+    {
+      "view": "05-Robot-optics",
+      "pixels": [
+        1620,
+        960
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1555200,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "06-Station-side",
+      "pixels": [
+        1450,
+        1320
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1914000,
+      "all_rgb_channels_at_255_fraction": 0.000227
+    },
+    {
+      "view": "07-Underside",
+      "pixels": [
+        1500,
+        1250
+      ],
+      "alpha_levels": 228,
+      "opaque_pixels": 852496,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "08-Robot-profile",
+      "pixels": [
+        1600,
+        660
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1056000,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "09-Station-fascia",
+      "pixels": [
+        1600,
+        1050
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 1680000,
+      "all_rgb_channels_at_255_fraction": 0.0
+    },
+    {
+      "view": "10-Cutout",
+      "pixels": [
+        1920,
+        1380
+      ],
+      "alpha_levels": 243,
+      "opaque_pixels": 831235,
+      "all_rgb_channels_at_255_fraction": 0.001605
+    },
+    {
+      "view": "11-Campaign",
+      "pixels": [
+        2560,
+        1856
+      ],
+      "alpha_levels": 1,
+      "opaque_pixels": 4751360,
+      "all_rgb_channels_at_255_fraction": 1e-06
+    }
+  ],
+  "layered_exr": {
+    "data_window": [
+      0,
+      0,
+      2559,
+      1855
+    ],
+    "layers": [
+      "ViewLayer.Combined",
+      "ViewLayer.CryptoObject00",
+      "ViewLayer.CryptoObject01",
+      "ViewLayer.CryptoObject02",
+      "ViewLayer.Depth",
+      "ViewLayer.Diffuse Color",
+      "ViewLayer.Diffuse Direct",
+      "ViewLayer.Glossy Direct",
+      "ViewLayer.Noisy Image",
+      "ViewLayer.Normal",
+      "ViewLayer.Transmission Direct"
+    ],
+    "channel_count": 36,
+    "file_bytes": 125940992
+  }
+}

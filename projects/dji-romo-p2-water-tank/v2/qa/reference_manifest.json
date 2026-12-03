@@ -1,0 +1,16 @@
+{
+  "subject": "DJI ROMO P2 removable-water-tank version, mainland China, robot CRR2P, station CRB2P",
+  "store_url": "https://store.dji.com/cn/product/dji-romo-p-2-water-tank-version?set_region=CN",
+  "specifications_url": "https://www.romo.tech/cn/romo-2/specs?set_region=CN",
+  "views": [
+    {"view":"robot-top","source":"https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/c64c219de6023560c6ebd1844b4d839c@origin.png","label_in_source":"DJI ROMO P2 机器人","native_pixels":[2560,2560],"comparison":"upper shell, forward bumper arc, key cluster, transparent lid, shield, ducts, dust-bin insert, circular caps; robot fronts up in the plate"},
+    {"view":"station-front","source":"https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/37495063999245faad8563bd41765330@origin.png","label_in_source":"DJI ROMO P2 基站（水箱版）","native_pixels":[2560,2560],"comparison":"upper cover, round cap, front service compartment, cartridge and bag, opening arch, optical patches and charging contacts; detachable base ramp sold as a separate in-box component"},
+    {"view":"base-extension","source":"https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/454e0f81a4774ad9a939a5e879aa26c3@origin.png","label_in_source":"ROMO 2 系列基站底座板","native_pixels":[2560,2560],"comparison":"detachable accessory, double moulded anti-slip lanes and centre recess"},
+    {"view":"docked-front","source":"https://se-cdn.djiits.com/tpc/uploads/carousel/image/127039c0a6f25de91dd491bc5ee8de3d@ultra.jpg","comparison":"sensor black glass spans approximately 31% of apparent bumper width; grey recess approximately 41%; manual 2D estimate in the photo"},
+    {"view":"free-front-3q","source":"https://se-cdn.djiits.com/tpc/uploads/carousel/image/f1e0f4c837a321d79afae90a3b3be3a2@ultra.jpg","comparison":"camera near low three-quarter, underside shaded, front bumper white, station rear darker"},
+    {"view":"box-contents-3q","source":"https://se-cdn.djiits.com/tpc/uploads/carousel/image/10936c8424e6f36d77ae1dcc10da73f5@ultra.jpg","comparison":"higher opposing three-quarter independent visual cross-check"}
+  ],
+  "measurement_notes":"Two main image files are product presentation photographs or renders published by DJI. Projection, principal point, exact focus and focal length are not supplied. Front and top comparisons approximate level orthographic. Source native-alpha outside silhouette used at >= 128. Similarity covers the image projection only. Hard dimensions come from the published specifications, separate from photographic measurements.",
+  "assessment":{"outer_mask_method":"center and isotropic width registration; IoU reports projected silhouette including visible brush strands","feature_method":"manually fixed distinct feature centres/corners, reported in percent of projected complete product width; absent or uncertain structures separately listed","limitation":"A circle or rounded rectangular housing can score high even if internal components and optical finishes are wrong. Do not report aggregate likeness or physical-accuracy percentage."},
+  "media_distribution":"Source photography is used solely for private local visual inspection. Public revision can contain modeled output, source addresses, numeric annotations and reports."
+}

@@ -1,0 +1,85 @@
+{
+  "edit": "Workstation path removed from ancillary image metadata. All pixel payloads, colour profiles and channels are carried through without decoding or re-encoding.",
+  "files": {
+    "stills/01-Assembly.png": {
+      "original_render_sha256": "b08c4a4e5e0f33b9a6378146a0342ac514f9b6e3a0adac8e64f13603ffbef0c2",
+      "public_file_sha256": "d9c373445b0da9fc904f40681adc011d066177db96dfaf74a93f3a962c0856fd"
+    },
+    "stills/02-Robot-top.png": {
+      "original_render_sha256": "900a772be87df675bbc7a5b417ac2831d2004e90c932c88468153b306c2e3e3a",
+      "public_file_sha256": "0eab0d2bb4bee2874de7f97499a1e8e09fde252db81a7f66d3f904c28c5e467b"
+    },
+    "stills/03-Station-front.png": {
+      "original_render_sha256": "eee0f2e633ebd87d4565940d9823e627d2b68f40b3f3472d6e46423bbb2878d2",
+      "public_file_sha256": "45f293d116e1092d8357f9a0fe3785c094661160a79a2c615533d31607ee1986"
+    },
+    "stills/04-Docked.png": {
+      "original_render_sha256": "f65ae7c5a8d7665149cb326336345d37d08c0e64c96b2ba2dca0ac21ffc56bee",
+      "public_file_sha256": "3fb6aab95a21c15c2bcf164dd9e14bbf8855ee07bd0e966701cd78036198da1b"
+    },
+    "stills/05-Robot-optics.png": {
+      "original_render_sha256": "3114ecb745577cb4d7a30b51feb3d18c4f8311f7f03a9857b881e25ad452188b",
+      "public_file_sha256": "04fde1c1325c97b05e2714eb11ef6240c5f1328a2b0cb2b39fdc07a0c433ec20"
+    },
+    "stills/06-Station-side.png": {
+      "original_render_sha256": "657511828a764789b2375e91a2d4f796d6757b9fc968be90c50aa00d685e29e2",
+      "public_file_sha256": "344d7eeb56034c057119fccf305da678f9a10e4ce22232efc82dc07fbeb46175"
+    },
+    "stills/07-Underside.png": {
+      "original_render_sha256": "343fb4b0310dce85dd7366aa6d6e69d932e74309c82a8a90ae57fa1dcca09f84",
+      "public_file_sha256": "de829c576bf78c8b77b40ffe58bb044503a154b386e589768e75a5abc69916bf"
+    },
+    "stills/08-Robot-profile.png": {
+      "original_render_sha256": "cff719b963758bd701498e93a955946aa2f0b772a80afd040be49e7c99b09c6f",
+      "public_file_sha256": "2450525f4d022eb7f6c3be0093af0b4f78a9fd65b6f0bf34505148a47d424606"
+    },
+    "stills/09-Station-fascia.png": {
+      "original_render_sha256": "436a0cdfcc6c5bd99ea5bf04210c1281255b1cf9ad584b1cf46db479bd678773",
+      "public_file_sha256": "23e4b37560648cffc1646e904a683f3a636016f03f3959364065e805e8895229"
+    },
+    "stills/10-Cutout.png": {
+      "original_render_sha256": "ef4f57faaad9d386401004612051661f8aeece66b491a086d15ec076246e575f",
+      "public_file_sha256": "9e176ea2b071b1e5a334f8b6982c0d0c7cfdec6b4175ef3bb5723927ab54b30c"
+    },
+    "stills/11-Campaign.png": {
+      "original_render_sha256": "8ac48155fb78361352eedcb6ed90072a3015174dbb75cc9e8bfdef05fa40e2f3",
+      "public_file_sha256": "f74130c5178ea6922543fc0133ac683ac53dffdcca645c2ad16346e2ecff054f"
+    },
+    "passes/11-Campaign.exr": {
+      "original_render_sha256": "0671f08b96a3a39b7a6c33b8b6968a70c7b7e7bc3f33780f212de1c553b1e3c9",
+      "public_file_sha256": "385cd0c75f1260da2edfefc085463a1fc91f05f273191c5104182a87131d4c56"
+    },
+    "qa/revision/robot-top-neutral.png": {
+      "original_render_sha256": "3aba39c00f21716c7fca2061424e56f99019d63621cefdf0cdbcbc3164a9d09b",
+      "public_file_sha256": "cd6b1e3f28640671ba65fe495b7c26bc5a56a2e7fb7411da7b7087e831d3b528"
+    },
+    "qa/revision/station-front-neutral.png": {
+      "original_render_sha256": "8b400785919c1219bb0f50125788b133847e8487237158ce8bae5254d4bda13d",
+      "public_file_sha256": "f38e912f3e4c05867ed976c9596edc11b2a818e35f3884d06af5d29c747b496b"
+    },
+    "qa/revision/robot-top-matte.png": {
+      "original_render_sha256": "0f3fb2f0ead7a9a11e73b8e28aee569b69c79d389df2380a1436fe3a30b9377f",
+      "public_file_sha256": "1978a1a4f8198de504f71125ba3e4ea4caf588d1c75ee2ae7459cffa94a04dbe"
+    },
+    "qa/revision/station-front-matte.png": {
+      "original_render_sha256": "c6beb483ab7e8d33d0d129880c9ffbfa1a05e0026141527855cab30c076b8248",
+      "public_file_sha256": "6e9bab969f9e7b52b56f29ae58475a6c8d10c792d27255073f850ee01e5e3c39"
+    },
+    "qa/baseline/robot-top-neutral.png": {
+      "original_render_sha256": "fc05de6af94bb2efcfcf197dcf2706e12d5c3cee8a616925c5b92859a647e651",
+      "public_file_sha256": "9c3f134dfb79d118027ffca950ed3ae28128046c805dbf17981b6ebc295b2826"
+    },
+    "qa/baseline/station-front-neutral.png": {
+      "original_render_sha256": "f7a46f822837ea07f56d7c18d84dd61a0a1f18551e37d6f03ecd90cb5c064ec8",
+      "public_file_sha256": "500b5c346739889426ef367b91f2dece053cc9ffe836c7d4c2d4ec983b464fb2"
+    },
+    "qa/baseline/robot-top-matte.png": {
+      "original_render_sha256": "2caff60e08fa8dfb6cc60ed2708c30a0d7846ba93b436e0d05d64f60daebd5fa",
+      "public_file_sha256": "b29504126b63ae2d99345e56078decbc8700ac24a415fecc74ee140d437fdc12"
+    },
+    "qa/baseline/station-front-matte.png": {
+      "original_render_sha256": "1dbadfd4dc14d5e07ce076f45adf0dd4983cf889580078a127a1c72e223992d0",
+      "public_file_sha256": "cd02644065cee5dad569d968bd553311cf4726bc52faca4a771375e1dd486cf6"
+    }
+  }
+}

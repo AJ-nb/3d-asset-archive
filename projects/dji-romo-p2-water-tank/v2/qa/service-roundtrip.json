@@ -1,0 +1,367 @@
+{
+  "pass": true,
+  "blender_version": "5.2.2 LTS",
+  "fps": 24,
+  "duration_seconds": 5,
+  "master_sha256": "4d07be10853e21daa008598a2c7b2b0b59b9f581ef92a33e7389436dd2424995",
+  "native_sha256": "040dc8a3dda6f5cb60448430510c6e9e04c48f65a0667e5ecc2a2cb09e07ab4e",
+  "glb_sha256": "5072974c68d30a812502bcf82bde5eae6d9637cba0e8279f272671cbedd39f60",
+  "reproduction": "blender -b -P build/motion.py -- --existing-native",
+  "frames_sampled": 121,
+  "mechanical_landmarks": [
+    "D2.clean D-profile lid seam",
+    "D2.clean reservoir body",
+    "D2.detergent keyed case",
+    "D2.disinfectant keyed case",
+    "D2.service glazing",
+    "D2.waste D-profile lid seam",
+    "D2.waste reservoir body",
+    "Dock_Hatch_lower_hinge_X",
+    "Dock_Root",
+    "Dock_clean_tank_lift",
+    "Dock_detergent_cartridge",
+    "Dock_disinfectant_cartridge",
+    "Dock_waste_tank_lift",
+    "RF_BodyCarrier",
+    "RF_MechanicalFoot_L",
+    "RF_MechanicalFoot_R",
+    "RF_MopSwingPivot",
+    "RF_Mop_L",
+    "RF_Mop_R",
+    "RF_Roller_L",
+    "RF_Roller_R",
+    "RF_SideBrushMount_R",
+    "RF_SideBrushRotor_L",
+    "RF_SideBrushRotor_R",
+    "RF_Wheel_L",
+    "RF_Wheel_R",
+    "RobotRoot"
+  ],
+  "roundtrip_comparisons": 3267,
+  "source_pose_values": {
+    "1": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 0.0,
+      "foot_deploy": 0.0,
+      "drive": 0.0,
+      "brush_spin": 0.0,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 0.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    },
+    "13": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.008,
+      "side_swing": 0.12,
+      "foot_deploy": 0.0,
+      "drive": 0.0,
+      "brush_spin": 0.9,
+      "RF_Mop_L carriage lift mm": 8.0,
+      "RF_MopSwingPivot carriage lift mm": 8.0,
+      "Dock_Hatch_lower_hinge_X deg": 30.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    },
+    "31": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.016,
+      "side_swing": 0.48,
+      "foot_deploy": 0.2,
+      "drive": 1.1,
+      "brush_spin": 3.1,
+      "RF_Mop_L carriage lift mm": 16.0,
+      "RF_MopSwingPivot carriage lift mm": 16.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 45.89999,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    },
+    "47": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 0.72,
+      "drive": 2.5,
+      "brush_spin": 6.4,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 165.75,
+      "Dock_waste_tank_lift mm": 76.5,
+      "Dock_detergent_cartridge mm": -63.35999,
+      "Dock_disinfectant_cartridge mm": -35.64
+    },
+    "61": {
+      "mop_swing": 0.42,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 1.0,
+      "drive": 3.8,
+      "brush_spin": 9.2,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 255.0,
+      "Dock_waste_tank_lift mm": 204.0,
+      "Dock_detergent_cartridge mm": -132.0,
+      "Dock_disinfectant_cartridge mm": -97.68
+    },
+    "77": {
+      "mop_swing": 1.0,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 1.0,
+      "drive": 4.6,
+      "brush_spin": 12.57,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 255.0,
+      "Dock_waste_tank_lift mm": 255.0,
+      "Dock_detergent_cartridge mm": -132.0,
+      "Dock_disinfectant_cartridge mm": -132.0
+    },
+    "91": {
+      "mop_swing": 0.49,
+      "mop_lift": 0.0,
+      "side_swing": 0.34,
+      "foot_deploy": 0.5,
+      "drive": 3.0,
+      "brush_spin": 8.9,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 137.70002,
+      "Dock_waste_tank_lift mm": 96.89999,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    },
+    "105": {
+      "mop_swing": 0.12,
+      "mop_lift": 0.0,
+      "side_swing": 0.12,
+      "foot_deploy": 0.1,
+      "drive": 1.26,
+      "brush_spin": 3.85,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 45.0,
+      "Dock_clean_tank_lift mm": 45.89999,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    },
+    "121": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 0.0,
+      "foot_deploy": 0.0,
+      "drive": 0.0,
+      "brush_spin": 0.0,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 0.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0
+    }
+  },
+  "native_controls": {
+    "service_armature": [
+      "Hatch · lower hinge",
+      "Clean tank · lift",
+      "Waste tank · lift",
+      "Detergent · extract",
+      "Disinfectant · extract"
+    ],
+    "robot_root": [
+      "mop_swing",
+      "mop_lift",
+      "side_swing",
+      "foot_deploy",
+      "drive",
+      "brush_spin"
+    ]
+  },
+  "source_neutral_to_endpoint_delta_mm": 0.0,
+  "max_roundtrip_errors": {
+    "translation_mm": 0.00014258667237315058,
+    "orientation_deg": 3.99726572842234e-05,
+    "scale_vector": 6.743495761743046e-07,
+    "neutral_extent_mm": 0.0
+  },
+  "neutral_extents_mm_source": {
+    "RobotRoot": [
+      350.9993,
+      350.75,
+      98.0
+    ],
+    "Dock_Root": [
+      425.0,
+      453.0,
+      440.0
+    ]
+  },
+  "neutral_extents_mm_reimport": {
+    "RobotRoot": [
+      350.9993,
+      350.75,
+      98.0
+    ],
+    "Dock_Root": [
+      425.0,
+      453.0,
+      440.0
+    ]
+  },
+  "portable_content": {
+    "clip": "ROMO P2 V2 | Service and articulation",
+    "nodes": 601,
+    "mesh_objects": 561,
+    "materials": 53,
+    "curves_text_converted": 120,
+    "alpha_blend_glazings": [
+      "D2 | clear injection moulded PC",
+      "D2 | polished moulded edge",
+      "D2 | smoked reservoir lids",
+      "D2 | translucent side shell",
+      "RF_Clear molded shell",
+      "RF_Clear polished lips",
+      "RF_Smoked optical mask",
+      "RF_Translucent grey bin walls"
+    ],
+    "animated_rigid_nodes": [
+      "Dock_Hatch_lower_hinge_X",
+      "Dock_clean_tank_lift",
+      "Dock_detergent_cartridge",
+      "Dock_disinfectant_cartridge",
+      "Dock_waste_tank_lift",
+      "RF_BodyCarrier",
+      "RF_MechanicalFoot_L",
+      "RF_MechanicalFoot_R",
+      "RF_MopSwingPivot",
+      "RF_Mop_L",
+      "RF_Mop_R",
+      "RF_Roller_L",
+      "RF_Roller_R",
+      "RF_SideBrushMount_R",
+      "RF_SideBrushRotor_L",
+      "RF_SideBrushRotor_R",
+      "RF_Wheel_L",
+      "RF_Wheel_R"
+    ],
+    "gltf_y_up": true,
+    "blender_front": "-Y",
+    "restored_initial_frame": 0,
+    "animation_channels_by_path": {
+      "translation": 8,
+      "rotation": 12
+    }
+  },
+  "limitations": [
+    "The two appliances are separated on the diagnostic stage; this is not a docking simulation.",
+    "Tank lift, bottle withdrawal, mechanical foot deployment and hatch endpoint are reconstruction / test poses, not factory measured travel.",
+    "Round trip checks rigid transforms at every authored frame and both neutral mesh bounds in Blender; they do not establish swept-volume clearance for all parts or validate a physical product.",
+    "glTF clear layers use alpha-blended PBR approximations. Procedural microscopic shading is native to Blender."
+  ],
+  "source_neutral_to_endpoint_delta_deg": 0.0,
+  "source_neutral_to_endpoint_delta_scale": 0.0,
+  "service_clearance_samples": {
+    "method": "BVH triangle surface intersection of selected shell pairs at each native frame. Seating contacts and hinge bearing fits are excluded.",
+    "pairs": [
+      [
+        "D2.clean reservoir body",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.detergent keyed case",
+        "D2.disinfectant keyed case"
+      ],
+      [
+        "D2.service glazing",
+        "D2.detergent keyed case"
+      ],
+      [
+        "D2.service glazing",
+        "D2.disinfectant keyed case"
+      ],
+      [
+        "D2.continuous front canopy",
+        "D2.clean reservoir body"
+      ],
+      [
+        "D2.continuous front canopy",
+        "D2.waste reservoir body"
+      ],
+      [
+        "RF_Snap-on mop backplate -1",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Snap-on mop backplate -1",
+        "RF_Lower chassis wrap"
+      ],
+      [
+        "RF_Snap-on mop backplate 1",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Snap-on mop backplate 1",
+        "RF_Lower chassis wrap"
+      ],
+      [
+        "RF_Tapered underside of mop arm",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Tapered underside of mop arm",
+        "RF_Lower chassis wrap"
+      ]
+    ],
+    "tested_pair_frames": 1452,
+    "intersecting_frames": {}
+  },
+  "revised_visible_parts": {
+    "count": 26,
+    "parts": [
+      "D2.clean D-profile lid seam",
+      "D2.waste D-profile lid seam",
+      "RF_Caster fork fairing",
+      "RF_Free front caster wheel",
+      "RF_Front service cover L joint",
+      "RF_Front service cover L lower release slot",
+      "RF_Front service cover L panel",
+      "RF_Front service cover L rim catch 0",
+      "RF_Front service cover L rim catch 1",
+      "RF_Front service cover L screw head 0",
+      "RF_Front service cover L screw head 1",
+      "RF_Front service cover L screw socket 0",
+      "RF_Front service cover L screw socket 1",
+      "RF_Front service cover R joint",
+      "RF_Front service cover R lower release slot",
+      "RF_Front service cover R panel",
+      "RF_Front service cover R rim catch 0",
+      "RF_Front service cover R rim catch 1",
+      "RF_Front service cover R screw head 0",
+      "RF_Front service cover R screw head 1",
+      "RF_Front service cover R screw socket 0",
+      "RF_Front service cover R screw socket 1",
+      "RF_Main roller core -1",
+      "RF_Main roller core 1",
+      "RF_Side brush socket -1",
+      "RF_Side brush socket 1"
+    ],
+    "max_bound_difference_mm": 3.000000000952241e-05,
+    "base_color_mismatches": [],
+    "triangle_count_mismatches": []
+  }
+}

@@ -1,0 +1,97 @@
+﻿部件,参数,数值或范围,单位,口径与适用条件,证据类型,置信度,直接来源 URL
+机器人,型号,CRR2P,型号,国行 P2 机器人；同一型号代码也用于 A2，须由外观与基站配置交叉识别。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+机器人,外形尺寸（宽×深×高）,351×351×98,mm,整机标称外包尺寸。未给侧刷外摆包络、各圆角半径或壳体公差。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,重量,4.9,kg,P2 机器人标称值。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,壳体外观,透明,外观描述,国行规格的配色分类，介绍页将外观表现描述为半透明。材料牌号另待确认。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人尘盒,容量,215,mL,机身内的集尘容器。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人水箱,机载水量,未核实,mL,所核国行 P2 资料未列明，可见的 4.0 L 数值归属基站清水箱。,国行技术规格·已查资料未给出数值或动作,未知,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+电池,容量,5000,mAh,内置电池。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+电池,能量,72,Wh,内置电池。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,额定电压,14.4,V,运行额定值。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,额定功率,35,W,CRR2P 机身，充电与基站洗烘另列。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+机器人,充电电压,20,V DC,国行简中表，配合基站供电。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+机器人,充电功率,55,W,官方标称快充功率。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,运行时长,3,h,室温 25°C，单扫、安静模式，电量从 100% 降至 12%。,国行技术规格·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+机器人,清扫面积示例,约 178,m²,单扫安静模式，由满电工作 3 小时，剩余 12% 电量。与清水箱拖地面积是不同试验。,国行官方 FAQ·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+电池,充电时长,2.5,h,室温 25°C，在基站内且关闭烘干功能，电量 0% 至 100%。,国行技术规格·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+整套设备,工作温度,0–40,°C,官方通用工作环境范围。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+电池,充电温度,5–40,°C,官方充电环境范围。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+机器人,Wi-Fi 协议,802.11b/g/n、802.11a/n/ac,协议,支持 2.4 GHz、5 GHz；各地可用频段按地区。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+机器人,蓝牙,5.0,版本,机身无线规格。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+水箱版基站,型号,CRB2P,型号,国行 P2 常规水箱版基站，安装参考与外观建模均锁定此版本。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,外形尺寸（宽×深×高）,425×453×440,mm,仅常规水箱版基站的标称外包尺寸。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,重量,10,kg,P2 国行水箱版基站标称值；规格未列称重时的箱内水位。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,外观,透明,外观描述,P2 国行水箱基站的配色分类。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+基站清水箱,容量,4.0,L,水箱版上部可拆清水箱。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+基站污水箱,容量,3.2,L,水箱版上部可拆污水箱。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+基站集尘袋,容量,2.4,L,站内尘袋。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+基站清水箱,单箱拖地面积示例,约 200,m²,扫拖一体、清水装至 MAX 刻度；受任务、回洗与出水设置影响。,国行官方 FAQ·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+去污清洁液,总容量,400,mL,清洁液瓶总量。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+去污清洁液,洗一次拖布用量,约 0.6,mL/次,用量随设置、环境及固件变化。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+除菌清洁液,总容量,200,mL,P2 的独立除菌清洁液瓶。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+除菌清洁液,洗一次拖布用量,约 1.2,mL/次,在 P2 使用除菌清洁液拖地时；具体用量可能变化。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+基站清洁液舱,舱位数量,2,个,去污液与除菌液各一独立舱位。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+水箱版基站,额定输入电压,220–240,V AC,国行技术参数口径。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,额定输入频率,50/60,Hz,国行技术参数同时列出 50 和 60 Hz。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,额定输出,20 V DC，3.3 A,V、A,国行参数页与安全概要简中表一致。多语安全概要英文表列 CRB2P 为 20 V DC、2.5 A，此处仅采用国行值。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,单充电功率,55,W,基站充电状态。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,烘干并充电功率,110,W,基站同时执行烘干与充电。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,集尘功率,635,W,国行技术参数的集尘状态。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,热水清洗功率,1100,W,基站热水清洗状态。,国行技术规格,高,https://www.romo.tech/cn/romo-2/specs?set_region=CN
+水箱版基站,蓝牙,5.1,版本,基站无线规格。,官方安全概要·简中规格表,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/SG/ROMO_2_Safety_Guidelines_30lans.pdf
+软胶滚刷,部件标称尺寸,51.5×91.5×33.8,mm,商城按部件列三向尺寸，未标轴名，滚刷成对供货。整组工作宽度另待核实。,国行配件套件规格,高,https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit?from=site-nav&set_region=CN
+二代边刷,部件标称尺寸,140×140×48,mm,商城列二代适配件的三向尺寸，未标轴名；软毛形变和收纳姿态单独参考实物。,国行配件套件规格,高,https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit?from=site-nav&set_region=CN
+拖布,布件标称尺寸,133×133×9.5,mm,仅拖布纺织件尺寸，塑料拖布盘或驱动座另计。,国行配件套件规格,高,https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit?from=site-nav&set_region=CN
+尘盒滤网,部件标称尺寸,128.5×57.8×25.4,mm,商城按部件列尺寸，未标轴名。,国行配件套件规格,高,https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit?from=site-nav&set_region=CN
+二代边刷,毛束角度,120,°,偏置双束设计，官方表述为毛束角；与拖布机械臂外摆角分属不同零件。,国行配件规格,高,https://store.dji.com/cn/product/romo-2-side-brush?from=site-nav&set_region=CN&vid=238761
+二代边刷,数量,2,个,机身配置两个边刷。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+二代边刷,收纳动作,清扫完成自动收回,状态,商城说明边刷转动路径覆盖中刷区域。,国行配件规格,高,https://store.dji.com/cn/product/romo-2-side-brush?from=site-nav&set_region=CN&vid=238761
+右侧清洁机构,沿边动作,右侧边刷与拖布外摆,状态,房间中央先弓字往复；最后沿边时边刷外摆，右侧由机身前进方向定义。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+拖布机械臂,最大外摆角,123,°,官方公布的外摆角，旋转中心、起始角标示及连杆尺寸待量测。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+拖布机械臂,单次外摆覆盖增量,78,mm,与上一代比较的覆盖增量，由 7.8 cm 换算；机械臂本身行程另待核实。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+拖布机械臂,悬空家具下覆盖增量,45,mm,与上一代比较，限定悬空家具工况。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+中刷,单拖动作,抬升,状态,单拖模式下中刷抬升。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+中刷,基站集尘动作,先下降，后抬升,顺序,先让基站吸走中刷通道中的灰尘，随后抬升以降噪。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+拖布,扫地或遇地毯动作,抬起,状态,扫地模式，或探测到地毯时。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+地毯增压板,地毯上动作,下降,状态,官方只公开该动作方向，未列下压力或下移行程。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机身尾部,离开地毯动作,抬升,状态,下地毯时抬升尾部。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机械支撑足,越障动作,提前感知并主动抬升,状态,官方确认支撑足辅助越障。具体步态取决于场景。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机械支撑足,单层越障上限,40,mm,单层障碍，厂方公布的最大高度。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机械支撑足,双层越障上限,85,mm,实验室复合台阶；第一级≤40 mm、踏面宽 200–220 mm，第二级相对第一级≤45 mm。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机械支撑足,选购辅助斜坡时的动作,不启动机械支撑足,状态,在安装辅助斜坡处以斜坡越过台阶，官方上限 40 mm。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+行走与边刷,颗粒前调速,降低行进速度及边刷转速,状态,发现猫砂等颗粒会提前降速，同时增大吸力。绝对速度或转速未知。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+行走机构,机械足越障时的前进或后退顺序,未核实,顺序,官方国行文字列预判和抬升动作，未确认每次越障的倒车顺序。,国行产品页·已查资料未给出数值或动作,未知,https://www.romo.tech/cn/romo-p2?set_region=CN
+行走与清洁机构,行进线速度和刷盘、边刷、中刷转速,未核实,m/s、r/min,国行产品页对颗粒场景仅给相对降速策略。,国行产品页·已查资料未给出数值或动作,未知,https://www.romo.tech/cn/romo-p2?set_region=CN
+底盘活动件,机械足、中刷、拖布、尾部与增压板位移,未核实,mm,所核国行资料未列各自数值；越障台阶高度属于另一测量口径。,国行产品页·已查资料未给出数值或动作,未知,https://www.romo.tech/cn/romo-p2?set_region=CN
+机器人感知,正面感知组合,面阵散斑投影激光雷达与双目鱼眼视觉,类型,位于前方感知系统。官方未列光轴坐标。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机器人感知,侧边与机械臂感知,机身侧面和机械臂各布置激光雷达,位置,作用为沿边清洁。传感窗轮廓需由图像定位。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+机器人感知,顶部传感器,防碰撞传感器,类型,用于低矮区域探测。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+显尘灯,平均照射面积,2000,cm²,实验室平均光照面积。官方未给照射角、投射距离或照度分布。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+标准避障,可感知线材直径,≥2,mm,标准模式，表面纹理丰富、照度≥0.1 lx；全镜面反射区域排除。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+标准避障,可感知障碍高度,≥15,mm,与线材分开计量；标准模式，表面纹理丰富、照度≥0.1 lx，排除全镜面反射区。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+透明物体感知,透明固体高度条件,>60,mm,竖直透明平面效果更好，倾斜的透明平面可能识别失败。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+透明物体感知,透明液体识别最低照度,0.1,lx,官方限定光照度≥0.1 lx。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+风机,峰值风压,36000,Pa,大疆实验室测得的风机风压上限；测点口径与地面吸口、流量及风速不同。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+清洁机构,毛发缠绕率试验,0,%,大疆实验室条件，投入毛发量 1 g，真实结果视环境而异。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+水箱版基站,拖布清洗加热器内部最高温,80,°C,实验室特定环境温度下洗拖布时测得。具体环境温度、盘面与拖布接触面温度未披露。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站清洗盘,冲洗水柱数量,4,路,覆盖盘面、边缘及底部；水柱压力、流量未披露。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站清洗盘,吸污口口径,16,mm,官方称大口径吸污口，指冲洗后的废水与杂物排出口。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站基座,表层材料描述,纳米级微晶结构材质,材料描述,厂家对基座材料的说明，未公布化学牌号、折射率或表面粗糙度。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站清洗盘,理论免维护时长,全年,时间,仅指实验室受控条件下的拖布清洗盘，水箱换水与其他耗材更换另计。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站与机器人,回站集尘时序,回站先烘干尘盒，下次任务开始前集尘,顺序,取自国行 FAQ，区分回站与下次出发两个事件。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+清洁系统,水量档位,5,级,官方支持五级水量调节。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+机器人,扫拖一体噪声,约 54,dBA,受控环境，扫拖一体任务模式。,国行官方 FAQ·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+水箱版基站,烘干噪声,约 40,dBA,FAQ 列基站烘干状态；另列的 63 dBA 仅适用于超薄站集尘。,国行官方 FAQ·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+整套设备,相较上一代的最大降噪,85,%,大疆实验室比较两代噪声能量，适用方式随环境变化。,国行产品页·厂方试验/适用工况,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站清水箱,银离子抑菌模块,选配,配置,水箱版为选购件。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站污水箱,除臭模块,标配,配置,P2 水箱版标配。,国行产品页,高,https://www.romo.tech/cn/romo-p2?set_region=CN
+基站集尘袋,尘袋 UV 灯,配备,配置,国行 P2 水箱版支持。,国行官方 FAQ,高,https://www.romo.tech/cn/romo-2/faq?set_region=CN
+水箱版基站安装,基站上方预留,≥400,mm,用于水箱从上方取出，数值为安装净空。,官方水箱版安装示意图,高,https://terra-1-g.djicdn.com/5f1e9a711a9649479ee9b269af910bd8/8dd62548ffdd448bb117ffd6606296e8.png
+水箱版基站安装,基站正前方预留,≥1000,mm,用于机器人进出，数值为安装净空。,官方水箱版安装示意图,高,https://terra-1-g.djicdn.com/5f1e9a711a9649479ee9b269af910bd8/8dd62548ffdd448bb117ffd6606296e8.png
+水箱版基站安装,装入柜体时机器人进出口净高,≥150,mm,环境柜体开口要求，基站自身回仓口的几何高度仍待测量。,官方水箱版安装示意图,高,https://terra-1-g.djicdn.com/5f1e9a711a9649479ee9b269af910bd8/8dd62548ffdd448bb117ffd6606296e8.png
+风机,商城公开风量,22,L/s,商城功能图另列风量与风机峰值风压。两项联合测量工况、地面风速未披露。,国行商城功能图,高,https://se-cdn.djiits.com/tpc/uploads/carousel/image/14efcc68108b7fbb7fe47452da9afe66@ultra.jpg
+基站清洁液,随箱包装外观,去污、除菌两瓶均为白色外壳,外观描述,水箱版包装清单两款各 1 瓶。,国行商城包装清单,高,https://store.dji.com/cn/product/dji-romo-p-2-water-tank-version?set_region=CN
+机器人后部,可见部件,激光雷达、充电电极、出风口、在位传感器、尘盒、清水注水孔、进站定位孔,部件名称,官方后视图跨第 6、7 页，定位间距未标。,国行说明书,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=6
+机器人底部,感知器件,补光灯、超声波传感器、悬空检测传感器、拖布摆臂雷达,部件名称,第 7 页底视图提供轮廓及位置。,国行说明书,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=7
+常规基站,背面接口及气流方向,电源接口、烘干风机进风口、集尘风机排风口,部件名称,第 8 页后视图有标示，孔形和风道截面仍待测。,国行说明书,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=8
+机器人和基站,常亮指示灯颜色,正常白、语音唤醒绿、配对或远程视频蓝、任务异常橙、设备故障红,颜色,第 11 页同时注明固件升级时机器人黄灯闪烁、基站白灯常亮。,国行说明书,高,https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=11

@@ -1,0 +1,22 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,59,&H00F4F5F0,&H00F4F5F0,&H75302921,&H95302921,-1,0,0,0,100,100,1,0,1,2,3,1,0,0,0,1
+Style: Model,Arial,106,&H00FAFAF6,&H00FAFAF6,&H950E1712,&H98121D16,-1,0,0,0,100,100,0,0,1,1.27,1.59,7,0,0,0,1
+Style: Benefit,Microsoft YaHei,54,&H00E4E9DF,&H00E4E9DF,&H950E1712,&H98121D16,0,0,0,0,100,100,0,0,1,0.65,0.81,7,0,0,0,1
+Style: Action,Microsoft YaHei,52,&H00FAFAF6,&H00FAFAF6,&H950E1712,&H98121D16,-1,0,0,0,100,100,0,0,1,0.62,0.78,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.90,Main,,0,0,0,,{\move(138,945,138,935,0,180)\fad(85,85)}净，自有章法
+Dialogue: 0,0:00:02.12,0:00:03.30,Main,,0,0,0,,{\move(138,945,138,935,0,180)\fad(85,85)}双目感知
+Dialogue: 0,0:00:03.75,0:00:07.75,Main,,0,0,0,,{\move(138,945,138,935,0,180)\fad(85,85)}123° 拖布外摆，贴近柜边
+Dialogue: 0,0:00:08.30,0:00:10.96,Main,,0,0,0,,{\move(138,945,138,935,0,180)\fad(85,85)}透明水箱基站
+Dialogue: 0,0:00:11.60,0:00:14.34,Main,,0,0,0,,{\move(138,945,138,935,0,180)\fad(85,85)}自动回仓
+Dialogue: 1,0:00:15.17,0:00:18.00,Model,,0,0,0,,{\move(129,122,129,116,0,190)\fad(85,0)}DJI ROMO P2
+Dialogue: 1,0:00:15.32,0:00:18.00,Benefit,,0,0,0,,{\move(134,257,134,251,0,190)\fad(85,0)}让边角也干净
+Dialogue: 1,0:00:15.42,0:00:18.00,Action,,0,0,0,,{\move(134,355,134,349,0,190)\fad(85,0)}探索水箱版  →

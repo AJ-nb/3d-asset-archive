@@ -1,0 +1,2035 @@
+{
+  "master_sha256": "4d07be10853e21daa008598a2c7b2b0b59b9f581ef92a33e7389436dd2424995",
+  "blender_version": "5.2.2 LTS",
+  "reproduce": "blender -b -P build/structural_mesh.py",
+  "checked_meshes": 87,
+  "evaluated_faces": 63457,
+  "scope": "Editable and evaluated polygon meshes of the listed exterior, docking and guide interfaces. Duplicate polygons use identical coordinate loops, ignoring winding and the first corner. Normal test checks consistent winding at two-face edges; it does not test every optical normal or intersections between arbitrary parts.",
+  "intentional_single_sided_graphics": [
+    "RF_Shield diagonal inlay",
+    "RF_Triangular plug index 0",
+    "RF_Triangular plug index 1"
+  ],
+  "source_open_surfaces_closed_by_solidify": [
+    "D2.clean shaped smoked tank lid",
+    "D2.lower support rail -1",
+    "D2.lower support rail 1",
+    "D2.satin side panel -1",
+    "D2.satin side panel 1",
+    "D2.waste shaped smoked tank lid"
+  ],
+  "source_issues": {},
+  "evaluated_issues": {},
+  "details": {
+    "RF_Cast optical cover edge": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 960,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 960,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Clear aft continuous wrap": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 1952,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1952,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Clear sculpted top cover": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 2640,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 2640,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Fisheye coated glass -1": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 225,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 225,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Fisheye coated glass 1": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 225,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 225,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Flank dark aperture -1": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Flank dark aperture 1": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Lower chassis wrap": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 1864,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1864,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Lower pan underside": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 1519,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1519,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_One-piece porcelain U bumper": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 3564,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 7484,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Projector glass -6.4": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Projector glass 6.1": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Underglass mounting tub": {
+      "group": "robot exterior",
+      "source": {
+        "faces": 1085,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1085,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Caster fork fairing": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 1248,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1248,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Free front caster wheel": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L joint": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 1596,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1596,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L lower release slot": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L panel": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 1592,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1592,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L rim catch 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L rim catch 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L screw head 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L screw head 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L screw socket 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover L screw socket 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R joint": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 1590,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1590,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R lower release slot": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R panel": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 1582,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1582,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R rim catch 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R rim catch 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 286,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R screw head 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R screw head 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R screw socket 0": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Front service cover R screw socket 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 264,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Main roller core -1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 194,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 194,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Main roller core 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 194,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 194,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Side brush socket -1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 122,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 122,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Side brush socket 1": {
+      "group": "front underside revision",
+      "source": {
+        "faces": 122,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 122,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.clean D-profile lid seam": {
+      "group": "tank lid details",
+      "source": {
+        "faces": 896,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 896,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.waste D-profile lid seam": {
+      "group": "tank lid details",
+      "source": {
+        "faces": 896,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 896,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Mop arm pivot bearing": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 182,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 182,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Rigid right mop sweep link": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Snap-on mop backplate -1": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 290,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 290,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Snap-on mop backplate 1": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 290,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 290,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Tapered underside of mop arm": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 54,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 54,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_left pad carriage post": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_left pad guide sleeve": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 256,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 256,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_right pad carriage post": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 146,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_right pad guide sleeve": {
+      "group": "robot pad carriage",
+      "source": {
+        "faces": 256,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 256,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Charging electrode recess -82": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Charging electrode recess 82": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Dust cassette extraction mouth": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Dust cassette rear closure": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Nickel charging electrode -82": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Nickel charging electrode 82": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Rear docking service carrier": {
+      "group": "robot rear interface",
+      "source": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.clean reservoir body": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 134,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 134,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.clean shaped smoked tank lid": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 1008,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 132,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 2148,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.continuous front canopy": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 8470,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 8470,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.lower support rail -1": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 40,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 82,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.lower support rail 1": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 40,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 82,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 162,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.rear structural spine": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 266,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 266,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.satin side panel -1": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 1472,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 156,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 3100,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.satin side panel 1": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 1472,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 156,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 3100,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.service glazing": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 54,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 54,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.waste reservoir body": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 134,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 134,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.waste shaped smoked tank lid": {
+      "group": "dock shell and tanks",
+      "source": {
+        "faces": 1008,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 132,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 2148,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.alignment pins -1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 66,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 578,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.alignment pins 1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 66,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 578,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.black docking window 0": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.black docking window 1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.black docking window 2": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.bulkhead behind contacts": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.contact recess -1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.contact recess 1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.dust duct surround": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.dust port recessed mouth": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.floating contact seat -1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.floating contact seat 1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.gold spring contact -1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.gold spring contact 1": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.removable toeplate": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 126,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 1398,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.wash foundation": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 90,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 90,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.wash plate": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 46,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "D2.waste coupling": {
+      "group": "dock entrance and coupling",
+      "source": {
+        "faces": 66,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      },
+      "evaluated": {
+        "faces": 578,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonpositive_signed_volume": 0
+      }
+    },
+    "RF_Shield diagonal inlay": {
+      "group": "single-sided surface graphics",
+      "source": {
+        "faces": 9,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 35,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 9,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 35,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      }
+    },
+    "RF_Triangular plug index 0": {
+      "group": "single-sided surface graphics",
+      "source": {
+        "faces": 1,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 3,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 1,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 3,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      }
+    },
+    "RF_Triangular plug index 1": {
+      "group": "single-sided surface graphics",
+      "source": {
+        "faces": 1,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 3,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      },
+      "evaluated": {
+        "faces": 1,
+        "area_at_or_below_1e-16_m2": 0,
+        "exact_coincident_faces": 0,
+        "loose_edges": 0,
+        "boundary_edges": 3,
+        "overconnected_edges": 0,
+        "inconsistent_winding_edges": 0
+      }
+    }
+  },
+  "water_tank_lid_contour_support": {
+    "clean": {
+      "contour_samples": 112,
+      "parented_to_its_movable_lid": true,
+      "all_sampled_sections_straddle_lid_surface": true,
+      "mean_section_center_vertical_offset_range_mm": [
+        0.06,
+        0.074
+      ]
+    },
+    "waste": {
+      "contour_samples": 112,
+      "parented_to_its_movable_lid": true,
+      "all_sampled_sections_straddle_lid_surface": true,
+      "mean_section_center_vertical_offset_range_mm": [
+        0.06,
+        0.07
+      ]
+    }
+  },
+  "pass": true
+}

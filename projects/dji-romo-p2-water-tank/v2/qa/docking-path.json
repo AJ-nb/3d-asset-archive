@@ -1,0 +1,1453 @@
+{
+  "source": "ROMO-P2-V2-wide.blend",
+  "sha256": "879586d88fe31acb4929bd9fd82b0c53a336e0ed73f12ada20e61017657a36c5",
+  "range": [
+    271,
+    350
+  ],
+  "units": "mm, vertical signed gap of lowest sampled surface; negative is penetration",
+  "methods": [
+    "Evaluated geometry of wide film, 80 actual frames. All road, wash and stage contacts are vertical rays to the top visible local surface.",
+    "Wheel tread, tire and caster use evaluated vertices. Dense mops use lowest points per 4mm cell. Positive mop-carrier and belly gaps are expected.",
+    "Rear overlap uses triangle BVH of named rear chassis and bulkhead interfaces. Maximum depth is positive projected +Y vertex travel beyond first dock surface at the terminal frame.",
+    "Gold and nickel electrode bounding box centres at the terminal frame."
+  ],
+  "measured_floor_objects": [
+    "Stage | continuous sweep",
+    "D2.removable toeplate",
+    "D2.wash foundation",
+    "D2.wash plate",
+    "D2.drain channel edge",
+    "D2.mop wash ribs -1",
+    "D2.mop wash ribs 1",
+    "D2.wash nozzle (-1, 0)",
+    "D2.wash nozzle (-1, 1)",
+    "D2.wash nozzle (1, 0)",
+    "D2.wash nozzle (1, 1)",
+    "D2.toeplate wheel tread -1",
+    "D2.toeplate wheel tread 1"
+  ],
+  "selected_rear_robot_parts": [
+    "RF_Lower chassis wrap",
+    "RF_Lower pan underside",
+    "RF_One-piece porcelain U bumper",
+    "RF_Rear pan parting seam",
+    "RF_Rear docking service carrier",
+    "RF_Charging electrode recess -82",
+    "RF_Nickel charging electrode -82",
+    "RF_Charging electrode recess 82",
+    "RF_Nickel charging electrode 82",
+    "RF_Underglass mounting tub"
+  ],
+  "extrema": {
+    "left_wheel": {
+      "minimum": {
+        "gap_mm": -0.38,
+        "frame": 327,
+        "moving_part": "RF_Broken-chevron wheel tread -1",
+        "surface": "D2.toeplate wheel tread 1"
+      },
+      "maximum": {
+        "gap_mm": 0.683,
+        "frame": 309,
+        "moving_part": "RF_Broken-chevron wheel tread -1",
+        "surface": "Stage | continuous sweep"
+      }
+    },
+    "right_wheel": {
+      "minimum": {
+        "gap_mm": -0.38,
+        "frame": 327,
+        "moving_part": "RF_Broken-chevron wheel tread 1",
+        "surface": "D2.toeplate wheel tread -1"
+      },
+      "maximum": {
+        "gap_mm": 0.683,
+        "frame": 309,
+        "moving_part": "RF_Broken-chevron wheel tread 1",
+        "surface": "Stage | continuous sweep"
+      }
+    },
+    "caster": {
+      "minimum": {
+        "gap_mm": -0.479,
+        "frame": 335,
+        "moving_part": "RF_Free front caster wheel",
+        "surface": "D2.removable toeplate"
+      },
+      "maximum": {
+        "gap_mm": 0.875,
+        "frame": 334,
+        "moving_part": "RF_Free front caster wheel",
+        "surface": "Stage | continuous sweep"
+      }
+    },
+    "mop_pile": {
+      "minimum": {
+        "gap_mm": -0.316,
+        "frame": 321,
+        "moving_part": "RF_Cut pile chenille yarn bundles -1",
+        "surface": "D2.toeplate wheel tread 1"
+      },
+      "maximum": {
+        "gap_mm": 4.996,
+        "frame": 313,
+        "moving_part": "RF_Cut pile chenille yarn bundles 1",
+        "surface": "D2.toeplate wheel tread -1"
+      }
+    },
+    "mop_carrier": {
+      "minimum": {
+        "gap_mm": 8.584,
+        "frame": 321,
+        "moving_part": "RF_Snap-on mop backplate -1",
+        "surface": "D2.toeplate wheel tread 1"
+      },
+      "maximum": {
+        "gap_mm": 14.452,
+        "frame": 313,
+        "moving_part": "RF_Snap-on mop backplate -1",
+        "surface": "D2.toeplate wheel tread 1"
+      }
+    },
+    "belly": {
+      "minimum": {
+        "gap_mm": 3.019,
+        "frame": 334,
+        "moving_part": "RF_Caster fork fairing",
+        "surface": "D2.removable toeplate"
+      },
+      "maximum": {
+        "gap_mm": 4.548,
+        "frame": 271,
+        "moving_part": "RF_Caster fork fairing",
+        "surface": "Stage | continuous sweep"
+      }
+    }
+  },
+  "rearmost_surface_intersections": {},
+  "terminal_max_rear_penetration_mm": -1.815,
+  "terminal_electrode_centres": {
+    "-1": {
+      "robot_center_mm": [
+        -82.88,
+        93.56,
+        77.12
+      ],
+      "bay_center_mm": [
+        -79.0,
+        117.75,
+        91.0
+      ],
+      "bay_minus_robot_mm": [
+        3.88,
+        24.19,
+        13.88
+      ],
+      "nearest_sampled_metal_surface_mm": 19.759
+    },
+    "1": {
+      "robot_center_mm": [
+        82.88,
+        93.56,
+        77.12
+      ],
+      "bay_center_mm": [
+        79.0,
+        117.75,
+        91.0
+      ],
+      "bay_minus_robot_mm": [
+        -3.88,
+        24.19,
+        13.88
+      ],
+      "nearest_sampled_metal_surface_mm": 19.759
+    }
+  },
+  "frames": [
+    {
+      "frame": 271,
+      "robot_origin_mm": [
+        0.0,
+        -397.0,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1102,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 272,
+      "robot_origin_mm": [
+        0.0,
+        -396.8375,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1101,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 273,
+      "robot_origin_mm": [
+        0.0,
+        -396.3554,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1101,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 274,
+      "robot_origin_mm": [
+        0.0,
+        -395.5621,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1101,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 275,
+      "robot_origin_mm": [
+        0.0,
+        -394.4659,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1101,
+      "left_wheel": 0.012,
+      "right_wheel": 0.012,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 276,
+      "robot_origin_mm": [
+        0.0,
+        -393.075,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.1101,
+      "left_wheel": -0.001,
+      "right_wheel": -0.001,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.05,
+      "belly": 4.548
+    },
+    {
+      "frame": 277,
+      "robot_origin_mm": [
+        0.0,
+        -391.3978,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 0.8134,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.824,
+      "mop_carrier": 9.753,
+      "belly": 4.548
+    },
+    {
+      "frame": 278,
+      "robot_origin_mm": [
+        0.0,
+        -389.4426,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 1.5634,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 1.574,
+      "mop_carrier": 10.503,
+      "belly": 4.548
+    },
+    {
+      "frame": 279,
+      "robot_origin_mm": [
+        0.0,
+        -387.2176,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 2.3134,
+      "left_wheel": 0.018,
+      "right_wheel": 0.018,
+      "caster": -0.001,
+      "mop_pile": 2.324,
+      "mop_carrier": 11.253,
+      "belly": 4.548
+    },
+    {
+      "frame": 280,
+      "robot_origin_mm": [
+        0.0,
+        -384.7312,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 3.0634,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 12.003,
+      "belly": 4.548
+    },
+    {
+      "frame": 281,
+      "robot_origin_mm": [
+        0.0,
+        -381.9917,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 3.2577,
+      "left_wheel": -0.002,
+      "right_wheel": -0.002,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 12.198,
+      "belly": 4.548
+    },
+    {
+      "frame": 282,
+      "robot_origin_mm": [
+        0.0,
+        -379.0073,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 3.4692,
+      "left_wheel": -0.0,
+      "right_wheel": -0.0,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 283,
+      "robot_origin_mm": [
+        0.0,
+        -375.7864,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 3.6977,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 284,
+      "robot_origin_mm": [
+        0.0,
+        -372.3372,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 3.9422,
+      "left_wheel": 0.009,
+      "right_wheel": 0.009,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 285,
+      "robot_origin_mm": [
+        0.0,
+        -368.6681,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 4.2023,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 286,
+      "robot_origin_mm": [
+        0.0,
+        -364.7874,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 4.4775,
+      "left_wheel": -0.001,
+      "right_wheel": -0.001,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 287,
+      "robot_origin_mm": [
+        0.0,
+        -360.7033,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 4.7671,
+      "left_wheel": -0.003,
+      "right_wheel": -0.003,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 288,
+      "robot_origin_mm": [
+        0.0,
+        -356.4242,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 5.0705,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 289,
+      "robot_origin_mm": [
+        0.0,
+        -351.9584,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 5.3872,
+      "left_wheel": 0.015,
+      "right_wheel": 0.015,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 290,
+      "robot_origin_mm": [
+        0.0,
+        -347.3141,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 5.7166,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.118,
+      "mop_carrier": 9.437,
+      "belly": 4.548
+    },
+    {
+      "frame": 291,
+      "robot_origin_mm": [
+        0.0,
+        -342.4996,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 6.0589,
+      "left_wheel": -0.003,
+      "right_wheel": -0.003,
+      "caster": -0.001,
+      "mop_pile": 0.119,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 292,
+      "robot_origin_mm": [
+        0.0,
+        -337.5234,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 6.4129,
+      "left_wheel": 0.027,
+      "right_wheel": 0.027,
+      "caster": -0.001,
+      "mop_pile": 0.12,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 293,
+      "robot_origin_mm": [
+        0.0,
+        -332.3936,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 6.7778,
+      "left_wheel": -0.003,
+      "right_wheel": -0.003,
+      "caster": -0.001,
+      "mop_pile": 0.121,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 294,
+      "robot_origin_mm": [
+        0.0,
+        -327.1185,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 7.1531,
+      "left_wheel": 0.005,
+      "right_wheel": 0.005,
+      "caster": -0.001,
+      "mop_pile": 0.122,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 295,
+      "robot_origin_mm": [
+        0.0,
+        -321.7065,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 7.538,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.123,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 296,
+      "robot_origin_mm": [
+        0.0,
+        -316.1659,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 7.9321,
+      "left_wheel": 0.022,
+      "right_wheel": 0.022,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 297,
+      "robot_origin_mm": [
+        0.0,
+        -310.5049,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 8.3348,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 298,
+      "robot_origin_mm": [
+        0.0,
+        -304.7319,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 8.7455,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 299,
+      "robot_origin_mm": [
+        0.0,
+        -298.8551,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 9.1636,
+      "left_wheel": 0.004,
+      "right_wheel": 0.004,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 300,
+      "robot_origin_mm": [
+        0.0,
+        -292.8829,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 9.5883,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 301,
+      "robot_origin_mm": [
+        0.0,
+        -286.8235,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 10.0194,
+      "left_wheel": -0.004,
+      "right_wheel": -0.004,
+      "caster": -0.001,
+      "mop_pile": 0.124,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 302,
+      "robot_origin_mm": [
+        0.0,
+        -280.6853,
+        -0.5054
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 10.456,
+      "left_wheel": 0.017,
+      "right_wheel": 0.017,
+      "caster": -0.001,
+      "mop_pile": 0.122,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 303,
+      "robot_origin_mm": [
+        0.0,
+        -274.4766,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 10.8976,
+      "left_wheel": 0.007,
+      "right_wheel": 0.007,
+      "caster": -0.001,
+      "mop_pile": 0.12,
+      "mop_carrier": 9.438,
+      "belly": 4.548
+    },
+    {
+      "frame": 304,
+      "robot_origin_mm": [
+        0.0,
+        -268.2056,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 11.3437,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.118,
+      "mop_carrier": 9.438,
+      "belly": 4.471
+    },
+    {
+      "frame": 305,
+      "robot_origin_mm": [
+        0.0,
+        -261.8806,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 11.7953,
+      "left_wheel": -0.003,
+      "right_wheel": -0.003,
+      "caster": -0.001,
+      "mop_pile": 0.117,
+      "mop_carrier": 9.44,
+      "belly": 4.02
+    },
+    {
+      "frame": 306,
+      "robot_origin_mm": [
+        0.0,
+        -255.51,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 12.2062,
+      "left_wheel": -0.005,
+      "right_wheel": -0.005,
+      "caster": -0.001,
+      "mop_pile": 0.166,
+      "mop_carrier": 9.395,
+      "belly": 3.565
+    },
+    {
+      "frame": 307,
+      "robot_origin_mm": [
+        0.0,
+        -249.1021,
+        -0.5055
+      ],
+      "pitch_deg": -0.0017,
+      "pad_lift_mm": 12.0651,
+      "left_wheel": 0.006,
+      "right_wheel": 0.006,
+      "caster": -0.001,
+      "mop_pile": -0.014,
+      "mop_carrier": 8.894,
+      "belly": 3.106
+    },
+    {
+      "frame": 308,
+      "robot_origin_mm": [
+        0.0,
+        -242.6651,
+        -0.3573
+      ],
+      "pitch_deg": 0.0589,
+      "pad_lift_mm": 12.6102,
+      "left_wheel": 0.145,
+      "right_wheel": 0.145,
+      "caster": -0.001,
+      "mop_pile": 0.437,
+      "mop_carrier": 9.778,
+      "belly": 3.147
+    },
+    {
+      "frame": 309,
+      "robot_origin_mm": [
+        0.0,
+        -236.2074,
+        0.1826
+      ],
+      "pitch_deg": 0.2798,
+      "pad_lift_mm": 12.6101,
+      "left_wheel": 0.683,
+      "right_wheel": 0.683,
+      "caster": -0.001,
+      "mop_pile": 1.366,
+      "mop_carrier": 10.479,
+      "belly": 4.142
+    },
+    {
+      "frame": 310,
+      "robot_origin_mm": [
+        0.0,
+        -229.7372,
+        1.2967
+      ],
+      "pitch_deg": 0.7354,
+      "pad_lift_mm": 11.8601,
+      "left_wheel": -0.105,
+      "right_wheel": -0.105,
+      "caster": -0.0,
+      "mop_pile": 2.682,
+      "mop_carrier": 11.958,
+      "belly": 4.421
+    },
+    {
+      "frame": 311,
+      "robot_origin_mm": [
+        0.0,
+        -223.2628,
+        2.4699
+      ],
+      "pitch_deg": 1.215,
+      "pad_lift_mm": 11.1101,
+      "left_wheel": -0.169,
+      "right_wheel": -0.169,
+      "caster": 0.001,
+      "mop_pile": 4.332,
+      "mop_carrier": 13.456,
+      "belly": 4.338
+    },
+    {
+      "frame": 312,
+      "robot_origin_mm": [
+        0.0,
+        -216.7926,
+        3.2868
+      ],
+      "pitch_deg": 1.5487,
+      "pad_lift_mm": 10.3601,
+      "left_wheel": -0.315,
+      "right_wheel": -0.315,
+      "caster": 0.003,
+      "mop_pile": 4.873,
+      "mop_carrier": 14.023,
+      "belly": 4.281
+    },
+    {
+      "frame": 313,
+      "robot_origin_mm": [
+        0.0,
+        -210.3349,
+        3.944
+      ],
+      "pitch_deg": 1.8172,
+      "pad_lift_mm": 9.6101,
+      "left_wheel": -0.152,
+      "right_wheel": -0.152,
+      "caster": 0.004,
+      "mop_pile": 4.996,
+      "mop_carrier": 14.452,
+      "belly": 4.235
+    },
+    {
+      "frame": 314,
+      "robot_origin_mm": [
+        0.0,
+        -203.8979,
+        4.4298
+      ],
+      "pitch_deg": 2.0157,
+      "pad_lift_mm": 5.8538,
+      "left_wheel": -0.058,
+      "right_wheel": -0.058,
+      "caster": 0.006,
+      "mop_pile": 1.915,
+      "mop_carrier": 11.134,
+      "belly": 4.201
+    },
+    {
+      "frame": 315,
+      "robot_origin_mm": [
+        0.0,
+        -197.49,
+        4.8091
+      ],
+      "pitch_deg": 2.1707,
+      "pad_lift_mm": 4.1174,
+      "left_wheel": 0.156,
+      "right_wheel": 0.156,
+      "caster": 0.006,
+      "mop_pile": 0.575,
+      "mop_carrier": 9.592,
+      "belly": 4.174
+    },
+    {
+      "frame": 316,
+      "robot_origin_mm": [
+        0.0,
+        -191.1194,
+        5.3123
+      ],
+      "pitch_deg": 2.3763,
+      "pad_lift_mm": 3.3674,
+      "left_wheel": -0.231,
+      "right_wheel": -0.231,
+      "caster": 0.007,
+      "mop_pile": 0.435,
+      "mop_carrier": 9.516,
+      "belly": 4.139
+    },
+    {
+      "frame": 317,
+      "robot_origin_mm": [
+        0.0,
+        -184.7944,
+        5.7754
+      ],
+      "pitch_deg": 2.5656,
+      "pad_lift_mm": 2.6174,
+      "left_wheel": -0.029,
+      "right_wheel": -0.029,
+      "caster": 0.009,
+      "mop_pile": 0.15,
+      "mop_carrier": 9.329,
+      "belly": 4.106
+    },
+    {
+      "frame": 318,
+      "robot_origin_mm": [
+        0.0,
+        -178.5234,
+        6.1981
+      ],
+      "pitch_deg": 2.7384,
+      "pad_lift_mm": 2.2105,
+      "left_wheel": -0.12,
+      "right_wheel": -0.12,
+      "caster": 0.01,
+      "mop_pile": 0.119,
+      "mop_carrier": 9.462,
+      "belly": 4.077
+    },
+    {
+      "frame": 319,
+      "robot_origin_mm": [
+        0.0,
+        -172.3147,
+        6.6661
+      ],
+      "pitch_deg": 2.9297,
+      "pad_lift_mm": 1.4605,
+      "left_wheel": -0.002,
+      "right_wheel": -0.002,
+      "caster": 0.011,
+      "mop_pile": -0.221,
+      "mop_carrier": 8.82,
+      "belly": 4.043
+    },
+    {
+      "frame": 320,
+      "robot_origin_mm": [
+        0.0,
+        -166.1765,
+        7.0641
+      ],
+      "pitch_deg": 3.0925,
+      "pad_lift_mm": 1.4413,
+      "left_wheel": 0.111,
+      "right_wheel": 0.111,
+      "caster": 0.011,
+      "mop_pile": 0.231,
+      "mop_carrier": 9.61,
+      "belly": 4.015
+    },
+    {
+      "frame": 321,
+      "robot_origin_mm": [
+        0.0,
+        -160.1171,
+        7.517
+      ],
+      "pitch_deg": 3.2777,
+      "pad_lift_mm": 0.7026,
+      "left_wheel": -0.225,
+      "right_wheel": -0.225,
+      "caster": 0.012,
+      "mop_pile": -0.316,
+      "mop_carrier": 8.584,
+      "belly": 3.983
+    },
+    {
+      "frame": 322,
+      "robot_origin_mm": [
+        0.0,
+        -154.1449,
+        7.8835
+      ],
+      "pitch_deg": 3.4275,
+      "pad_lift_mm": 0.9226,
+      "left_wheel": 0.14,
+      "right_wheel": 0.14,
+      "caster": 0.014,
+      "mop_pile": 0.074,
+      "mop_carrier": 8.985,
+      "belly": 3.958
+    },
+    {
+      "frame": 323,
+      "robot_origin_mm": [
+        0.0,
+        -148.2681,
+        8.3241
+      ],
+      "pitch_deg": 3.6074,
+      "pad_lift_mm": 0.6541,
+      "left_wheel": 0.085,
+      "right_wheel": 0.085,
+      "caster": 0.015,
+      "mop_pile": 0.307,
+      "mop_carrier": 8.96,
+      "belly": 3.927
+    },
+    {
+      "frame": 324,
+      "robot_origin_mm": [
+        0.0,
+        -142.4951,
+        8.814
+      ],
+      "pitch_deg": 3.8073,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.091,
+      "right_wheel": 0.091,
+      "caster": 0.017,
+      "mop_pile": 0.284,
+      "mop_carrier": 9.209,
+      "belly": 3.894
+    },
+    {
+      "frame": 325,
+      "robot_origin_mm": [
+        0.0,
+        -136.8341,
+        9.2114
+      ],
+      "pitch_deg": 3.9694,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.12,
+      "right_wheel": -0.12,
+      "caster": 0.016,
+      "mop_pile": -0.104,
+      "mop_carrier": 9.342,
+      "belly": 3.867
+    },
+    {
+      "frame": 326,
+      "robot_origin_mm": [
+        0.0,
+        -131.2935,
+        9.4577
+      ],
+      "pitch_deg": 4.0699,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.097,
+      "right_wheel": -0.097,
+      "caster": 0.015,
+      "mop_pile": 0.337,
+      "mop_carrier": 9.721,
+      "belly": 3.85
+    },
+    {
+      "frame": 327,
+      "robot_origin_mm": [
+        0.0,
+        -125.8815,
+        9.6626
+      ],
+      "pitch_deg": 4.1535,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.38,
+      "right_wheel": -0.38,
+      "caster": 0.014,
+      "mop_pile": 0.567,
+      "mop_carrier": 9.586,
+      "belly": 3.836
+    },
+    {
+      "frame": 328,
+      "robot_origin_mm": [
+        0.0,
+        -120.6064,
+        10.0042
+      ],
+      "pitch_deg": 4.2929,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.177,
+      "right_wheel": -0.177,
+      "caster": 0.013,
+      "mop_pile": 0.662,
+      "mop_carrier": 9.658,
+      "belly": 3.813
+    },
+    {
+      "frame": 329,
+      "robot_origin_mm": [
+        0.0,
+        -115.4766,
+        10.4915
+      ],
+      "pitch_deg": 4.4918,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.197,
+      "right_wheel": -0.197,
+      "caster": 0.012,
+      "mop_pile": 0.951,
+      "mop_carrier": 10.269,
+      "belly": 3.78
+    },
+    {
+      "frame": 330,
+      "robot_origin_mm": [
+        0.0,
+        -110.5004,
+        11.0162
+      ],
+      "pitch_deg": 4.706,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.02,
+      "right_wheel": -0.02,
+      "caster": 0.011,
+      "mop_pile": 1.587,
+      "mop_carrier": 10.927,
+      "belly": 3.744
+    },
+    {
+      "frame": 331,
+      "robot_origin_mm": [
+        0.0,
+        -105.6859,
+        11.4082
+      ],
+      "pitch_deg": 4.8661,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.194,
+      "right_wheel": -0.194,
+      "caster": 0.009,
+      "mop_pile": 2.063,
+      "mop_carrier": 11.418,
+      "belly": 3.718
+    },
+    {
+      "frame": 332,
+      "robot_origin_mm": [
+        0.0,
+        -101.0416,
+        11.607
+      ],
+      "pitch_deg": 4.9422,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.267,
+      "right_wheel": -0.267,
+      "caster": 0.021,
+      "mop_pile": 2.302,
+      "mop_carrier": 11.664,
+      "belly": 3.717
+    },
+    {
+      "frame": 333,
+      "robot_origin_mm": [
+        0.0,
+        -96.5758,
+        11.787
+      ],
+      "pitch_deg": 4.9241,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.105,
+      "right_wheel": -0.105,
+      "caster": 0.246,
+      "mop_pile": 2.472,
+      "mop_carrier": 11.833,
+      "belly": 3.393
+    },
+    {
+      "frame": 334,
+      "robot_origin_mm": [
+        0.0,
+        -92.2967,
+        11.7897
+      ],
+      "pitch_deg": 4.6689,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.355,
+      "right_wheel": 0.355,
+      "caster": 0.875,
+      "mop_pile": 2.341,
+      "mop_carrier": 11.677,
+      "belly": 3.019
+    },
+    {
+      "frame": 335,
+      "robot_origin_mm": [
+        0.0,
+        -88.2126,
+        11.8496
+      ],
+      "pitch_deg": 4.2353,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.134,
+      "right_wheel": 0.134,
+      "caster": -0.479,
+      "mop_pile": 2.174,
+      "mop_carrier": 11.467,
+      "belly": 3.781
+    },
+    {
+      "frame": 336,
+      "robot_origin_mm": [
+        0.0,
+        -84.3319,
+        11.9615
+      ],
+      "pitch_deg": 3.946,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.104,
+      "right_wheel": -0.104,
+      "caster": -0.249,
+      "mop_pile": 2.135,
+      "mop_carrier": 11.399,
+      "belly": 4.293
+    },
+    {
+      "frame": 337,
+      "robot_origin_mm": [
+        0.0,
+        -80.6628,
+        12.0402
+      ],
+      "pitch_deg": 3.7819,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.006,
+      "right_wheel": -0.006,
+      "caster": -0.028,
+      "mop_pile": 2.128,
+      "mop_carrier": 11.375,
+      "belly": 4.485
+    },
+    {
+      "frame": 338,
+      "robot_origin_mm": [
+        0.0,
+        -77.2136,
+        12.0639
+      ],
+      "pitch_deg": 3.6839,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.003,
+      "right_wheel": 0.003,
+      "caster": -0.009,
+      "mop_pile": 2.1,
+      "mop_carrier": 11.337,
+      "belly": 4.487
+    },
+    {
+      "frame": 339,
+      "robot_origin_mm": [
+        0.0,
+        -73.9927,
+        12.06
+      ],
+      "pitch_deg": 3.5891,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.011,
+      "right_wheel": 0.011,
+      "caster": -0.009,
+      "mop_pile": 2.046,
+      "mop_carrier": 11.274,
+      "belly": 4.47
+    },
+    {
+      "frame": 340,
+      "robot_origin_mm": [
+        0.0,
+        -71.0083,
+        12.0559
+      ],
+      "pitch_deg": 3.5011,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.01,
+      "right_wheel": -0.01,
+      "caster": -0.009,
+      "mop_pile": 1.894,
+      "mop_carrier": 11.215,
+      "belly": 4.455
+    },
+    {
+      "frame": 341,
+      "robot_origin_mm": [
+        0.0,
+        -68.2688,
+        12.0533
+      ],
+      "pitch_deg": 3.4207,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.011,
+      "right_wheel": -0.011,
+      "caster": -0.009,
+      "mop_pile": 1.48,
+      "mop_carrier": 11.162,
+      "belly": 4.441
+    },
+    {
+      "frame": 342,
+      "robot_origin_mm": [
+        0.0,
+        -65.7824,
+        12.0515
+      ],
+      "pitch_deg": 3.3481,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.006,
+      "right_wheel": -0.006,
+      "caster": -0.009,
+      "mop_pile": 1.188,
+      "mop_carrier": 11.115,
+      "belly": 4.428
+    },
+    {
+      "frame": 343,
+      "robot_origin_mm": [
+        0.0,
+        -63.5574,
+        12.0501
+      ],
+      "pitch_deg": 3.2831,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.0,
+      "right_wheel": 0.0,
+      "caster": -0.01,
+      "mop_pile": 1.045,
+      "mop_carrier": 11.073,
+      "belly": 4.416
+    },
+    {
+      "frame": 344,
+      "robot_origin_mm": [
+        0.0,
+        -61.6022,
+        12.0488
+      ],
+      "pitch_deg": 3.2261,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.007,
+      "right_wheel": -0.007,
+      "caster": -0.01,
+      "mop_pile": 0.832,
+      "mop_carrier": 10.845,
+      "belly": 4.406
+    },
+    {
+      "frame": 345,
+      "robot_origin_mm": [
+        0.0,
+        -59.925,
+        12.0477
+      ],
+      "pitch_deg": 3.1772,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.022,
+      "right_wheel": 0.022,
+      "caster": -0.01,
+      "mop_pile": 0.584,
+      "mop_carrier": 11.004,
+      "belly": 4.397
+    },
+    {
+      "frame": 346,
+      "robot_origin_mm": [
+        0.0,
+        -58.5341,
+        12.0469
+      ],
+      "pitch_deg": 3.1366,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.007,
+      "right_wheel": -0.007,
+      "caster": -0.01,
+      "mop_pile": 0.533,
+      "mop_carrier": 10.488,
+      "belly": 4.39
+    },
+    {
+      "frame": 347,
+      "robot_origin_mm": [
+        0.0,
+        -57.4379,
+        12.0461
+      ],
+      "pitch_deg": 3.1047,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.007,
+      "right_wheel": -0.007,
+      "caster": -0.01,
+      "mop_pile": 0.512,
+      "mop_carrier": 10.438,
+      "belly": 4.384
+    },
+    {
+      "frame": 348,
+      "robot_origin_mm": [
+        0.0,
+        -56.6446,
+        12.0456
+      ],
+      "pitch_deg": 3.0816,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.002,
+      "right_wheel": 0.002,
+      "caster": -0.011,
+      "mop_pile": 0.348,
+      "mop_carrier": 10.674,
+      "belly": 4.38
+    },
+    {
+      "frame": 349,
+      "robot_origin_mm": [
+        0.0,
+        -56.1625,
+        12.0453
+      ],
+      "pitch_deg": 3.0673,
+      "pad_lift_mm": 0.0,
+      "left_wheel": 0.001,
+      "right_wheel": 0.001,
+      "caster": -0.01,
+      "mop_pile": 0.331,
+      "mop_carrier": 10.443,
+      "belly": 4.378
+    },
+    {
+      "frame": 350,
+      "robot_origin_mm": [
+        0.0,
+        -56.0,
+        12.0452
+      ],
+      "pitch_deg": 3.0604,
+      "pad_lift_mm": 0.0,
+      "left_wheel": -0.002,
+      "right_wheel": -0.002,
+      "caster": -0.005,
+      "mop_pile": 0.323,
+      "mop_carrier": 10.358,
+      "belly": 4.382
+    }
+  ],
+  "inside_guide_shell_intersections": {},
+  "service_approach_before_electrical_contact": true,
+  "checks_pass": true
+}

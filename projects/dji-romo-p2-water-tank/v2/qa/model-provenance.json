@@ -1,0 +1,64 @@
+{
+  "inspection_inputs_sha256": {
+    "model/ROMO-P2-V2.blend": "4d07be10853e21daa008598a2c7b2b0b59b9f581ef92a33e7389436dd2424995",
+    "model/ROMO-P2-V2-Service.blend": "040dc8a3dda6f5cb60448430510c6e9e04c48f65a0667e5ecc2a2cb09e07ab4e",
+    "model/ROMO-P2-V2-Key-Visual.blend": "af12501adb4eb8b050f6c1eec81a218f0f4485d5a84122aa444084e0cefb7961",
+    "film/ROMO-P2-V2-wide.blend": "879586d88fe31acb4929bd9fd82b0c53a336e0ed73f12ada20e61017657a36c5",
+    "film/ROMO-P2-V2-vertical.blend": "ec129b17afc2d9e5b1b3814529ef5c8bfba4a7da097c0332fc2603cf003f67e5"
+  },
+  "historic_v1_blend_sha256": "ddef64f82c5f081e08117cd08239eff6591facd978cf85839acd77917b0cc10f",
+  "previous_v2_inputs_before_caster_service_covers_and_tank_lids": {
+    "model/ROMO-P2-V2.blend": "8e038db9fb3951fcb2862267057c90b9b06d11040ed2ea30e4a99425b0b88dec",
+    "film/ROMO-P2-V2-wide.blend": "359af97ef0bf251eeb923790cf98c55088863da771de19751423ef7c28888571",
+    "film/ROMO-P2-V2-vertical.blend": "715ccad730541f605ed3812c80fa1797df8565bfe6ea55c7b9dbdaa99817927f"
+  },
+  "comparison_to_previous_v2_edition": {
+    "robot-top": {
+      "mask_differing_pixels": 0,
+      "mask_pixels_total": 810000,
+      "prior_projected_foreground_pixels": 409865,
+      "final_projected_foreground_pixels": 409865,
+      "mean_abs_rgb_channel_delta_out_of_255": 0.0076,
+      "foreground_fraction_with_max_rgb_delta_over_20": 0.0,
+      "decoded_matte_alpha_identical": true,
+      "final_matte_file_sha256": "1978a1a4f8198de504f71125ba3e4ea4caf588d1c75ee2ae7459cffa94a04dbe",
+      "final_neutral_file_sha256": "cd6b1e3f28640671ba65fe495b7c26bc5a56a2e7fb7411da7b7087e831d3b528"
+    },
+    "station-front": {
+      "mask_differing_pixels": 0,
+      "mask_pixels_total": 810000,
+      "prior_projected_foreground_pixels": 520552,
+      "final_projected_foreground_pixels": 520552,
+      "mean_abs_rgb_channel_delta_out_of_255": 0.0547,
+      "foreground_fraction_with_max_rgb_delta_over_20": 0.0,
+      "decoded_matte_alpha_identical": true,
+      "final_matte_file_sha256": "6e9bab969f9e7b52b56f29ae58475a6c8d10c792d27255073f850ee01e5e3c39",
+      "final_neutral_file_sha256": "f38e912f3e4c05867ed976c9596edc11b2a818e35f3884d06af5d29c747b496b"
+    }
+  },
+  "earlier_clearance_only_comparison": {
+    "robot-top": {
+      "mask_differing_pixels": 0,
+      "mask_pixels_total": 810000,
+      "projected_foreground_pixels": 409865,
+      "mean_abs_rgb_channel_delta_out_of_255": 0.04,
+      "foreground_fraction_with_max_rgb_delta_over_20": 1e-05,
+      "rgba_pixels_identical": false,
+      "decoded_matte_alpha_identical": true,
+      "final_matte_file_sha256": "74833803d084baa8dedc74d0dccf417dee1f41bfe9bf59b47dda52bd8f80cd34",
+      "final_neutral_file_sha256": "d6dccc29f5a36611fa60bf7d8cc6b7041d1bc5c205541a5de45d87797a7b3d19"
+    },
+    "station-front": {
+      "mask_differing_pixels": 0,
+      "mask_pixels_total": 810000,
+      "projected_foreground_pixels": 520552,
+      "mean_abs_rgb_channel_delta_out_of_255": 0.007,
+      "foreground_fraction_with_max_rgb_delta_over_20": 0.0,
+      "rgba_pixels_identical": false,
+      "decoded_matte_alpha_identical": true,
+      "final_matte_file_sha256": "184247c93f4d5d5e07456149bc4d015a50af0cee7784d9e771f7a2aae9869879",
+      "final_neutral_file_sha256": "813599da0f74b9d29d59f4d6e6a530234c9491eb648750565c3b3b4011b713aa"
+    }
+  },
+  "method": "Same neutral cameras and lighting, new Blender session each time. Image-file bytes can differ due to embedded metadata. Binary silhouette compares the entire 900x900 alpha matte at threshold 128. RGB statistics ignore transparent background. Color deltas reflect both geometric changes and stochastic shading."
+}

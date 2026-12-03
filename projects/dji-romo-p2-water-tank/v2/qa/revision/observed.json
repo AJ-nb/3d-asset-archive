@@ -1,0 +1,94 @@
+{
+  "robot-top": {
+    "buttons_center": [
+      0.625,
+      0.245
+    ],
+    "perforated_shield_center": [
+      0.44667,
+      0.37667
+    ],
+    "rear_dustbin_center": [
+      0.5,
+      0.69333
+    ],
+    "ribbed_filter_insert_center": [
+      0.49833,
+      0.725
+    ],
+    "right_striped_cover_center": [
+      0.69,
+      0.545
+    ],
+    "right_orange_ring_center": [
+      0.78833,
+      0.67833
+    ],
+    "right_rear_disc_center": [
+      0.75333,
+      0.855
+    ],
+    "left_duct_screw": [
+      0.29167,
+      0.55333
+    ],
+    "arc_left_end": [
+      0.03667,
+      0.52333
+    ],
+    "arc_right_end": [
+      0.96167,
+      0.52667
+    ]
+  },
+  "station-front": {
+    "upper_round_cap_center": [
+      0.32167,
+      0.18035
+    ],
+    "upper_striped_inset_center": [
+      0.66167,
+      0.2351
+    ],
+    "service_window_upper_left": [
+      0.14,
+      0.29791
+    ],
+    "service_window_lower_right": [
+      0.85333,
+      0.59098
+    ],
+    "bay_arch_center": [
+      0.5,
+      0.64573
+    ],
+    "left_charging_pad": [
+      0.315,
+      0.79227
+    ],
+    "right_charging_pad": [
+      0.685,
+      0.79227
+    ],
+    "center_lower_port": [
+      0.5,
+      0.88889
+    ],
+    "left_optical_patch_center": [
+      0.29,
+      0.69887
+    ],
+    "middle_optical_patch_center": [
+      0.5,
+      0.69887
+    ],
+    "right_optical_patch_center": [
+      0.70833,
+      0.69887
+    ],
+    "window_release_center": [
+      0.5,
+      0.59581
+    ]
+  }
+}

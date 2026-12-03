@@ -1,0 +1,243 @@
+{
+  "method": "Opaque Blender geometry, official source alpha >=128. Uniform width normalization, bounding-box center registration, no aspect warp. Camera framing is intentionally factored out. Scores concern only the outer shape. Manually picked feature coordinates are assessed separately.",
+  "views": {
+    "robot-top": {
+      "reference_source": "part-c64c219.png",
+      "reference_sha256": "9b95f457c264303c17c8936f3e1945462a75f31dcd62d7cc2470ecc7f913fdb2",
+      "render_sha256": "b29504126b63ae2d99345e56078decbc8700ac24a415fecc74ee140d437fdc12",
+      "reference_bbox_native": [
+        515,
+        518,
+        2045,
+        2041
+      ],
+      "render_bbox_native": [
+        91,
+        91,
+        809,
+        809
+      ],
+      "height_per_width_reference": 0.995425,
+      "height_per_width_render": 1.0,
+      "aspect_ratio_delta_pct": 0.46,
+      "silhouette_iou": 0.97412,
+      "official_area_omitted_pct": 0.638,
+      "render_area_outside_pct": 1.975,
+      "visually_located_landmarks": {
+        "buttons_center": {
+          "observed_bbox_uv": [
+            0.38702,
+            0.20759
+          ],
+          "reference_bbox_uv": [
+            0.62471,
+            0.24679
+          ],
+          "offset_pct_of_product_width": 24.11
+        },
+        "perforated_shield_center": {
+          "observed_bbox_uv": [
+            0.49888,
+            0.33705
+          ],
+          "reference_bbox_uv": [
+            0.44571,
+            0.37769
+          ],
+          "offset_pct_of_product_width": 6.73
+        },
+        "rear_dustbin_center": {
+          "observed_bbox_uv": [
+            0.50112,
+            0.60045
+          ],
+          "reference_bbox_uv": [
+            0.50231,
+            0.69636
+          ],
+          "offset_pct_of_product_width": 9.5
+        },
+        "right_striped_cover_center": {
+          "observed_bbox_uv": [
+            0.6868,
+            0.53795
+          ],
+          "reference_bbox_uv": [
+            0.69578,
+            0.55487
+          ],
+          "offset_pct_of_product_width": 1.89
+        },
+        "right_rear_disc_center": {
+          "observed_bbox_uv": [
+            0.76063,
+            0.71875
+          ],
+          "reference_bbox_uv": [
+            0.7537,
+            0.85899
+          ],
+          "offset_pct_of_product_width": 13.88
+        },
+        "arc_left_end": {
+          "observed_bbox_uv": [
+            0.03356,
+            0.60938
+          ],
+          "reference_bbox_uv": [
+            0.0377,
+            0.52446
+          ],
+          "offset_pct_of_product_width": 8.51
+        },
+        "arc_right_end": {
+          "observed_bbox_uv": [
+            0.96644,
+            0.60938
+          ],
+          "reference_bbox_uv": [
+            0.9577,
+            0.52446
+          ],
+          "offset_pct_of_product_width": 8.55
+        }
+      },
+      "present_count": 7,
+      "visually_absent_or_unidentifiable": [
+        "ribbed_filter_insert_center",
+        "right_orange_ring_center",
+        "left_duct_screw"
+      ]
+    },
+    "station-front": {
+      "reference_source": "part-3749506.png",
+      "reference_sha256": "ff4f73068b51f741080582c2d65fda10a64cb0e08360a4475350af0f93785093",
+      "render_sha256": "cd02644065cee5dad569d968bd553311cf4726bc52faca4a771375e1dd486cf6",
+      "reference_bbox_native": [
+        466,
+        440,
+        2087,
+        2127
+      ],
+      "render_bbox_native": [
+        82,
+        69,
+        818,
+        831
+      ],
+      "height_per_width_reference": 1.040716,
+      "height_per_width_render": 1.035326,
+      "aspect_ratio_delta_pct": -0.518,
+      "silhouette_iou": 0.97276,
+      "official_area_omitted_pct": 0.231,
+      "render_area_outside_pct": 2.504,
+      "visually_located_landmarks": {
+        "upper_round_cap_center": {
+          "observed_bbox_uv": [
+            0.30185,
+            0.18929
+          ],
+          "reference_bbox_uv": [
+            0.31739,
+            0.18327
+          ],
+          "offset_pct_of_product_width": 1.75
+        },
+        "upper_striped_inset_center": {
+          "observed_bbox_uv": [
+            0.65556,
+            0.26786
+          ],
+          "reference_bbox_uv": [
+            0.6649,
+            0.23567
+          ],
+          "offset_pct_of_product_width": 3.6
+        },
+        "service_window_upper_left": {
+          "observed_bbox_uv": [
+            0.14259,
+            0.31786
+          ],
+          "reference_bbox_uv": [
+            0.14295,
+            0.29593
+          ],
+          "offset_pct_of_product_width": 2.38
+        },
+        "service_window_lower_right": {
+          "observed_bbox_uv": [
+            0.86481,
+            0.61429
+          ],
+          "reference_bbox_uv": [
+            0.86387,
+            0.58545
+          ],
+          "offset_pct_of_product_width": 2.94
+        },
+        "bay_arch_center": {
+          "observed_bbox_uv": [
+            0.5037,
+            0.65
+          ],
+          "reference_bbox_uv": [
+            0.5,
+            0.65095
+          ],
+          "offset_pct_of_product_width": 0.41
+        },
+        "left_charging_pad": {
+          "observed_bbox_uv": [
+            0.35741,
+            0.86071
+          ],
+          "reference_bbox_uv": [
+            0.30376,
+            0.78588
+          ],
+          "offset_pct_of_product_width": 9.3
+        },
+        "right_charging_pad": {
+          "observed_bbox_uv": [
+            0.64444,
+            0.86071
+          ],
+          "reference_bbox_uv": [
+            0.67444,
+            0.78588
+          ],
+          "offset_pct_of_product_width": 8.16
+        },
+        "center_lower_port": {
+          "observed_bbox_uv": [
+            0.5,
+            0.95536
+          ],
+          "reference_bbox_uv": [
+            0.48637,
+            0.89068
+          ],
+          "offset_pct_of_product_width": 6.63
+        },
+        "window_release_center": {
+          "observed_bbox_uv": [
+            0.50185,
+            0.62857
+          ],
+          "reference_bbox_uv": [
+            0.5,
+            0.58283
+          ],
+          "offset_pct_of_product_width": 4.69
+        }
+      },
+      "present_count": 9,
+      "visually_absent_or_unidentifiable": [
+        "left_optical_patch_center",
+        "middle_optical_patch_center",
+        "right_optical_patch_center"
+      ]
+    }
+  }
+}

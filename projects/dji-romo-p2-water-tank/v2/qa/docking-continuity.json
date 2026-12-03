@@ -1,0 +1,38 @@
+{
+  "master_sha256": "4d07be10853e21daa008598a2c7b2b0b59b9f581ef92a33e7389436dd2424995",
+  "inspected_product_nodes": 601,
+  "first_sequence_frames": 350,
+  "end_card_frames": 82,
+  "layouts": {
+    "wide": {
+      "film_sha256": "879586d88fe31acb4929bd9fd82b0c53a336e0ed73f12ada20e61017657a36c5",
+      "pre_cut_max_product_camera_light_matrix_component_difference": 0.0,
+      "pre_cut_max_rig_properties_lighting_and_active_lens_difference": 0.0,
+      "end_card_max_all_product_matrix_component_difference": 9.5367431640625e-07,
+      "end_card_wheel_phase_range_rad": [
+        -9.472222328186035,
+        -9.472221374511719
+      ],
+      "master_still_04_chassis_wheels_carriage_pose_max_matrix_difference": 9.57399606704712e-07,
+      "master_vs_movie_unconstrained_decorative_rotor_phase_matrix_delta": 1.7480576038360596,
+      "two_layouts_first_350_product_pose_max_matrix_difference": 0.0,
+      "tested_nodes_before_cut": 613
+    },
+    "vertical": {
+      "film_sha256": "ec129b17afc2d9e5b1b3814529ef5c8bfba4a7da097c0332fc2603cf003f67e5",
+      "pre_cut_max_product_camera_light_matrix_component_difference": 0.0,
+      "pre_cut_max_rig_properties_lighting_and_active_lens_difference": 0.0,
+      "end_card_max_all_product_matrix_component_difference": 9.5367431640625e-07,
+      "end_card_wheel_phase_range_rad": [
+        -9.472222328186035,
+        -9.472221374511719
+      ],
+      "master_still_04_chassis_wheels_carriage_pose_max_matrix_difference": 9.57399606704712e-07,
+      "master_vs_movie_unconstrained_decorative_rotor_phase_matrix_delta": 1.7480576038360596,
+      "two_layouts_first_350_product_pose_max_matrix_difference": 0.0,
+      "tested_nodes_before_cut": 613
+    }
+  },
+  "method": "Open each final saved film. Compare evaluated product transforms at frames 351\u2013432 against 351. Compare the same final film at frames 1\u2013350 with an independent unsaved evaluation after restoring the one previously authored frame-432 drive value (+10 rad). Former film binaries were not retained. The counterfactual isolates the exact source change; this is not an encoded-video pixel comparison.",
+  "pass": true
+}

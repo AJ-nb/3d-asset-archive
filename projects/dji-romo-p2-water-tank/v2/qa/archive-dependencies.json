@@ -1,0 +1,32 @@
+{
+  "film/ROMO-P2-V2-vertical.blend": {
+    "blender": "5.2.2 LTS",
+    "external_dependencies": [],
+    "scenes": 1,
+    "objects": 618
+  },
+  "film/ROMO-P2-V2-wide.blend": {
+    "blender": "5.2.2 LTS",
+    "external_dependencies": [],
+    "scenes": 1,
+    "objects": 618
+  },
+  "model/ROMO-P2-V2-Key-Visual.blend": {
+    "blender": "5.2.2 LTS",
+    "external_dependencies": [],
+    "scenes": 1,
+    "objects": 619
+  },
+  "model/ROMO-P2-V2-Service.blend": {
+    "blender": "5.2.2 LTS",
+    "external_dependencies": [],
+    "scenes": 1,
+    "objects": 602
+  },
+  "model/ROMO-P2-V2.blend": {
+    "blender": "5.2.2 LTS",
+    "external_dependencies": [],
+    "scenes": 1,
+    "objects": 617
+  }
+}
