@@ -1,0 +1,2153 @@
+[
+  {
+    "shot": "p2",
+    "old_sha256": "fee0c3f13a8cc62c7f00dbf31474a025a499647a264a96570a7454724f3cdbe5",
+    "final_sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b",
+    "native_pair_count": 36,
+    "all_output_frames_checked": 72,
+    "changed_pixels_outside_guard_before_encode_total": 0,
+    "worst_mean_abs_luma_outside_guard_after_h264": 0.4778,
+    "maximum_per_frame_p95_luma_outside_guard_after_h264": 2,
+    "worst_native_outer_guard_p99_abs_rgb": 1.0,
+    "frames": [
+      {
+        "output_frame": 1,
+        "source_time": 49.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 13476,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2137,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 2,
+        "source_time": 49.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 20992,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2552,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 3,
+        "source_time": 50.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 13481,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2937,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 4,
+        "source_time": 50.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27152,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3083,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 5,
+        "source_time": 51.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 13670,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3196,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 6,
+        "source_time": 51.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29236,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3348,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 7,
+        "source_time": 52.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 13941,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3521,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 8,
+        "source_time": 52.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26977,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3489,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 9,
+        "source_time": 53.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15169,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3634,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 10,
+        "source_time": 53.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29709,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3572,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 11,
+        "source_time": 54.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 14011,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3716,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 12,
+        "source_time": 54.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31057,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.367,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 13,
+        "source_time": 55.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 14325,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3818,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 14,
+        "source_time": 55.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25388,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3687,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 15,
+        "source_time": 56.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 14658,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3814,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 16,
+        "source_time": 56.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25303,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.375,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 17,
+        "source_time": 57.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15355,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3939,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 18,
+        "source_time": 57.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25589,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3824,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 19,
+        "source_time": 58.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15035,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3959,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 20,
+        "source_time": 58.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28910,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3983,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 21,
+        "source_time": 59.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 14617,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4075,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 22,
+        "source_time": 59.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32374,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3949,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 23,
+        "source_time": 60.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15523,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4076,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 24,
+        "source_time": 60.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 36292,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3982,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 25,
+        "source_time": 61.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15420,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4142,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 26,
+        "source_time": 61.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34931,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3993,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 27,
+        "source_time": 62.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15028,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4157,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 28,
+        "source_time": 62.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31321,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4105,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 29,
+        "source_time": 63.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16215,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.422,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 30,
+        "source_time": 63.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32685,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4142,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 31,
+        "source_time": 64.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16455,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 32,
+        "source_time": 64.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 33057,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4193,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 33,
+        "source_time": 65.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16534,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4327,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 34,
+        "source_time": 65.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34628,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4199,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 35,
+        "source_time": 66.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 17305,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4319,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 36,
+        "source_time": 66.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34765,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.425,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 37,
+        "source_time": 67.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16875,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4409,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 38,
+        "source_time": 67.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 35535,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4249,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 39,
+        "source_time": 68.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 18736,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4382,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 40,
+        "source_time": 68.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 35410,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.43,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 41,
+        "source_time": 69.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 17391,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4438,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 42,
+        "source_time": 69.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 38111,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.429,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 43,
+        "source_time": 70.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 19258,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4428,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 44,
+        "source_time": 70.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 38658,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4356,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 45,
+        "source_time": 71.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 19042,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4502,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 46,
+        "source_time": 71.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 39623,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4368,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 47,
+        "source_time": 72.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 18881,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4474,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 48,
+        "source_time": 72.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 35755,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4365,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 49,
+        "source_time": 73.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 19243,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4511,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 50,
+        "source_time": 73.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 39092,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4408,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 51,
+        "source_time": 74.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21358,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4529,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 52,
+        "source_time": 74.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 39704,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4404,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 53,
+        "source_time": 75.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 20326,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.451,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 54,
+        "source_time": 75.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 35511,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4437,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 55,
+        "source_time": 76.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 20251,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4506,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 56,
+        "source_time": 76.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32249,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4396,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 57,
+        "source_time": 77.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21000,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4502,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 58,
+        "source_time": 77.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34721,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4354,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 59,
+        "source_time": 78.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21516,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4551,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 60,
+        "source_time": 78.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 39654,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4402,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 61,
+        "source_time": 79.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22165,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4585,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 62,
+        "source_time": 79.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 39189,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4423,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 63,
+        "source_time": 80.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21447,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4578,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 64,
+        "source_time": 80.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34742,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4448,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 65,
+        "source_time": 81.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23882,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4672,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 66,
+        "source_time": 81.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 38602,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4394,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 67,
+        "source_time": 82.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22905,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4625,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 68,
+        "source_time": 82.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 36825,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4401,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 69,
+        "source_time": 83.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23871,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4774,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 70,
+        "source_time": 83.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29989,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4315,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 71,
+        "source_time": 84,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22972,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4778,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 72,
+        "source_time": 84,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22972,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4761,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      }
+    ]
+  },
+  {
+    "shot": "p4",
+    "old_sha256": "cbb2cd47ca3063b78ff7af4b7063aeb55ef457a33b2bbaa69d537bf50739d898",
+    "final_sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f",
+    "native_pair_count": 72,
+    "all_output_frames_checked": 96,
+    "changed_pixels_outside_guard_before_encode_total": 0,
+    "worst_mean_abs_luma_outside_guard_after_h264": 0.6352,
+    "maximum_per_frame_p95_luma_outside_guard_after_h264": 3,
+    "worst_native_outer_guard_p99_abs_rgb": 2.0,
+    "frames": [
+      {
+        "output_frame": 1,
+        "source_time": 121.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30165,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2969,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 2,
+        "source_time": 121.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29716,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3522,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 3,
+        "source_time": 122.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29750,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4068,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 4,
+        "source_time": 123.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30063,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4079,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 5,
+        "source_time": 124.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31039,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.436,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 6,
+        "source_time": 124.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30214,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4693,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 7,
+        "source_time": 125.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30608,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5217,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 8,
+        "source_time": 126.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28943,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.509,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 9,
+        "source_time": 127.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 20197,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5146,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 10,
+        "source_time": 127.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24964,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5301,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 11,
+        "source_time": 128.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27331,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5647,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 12,
+        "source_time": 129.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28517,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5477,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 13,
+        "source_time": 130.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27935,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.553,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 14,
+        "source_time": 130.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24115,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5556,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 15,
+        "source_time": 131.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23204,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.585,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 16,
+        "source_time": 132.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22045,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5642,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 17,
+        "source_time": 133.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23422,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5636,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 18,
+        "source_time": 133.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25967,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5609,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 19,
+        "source_time": 134.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28205,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5859,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 20,
+        "source_time": 135.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27871,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5709,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 21,
+        "source_time": 136.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22309,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5724,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 22,
+        "source_time": 136.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22161,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5679,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 23,
+        "source_time": 137.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26832,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5977,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 24,
+        "source_time": 138.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28163,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5866,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 25,
+        "source_time": 139.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24919,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5673,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 26,
+        "source_time": 139.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29340,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5804,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 27,
+        "source_time": 140.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29346,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5965,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 28,
+        "source_time": 141.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26213,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5806,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 29,
+        "source_time": 142.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25586,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5667,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 30,
+        "source_time": 142.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29363,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5774,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 31,
+        "source_time": 143.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29830,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.6039,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 32,
+        "source_time": 144.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26684,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5813,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 33,
+        "source_time": 145.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25802,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5638,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 34,
+        "source_time": 145.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32042,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5804,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 35,
+        "source_time": 146.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32021,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5968,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 36,
+        "source_time": 147.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31573,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5853,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 37,
+        "source_time": 148.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34190,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5639,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 38,
+        "source_time": 148.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 34438,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5805,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 39,
+        "source_time": 149.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 33630,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.598,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 40,
+        "source_time": 150.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30870,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5906,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 41,
+        "source_time": 151.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23043,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.562,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 42,
+        "source_time": 151.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26035,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5875,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 43,
+        "source_time": 152.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28796,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5977,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 44,
+        "source_time": 153.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28699,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5924,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 45,
+        "source_time": 154.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27414,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5609,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 46,
+        "source_time": 154.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28868,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5844,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 47,
+        "source_time": 155.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30580,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5981,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 48,
+        "source_time": 156.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30630,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5853,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 49,
+        "source_time": 157.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27976,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.559,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 50,
+        "source_time": 157.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29328,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5821,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 51,
+        "source_time": 158.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32251,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5904,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 52,
+        "source_time": 159.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 32303,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5832,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 53,
+        "source_time": 160.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22705,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5556,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 54,
+        "source_time": 160.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27728,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5788,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 55,
+        "source_time": 161.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 30421,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5867,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 56,
+        "source_time": 162.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31051,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5814,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 57,
+        "source_time": 163.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 19568,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5508,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 58,
+        "source_time": 163.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28080,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5792,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 59,
+        "source_time": 164.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26981,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5899,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 60,
+        "source_time": 165.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22971,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5852,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 61,
+        "source_time": 166.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21079,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5515,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 62,
+        "source_time": 166.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24519,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5758,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 63,
+        "source_time": 167.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27417,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5851,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 64,
+        "source_time": 168.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29923,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5738,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 65,
+        "source_time": 169.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15842,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5483,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 66,
+        "source_time": 169.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27195,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5621,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 67,
+        "source_time": 170.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27347,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5792,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 68,
+        "source_time": 171.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 26789,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5677,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 69,
+        "source_time": 172.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24173,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5425,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 70,
+        "source_time": 172.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 28450,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5649,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 71,
+        "source_time": 173.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 27848,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.575,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 72,
+        "source_time": 174.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23531,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5658,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 73,
+        "source_time": 175.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 20845,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.54,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 74,
+        "source_time": 175.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 29047,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5547,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 75,
+        "source_time": 176.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 31563,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5692,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 76,
+        "source_time": 177.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21701,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5568,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 77,
+        "source_time": 178.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15272,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.542,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 78,
+        "source_time": 178.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23314,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5379,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 79,
+        "source_time": 179.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24473,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.561,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 80,
+        "source_time": 180.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22903,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5484,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 81,
+        "source_time": 181.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16011,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5466,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 82,
+        "source_time": 181.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 24296,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5462,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 83,
+        "source_time": 182.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25916,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5639,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 84,
+        "source_time": 183.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25647,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5462,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 85,
+        "source_time": 184.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 22948,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5522,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 86,
+        "source_time": 184.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25339,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5374,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 87,
+        "source_time": 185.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 25244,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5588,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 88,
+        "source_time": 186.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 23401,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5423,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 89,
+        "source_time": 187.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 18225,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5665,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 90,
+        "source_time": 187.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21830,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5282,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 91,
+        "source_time": 188.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 21629,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5601,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 92,
+        "source_time": 189.25,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 19962,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5411,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 93,
+        "source_time": 190.0,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 17368,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5935,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 94,
+        "source_time": 190.75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16638,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5853,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 95,
+        "source_time": 191.5,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 16500,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.5873,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      },
+      {
+        "output_frame": 96,
+        "source_time": 192,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 15774,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.6352,
+        "outside_guard_8bit_luma_p95_after_encode": 3
+      }
+    ]
+  },
+  {
+    "shot": "p5",
+    "old_sha256": "01b9e34ab5995d6048e1eb8cf11e2ea964044f939e2548c7e13bd213dd2dffad",
+    "final_sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e",
+    "native_pair_count": 73,
+    "all_output_frames_checked": 96,
+    "changed_pixels_outside_guard_before_encode_total": 0,
+    "worst_mean_abs_luma_outside_guard_after_h264": 0.4052,
+    "maximum_per_frame_p95_luma_outside_guard_after_h264": 2,
+    "worst_native_outer_guard_p99_abs_rgb": 1.0,
+    "frames": [
+      {
+        "output_frame": 1,
+        "source_time": 73,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3724,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1231,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 2,
+        "source_time": 74,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3575,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1425,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 3,
+        "source_time": 75,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3496,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1516,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 4,
+        "source_time": 76,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3832,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1627,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 5,
+        "source_time": 77,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3833,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1773,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 6,
+        "source_time": 78,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3491,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1828,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 7,
+        "source_time": 79,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3500,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1938,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 8,
+        "source_time": 80,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3569,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.1992,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 9,
+        "source_time": 81,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3363,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2123,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 10,
+        "source_time": 82,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2071,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 11,
+        "source_time": 83,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3403,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2195,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 12,
+        "source_time": 84,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3520,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2198,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 13,
+        "source_time": 85,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3495,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2298,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 14,
+        "source_time": 86,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3750,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.226,
+        "outside_guard_8bit_luma_p95_after_encode": 1
+      },
+      {
+        "output_frame": 15,
+        "source_time": 87,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3755,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2375,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 16,
+        "source_time": 88,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3240,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2366,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 17,
+        "source_time": 89,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3481,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2439,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 18,
+        "source_time": 90,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3463,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2426,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 19,
+        "source_time": 91,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 4274,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2555,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 20,
+        "source_time": 92,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 4013,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2506,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 21,
+        "source_time": 93,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3680,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2559,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 22,
+        "source_time": 94,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3195,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2539,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 23,
+        "source_time": 95,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3981,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2653,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 24,
+        "source_time": 96,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 4118,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2616,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 25,
+        "source_time": 97,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 4034,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2666,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 26,
+        "source_time": 98,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3356,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2664,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 27,
+        "source_time": 99,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3115,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2755,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 28,
+        "source_time": 100,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3354,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2726,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 29,
+        "source_time": 101,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3326,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2749,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 30,
+        "source_time": 102,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3625,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2775,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 31,
+        "source_time": 103,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3479,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2863,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 32,
+        "source_time": 104,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3396,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2823,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 33,
+        "source_time": 105,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3272,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2844,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 34,
+        "source_time": 106,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3479,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2862,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 35,
+        "source_time": 107,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3023,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2957,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 36,
+        "source_time": 108,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3609,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2912,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 37,
+        "source_time": 109,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3501,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2928,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 38,
+        "source_time": 110,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3335,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2889,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 39,
+        "source_time": 111,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 4092,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2997,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 40,
+        "source_time": 112,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3902,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2929,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 41,
+        "source_time": 113,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3620,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.2958,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 42,
+        "source_time": 114,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3384,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3011,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 43,
+        "source_time": 115,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3579,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3074,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 44,
+        "source_time": 116,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3523,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3008,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 45,
+        "source_time": 117,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3308,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3024,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 46,
+        "source_time": 118,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3864,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3466,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 47,
+        "source_time": 119,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3309,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3641,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 48,
+        "source_time": 120,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3129,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3592,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 49,
+        "source_time": 121,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3861,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3502,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 50,
+        "source_time": 122,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3216,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3704,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 51,
+        "source_time": 123,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3989,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3895,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 52,
+        "source_time": 124,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3685,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3828,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 53,
+        "source_time": 125,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3779,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3913,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 54,
+        "source_time": 126,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3208,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3911,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 55,
+        "source_time": 127,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3305,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.401,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 56,
+        "source_time": 128,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3133,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3947,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 57,
+        "source_time": 129,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3267,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4032,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 58,
+        "source_time": 130,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3551,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3949,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 59,
+        "source_time": 131,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3307,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4038,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 60,
+        "source_time": 132,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3906,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3947,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 61,
+        "source_time": 133,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3377,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.4052,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 62,
+        "source_time": 134,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3616,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3903,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 63,
+        "source_time": 135,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3353,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3962,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 64,
+        "source_time": 136,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3198,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3864,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 65,
+        "source_time": 137,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3285,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3985,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 66,
+        "source_time": 138,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3304,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3785,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 67,
+        "source_time": 139,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3308,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.378,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 68,
+        "source_time": 140,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3057,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3692,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 69,
+        "source_time": 141,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3074,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3721,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 70,
+        "source_time": 142,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3337,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.353,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 71,
+        "source_time": 143,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3222,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3468,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 72,
+        "source_time": 144,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3502,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3396,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 73,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3254,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 74,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3241,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 75,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.324,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 76,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3241,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 77,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3233,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 78,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3231,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 79,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3231,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 80,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3231,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 81,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3229,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 82,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3229,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 83,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3229,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 84,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3229,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 85,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 86,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 87,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 88,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 89,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 90,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 91,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 92,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3228,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 93,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3227,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 94,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3227,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 95,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3227,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      },
+      {
+        "output_frame": 96,
+        "source_time": 145,
+        "changes_outside_guard_before_encode": 0,
+        "source_pixels_modified": 3469,
+        "mean_abs_8bit_luma_outside_guard_after_encode": 0.3227,
+        "outside_guard_8bit_luma_p95_after_encode": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "layout": "wide",
+    "shot": "p2",
+    "native_frame": 68,
+    "region_size_px": [
+      481,
+      149
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.816,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 3.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 18,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 17
+  },
+  {
+    "layout": "wide",
+    "shot": "p4",
+    "native_frame": 157,
+    "region_size_px": [
+      296,
+      179
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.747,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 3.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 9,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 0
+  },
+  {
+    "layout": "wide",
+    "shot": "p5",
+    "native_frame": 104,
+    "region_size_px": [
+      185,
+      117
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.769,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 2.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 7,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 0
+  },
+  {
+    "layout": "vertical",
+    "shot": "p2",
+    "native_frame": 68,
+    "region_size_px": [
+      354,
+      141
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.857,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 3.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 11,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 0
+  },
+  {
+    "layout": "vertical",
+    "shot": "p4",
+    "native_frame": 157,
+    "region_size_px": [
+      229,
+      155
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.742,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 3.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 8,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 0
+  },
+  {
+    "layout": "vertical",
+    "shot": "p5",
+    "native_frame": 104,
+    "region_size_px": [
+      165,
+      117
+    ],
+    "mean_absolute_rgb_8bit_central_region": 0.813,
+    "p95_absolute_rgb_8bit_central_region": 4.0,
+    "p95_luma_difference_after_1_5px_blur_8bit": 3.0,
+    "max_luma_difference_after_1_5px_blur_8bit": 7,
+    "pixels_with_luma_difference_above_12_after_1_5px_blur": 0
+  }
+]

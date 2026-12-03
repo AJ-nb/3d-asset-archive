@@ -1,0 +1,54 @@
+{
+  "h1": {
+    "file": "human/h1.png",
+    "frames": 96
+  },
+  "h2": {
+    "file": "human/h2.png",
+    "frames": 72
+  },
+  "p1": {
+    "file": "product/proxy/p1-vertical.mp4",
+    "frames": 72
+  },
+  "v1": {
+    "file": "virtual/proxy/v1-vertical.mp4",
+    "frames": 96
+  },
+  "p2": {
+    "file": "product/proxy/p2-vertical.mp4",
+    "frames": 72
+  },
+  "v2": {
+    "file": "virtual/proxy/v2-vertical.mp4",
+    "frames": 96
+  },
+  "h3": {
+    "file": "human/h3.png",
+    "frames": 72
+  },
+  "v3": {
+    "file": "virtual/proxy/v3-vertical.mp4",
+    "frames": 96
+  },
+  "p3": {
+    "file": "product/proxy/p3-vertical.mp4",
+    "frames": 72
+  },
+  "p4": {
+    "file": "product/proxy/p4-vertical.mp4",
+    "frames": 96
+  },
+  "v4": {
+    "file": "virtual/proxy/v4-vertical.mp4",
+    "frames": 120
+  },
+  "h4": {
+    "file": "human/h4.png",
+    "frames": 96
+  },
+  "p5": {
+    "file": "product/proxy/p5-vertical.mp4",
+    "frames": 96
+  }
+}

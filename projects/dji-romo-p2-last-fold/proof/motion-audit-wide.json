@@ -1,0 +1,149 @@
+{
+  "source": "The-Last-Fold-wide-clean.mp4",
+  "method": "average absolute luma change per pixel, 8-bit, downsampled; editorial bridges excluded",
+  "shots": {
+    "h1": {
+      "range": [
+        1,
+        95
+      ],
+      "median_delta": 2.012,
+      "max_delta": 2.766,
+      "max_at_frame": 60,
+      "min_average_luma": 111.27,
+      "max_average_luma": 113.18
+    },
+    "h2": {
+      "range": [
+        97,
+        167
+      ],
+      "median_delta": 2.164,
+      "max_delta": 3.201,
+      "max_at_frame": 132,
+      "min_average_luma": 113.48,
+      "max_average_luma": 115.6
+    },
+    "p1": {
+      "range": [
+        169,
+        233
+      ],
+      "median_delta": 0.909,
+      "max_delta": 2.511,
+      "max_at_frame": 206,
+      "min_average_luma": 148.92,
+      "max_average_luma": 157.0
+    },
+    "v1": {
+      "range": [
+        252,
+        331
+      ],
+      "median_delta": 7.956,
+      "max_delta": 8.738,
+      "max_at_frame": 330,
+      "min_average_luma": 113.26,
+      "max_average_luma": 116.53
+    },
+    "p2": {
+      "range": [
+        343,
+        403
+      ],
+      "median_delta": 2.115,
+      "max_delta": 2.71,
+      "max_at_frame": 382,
+      "min_average_luma": 136.03,
+      "max_average_luma": 137.99
+    },
+    "v2": {
+      "range": [
+        417,
+        503
+      ],
+      "median_delta": 14.847,
+      "max_delta": 16.685,
+      "max_at_frame": 417,
+      "min_average_luma": 86.48,
+      "max_average_luma": 108.47
+    },
+    "h3": {
+      "range": [
+        505,
+        570
+      ],
+      "median_delta": 2.04,
+      "max_delta": 2.407,
+      "max_at_frame": 550,
+      "min_average_luma": 109.26,
+      "max_average_luma": 115.11
+    },
+    "v3": {
+      "range": [
+        586,
+        667
+      ],
+      "median_delta": 10.379,
+      "max_delta": 12.075,
+      "max_at_frame": 586,
+      "min_average_luma": 93.39,
+      "max_average_luma": 100.0
+    },
+    "p3": {
+      "range": [
+        678,
+        743
+      ],
+      "median_delta": 2.191,
+      "max_delta": 2.988,
+      "max_at_frame": 716,
+      "min_average_luma": 172.97,
+      "max_average_luma": 174.67
+    },
+    "p4": {
+      "range": [
+        745,
+        823
+      ],
+      "median_delta": 1.063,
+      "max_delta": 1.305,
+      "max_at_frame": 788,
+      "min_average_luma": 156.5,
+      "max_average_luma": 159.76
+    },
+    "v4": {
+      "range": [
+        863,
+        949
+      ],
+      "median_delta": 12.495,
+      "max_delta": 17.653,
+      "max_at_frame": 922,
+      "min_average_luma": 106.01,
+      "max_average_luma": 119.62
+    },
+    "h4": {
+      "range": [
+        973,
+        1055
+      ],
+      "median_delta": 5.963,
+      "max_delta": 7.188,
+      "max_at_frame": 1003,
+      "min_average_luma": 122.42,
+      "max_average_luma": 131.87
+    },
+    "p5": {
+      "range": [
+        1057,
+        1151
+      ],
+      "median_delta": 0.246,
+      "max_delta": 0.356,
+      "max_at_frame": 1087,
+      "min_average_luma": 129.26,
+      "max_average_luma": 129.95
+    }
+  }
+}

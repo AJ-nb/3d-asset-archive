@@ -1,0 +1,75 @@
+{
+  "h1": {
+    "file": "human/motion/h1.mp4",
+    "frames": 96,
+    "sha256": "f90ab69e290cfe4063e56d1317a48f86cd3142a3bffda70910ef4cc9ace53b33"
+  },
+  "h2": {
+    "file": "human/motion/h2.mp4",
+    "frames": 72,
+    "sha256": "b00a77c5855e613bbb163e429e073be3877ea180bd9eb5447f48111c05e55b20"
+  },
+  "p1": {
+    "file": "product/p1-wide.mp4",
+    "frames": 72,
+    "sha256": "c07ae7f92d99b588c4652e19cb2c1588d468aad4b68a34f29f64d8059d01d9d1"
+  },
+  "v1": {
+    "file": "virtual/v1-wide.mp4",
+    "frames": 96,
+    "sha256": "56b7bbdab1cad9f36307bf98d01e3735c334cb7046b142adff13ba1e28735852"
+  },
+  "p2": {
+    "file": "product/p2-wide.mp4",
+    "frames": 72,
+    "sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b"
+  },
+  "v2": {
+    "file": "virtual/v2-wide.mp4",
+    "frames": 96,
+    "sha256": "fb63b44c32f6fbd95ced89cf84d61851539c5d03ef7ef225567e778d0d243c3c"
+  },
+  "h3": {
+    "file": "human/motion/h3.mp4",
+    "frames": 72,
+    "sha256": "5799baecf04be1bd7a87d2c1e2c9ec3dd9041eb4b60c40e902a9e08c82b153cb"
+  },
+  "v3": {
+    "file": "virtual/v3-wide.mp4",
+    "frames": 96,
+    "sha256": "0bff8baffad5229a7007b17a7aead61f0d71fa0ce8b9922ee7e0b08ce857d956"
+  },
+  "p3": {
+    "file": "product/p3-wide.mp4",
+    "frames": 72,
+    "sha256": "6f8c0bca8f2a0c82f12e3c4a795d968eb5ae0eca97638cc6689d593dc5a7cee3"
+  },
+  "p4": {
+    "file": "product/p4-wide.mp4",
+    "frames": 96,
+    "sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f"
+  },
+  "v4": {
+    "file": "virtual/v4-wide.mp4",
+    "frames": 120,
+    "sha256": "9d506f4a6510b3deee4f3af0381b98d942ce93a08fddc17eb210c17f976f156b"
+  },
+  "h4": {
+    "file": "human/motion/h4.mp4",
+    "frames": 96,
+    "sha256": "97cf213136168deea386871a629343b959a0624685bab44651744e03aa4c58ef"
+  },
+  "p5": {
+    "file": "product/p5-wide.mp4",
+    "frames": 96,
+    "sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e"
+  },
+  "_mix": {
+    "file": "audio/mix.wav",
+    "sha256": "7d2d00b07ebaf2a6763abbc4a3d6ac04abd7543cba091c99fc6aa476ae8952be"
+  },
+  "_titles": {
+    "file": "edit/wide-1920.ass",
+    "sha256": "4610132a99d0ef35b5b9a10bc683a470cffde156ea4e365680c96944981b865e"
+  }
+}

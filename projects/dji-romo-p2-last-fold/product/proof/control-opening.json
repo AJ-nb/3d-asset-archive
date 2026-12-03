@@ -1,0 +1,152 @@
+{
+  "scenes/film/ROMO-P2-V3-vertical.blend": {
+    "mesh_sha256": "f0b6858b84273539fc05cfee3c7b8fa462efc6f2d458a30fa03f59b443a06e7b",
+    "mesh_vertices": 2642,
+    "nonmanifold_edges": 0,
+    "signed_mesh_volume_m3": 0.000108081,
+    "rays_hit_shell": {
+      "center": false,
+      "start": false,
+      "return": false,
+      "near_lip": true,
+      "far_lip": true
+    },
+    "shot_projection": {
+      "p2": {
+        "frames_sampled": 36,
+        "window_projects_inside_frame": 36,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 36,
+        "maximum_projected_span_px": [
+          238.65,
+          16.91
+        ]
+      },
+      "p3": {
+        "frames_sampled": 36,
+        "window_projects_inside_frame": 36,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 0,
+        "maximum_projected_span_px": [
+          114.48,
+          82.65
+        ]
+      },
+      "p4": {
+        "frames_sampled": 72,
+        "window_projects_inside_frame": 72,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 72,
+        "maximum_projected_span_px": [
+          108.15,
+          38.37
+        ]
+      }
+    }
+  },
+  "scenes/film/ROMO-P2-V3-wide.blend": {
+    "mesh_sha256": "f0b6858b84273539fc05cfee3c7b8fa462efc6f2d458a30fa03f59b443a06e7b",
+    "mesh_vertices": 2642,
+    "nonmanifold_edges": 0,
+    "signed_mesh_volume_m3": 0.000108081,
+    "rays_hit_shell": {
+      "center": false,
+      "start": false,
+      "return": false,
+      "near_lip": true,
+      "far_lip": true
+    },
+    "shot_projection": {
+      "p2": {
+        "frames_sampled": 36,
+        "window_projects_inside_frame": 36,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 36,
+        "maximum_projected_span_px": [
+          352.53,
+          14.41
+        ]
+      },
+      "p3": {
+        "frames_sampled": 36,
+        "window_projects_inside_frame": 0,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 0,
+        "maximum_projected_span_px": [
+          0,
+          0
+        ]
+      },
+      "p4": {
+        "frames_sampled": 72,
+        "window_projects_inside_frame": 72,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 72,
+        "maximum_projected_span_px": [
+          161.66,
+          53.03
+        ]
+      }
+    }
+  },
+  "scenes/Last Fold - vertical.blend": {
+    "mesh_sha256": "f0b6858b84273539fc05cfee3c7b8fa462efc6f2d458a30fa03f59b443a06e7b",
+    "mesh_vertices": 2642,
+    "nonmanifold_edges": 0,
+    "signed_mesh_volume_m3": 0.000108081,
+    "rays_hit_shell": {
+      "center": false,
+      "start": false,
+      "return": false,
+      "near_lip": true,
+      "far_lip": true
+    },
+    "shot_projection": {
+      "p1": {
+        "frames_sampled": 72,
+        "window_projects_inside_frame": 72,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 72,
+        "maximum_projected_span_px": [
+          671.56,
+          185.29
+        ]
+      },
+      "p5": {
+        "frames_sampled": 73,
+        "window_projects_inside_frame": 73,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 73,
+        "maximum_projected_span_px": [
+          50.35,
+          10.17
+        ]
+      }
+    }
+  },
+  "scenes/Last Fold - wide.blend": {
+    "mesh_sha256": "f0b6858b84273539fc05cfee3c7b8fa462efc6f2d458a30fa03f59b443a06e7b",
+    "mesh_vertices": 2642,
+    "nonmanifold_edges": 0,
+    "signed_mesh_volume_m3": 0.000108081,
+    "rays_hit_shell": {
+      "center": false,
+      "start": false,
+      "return": false,
+      "near_lip": true,
+      "far_lip": true
+    },
+    "shot_projection": {
+      "p1": {
+        "frames_sampled": 72,
+        "window_projects_inside_frame": 72,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 72,
+        "maximum_projected_span_px": [
+          998.37,
+          340.76
+        ]
+      },
+      "p5": {
+        "frames_sampled": 73,
+        "window_projects_inside_frame": 73,
+        "any_socket_probe_within_3mm_of_nearest_visible_surface": 73,
+        "maximum_projected_span_px": [
+          64.91,
+          9.31
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "raw_frames": 90,
+  "raw_wh": [
+    576,
+    384
+  ],
+  "out_wh": [
+    1536,
+    1024
+  ],
+  "fps": 24,
+  "frames": 96,
+  "reverse": false,
+  "max_adjacent_192_mae": 1.517,
+  "median_adjacent_192_mae": 0.804,
+  "motion_model": "MiniMax H3 FL2VA (local native ComfyUI)",
+  "seed": 120317,
+  "sampling_steps": 6,
+  "raw_pixel_sha256": "24adbd134dacba230b2205979bba8c30187a3ba427a32eb532b821665e41788b",
+  "source_anchor": "start",
+  "decoded": {
+    "width": 1536,
+    "height": 1024,
+    "r_frame_rate": "24/1",
+    "duration": "4.000000",
+    "nb_read_frames": "96"
+  },
+  "source_plate_sha256": "55e2c4de32b46822c30e10b6282d44e54f9659fe18ea2528f9d190be8653f757",
+  "motion_source_sha256": "54576439ff077dbc8110bfe6af752a1ad162b2e57d164b18554e818490fa9bf0",
+  "output_sha256": "f90ab69e290cfe4063e56d1317a48f86cd3142a3bffda70910ef4cc9ace53b33",
+  "checked_lossless_full_rgb": true
+}

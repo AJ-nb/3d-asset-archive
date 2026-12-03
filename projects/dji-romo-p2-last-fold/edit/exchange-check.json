@@ -1,0 +1,66 @@
+{
+  "cmx3600_reader": "1.0.0",
+  "opentimelineio": "0.18.1",
+  "fps": 24,
+  "start_tc": "00:00:00:00",
+  "record_out_exclusive_tc": "00:00:48:00",
+  "duration_frames": 1152,
+  "layouts": {
+    "wide": {
+      "edl": "The-Last-Fold-wide.edl",
+      "otio": "The-Last-Fold-wide.otio",
+      "picture_events": 13,
+      "otio_audio_tracks": [
+        "music",
+        "paper",
+        "machine",
+        "spaces"
+      ],
+      "native_reader_roundtrip": "passed",
+      "source_extents_verified_with_ffprobe": true
+    },
+    "vertical": {
+      "edl": "The-Last-Fold-vertical.edl",
+      "otio": "The-Last-Fold-vertical.otio",
+      "picture_events": 13,
+      "otio_audio_tracks": [
+        "music",
+        "paper",
+        "machine",
+        "spaces"
+      ],
+      "native_reader_roundtrip": "passed",
+      "source_extents_verified_with_ffprobe": true
+    }
+  },
+  "bridges": {
+    "aperture": [
+      "00:00:09:18",
+      "00:00:10:11"
+    ],
+    "slit": [
+      "00:00:13:20",
+      "00:00:14:06"
+    ],
+    "engrave": [
+      "00:00:16:20",
+      "00:00:17:08"
+    ],
+    "fold": [
+      "00:00:23:19",
+      "00:00:24:09"
+    ],
+    "fan": [
+      "00:00:27:20",
+      "00:00:28:05"
+    ],
+    "shore": [
+      "00:00:34:08",
+      "00:00:35:22"
+    ],
+    "boat": [
+      "00:00:39:14",
+      "00:00:40:12"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "wide": {
+    "native_frame": 104,
+    "output_frame_one_based": 32,
+    "historical_diagnostic": {
+      "ending_native_frame": 104,
+      "same_pixels_fraction": 0.88454,
+      "mean_rgb_absolute_error_8bit": 0.1118,
+      "locked_ending_mp4_sha256": "01b9e34ab5995d6048e1eb8cf11e2ea964044f939e2548c7e13bd213dd2dffad"
+    },
+    "historical_measurement_context": "Full-frame independently rendered diagnostic, before registered optical corrections were propagated.",
+    "final_pre_encode_vs_pre_revision_native": {
+      "number_pixels_with_any_changed_rgb_channel": 3396,
+      "mean_abs_8bit_rgb": 0.001754597
+    },
+    "final_sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e"
+  },
+  "vertical": {
+    "native_frame": 104,
+    "output_frame_one_based": 32,
+    "historical_diagnostic": {
+      "ending_native_frame": 104,
+      "same_pixels_fraction": 0.90448,
+      "mean_rgb_absolute_error_8bit": 0.0915,
+      "locked_ending_mp4_sha256": "72bfc84a0a17163386c8e6dc5111b1875e9e38e78438a577afa31ea6876eddf5"
+    },
+    "historical_measurement_context": "Full-frame independently rendered diagnostic, before registered optical corrections were propagated.",
+    "final_pre_encode_vs_pre_revision_native": {
+      "number_pixels_with_any_changed_rgb_channel": 2567,
+      "mean_abs_8bit_rgb": 0.001492734
+    },
+    "final_sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b"
+  }
+}

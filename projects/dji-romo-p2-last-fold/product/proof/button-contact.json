@@ -1,0 +1,368 @@
+{
+  "wide": {
+    "lens_names": [
+      "I. Short press | 59 mm macro",
+      "II. Shoreline | window-light pair"
+    ],
+    "focal_lengths_mm": [
+      59.0,
+      49.0
+    ],
+    "film_frames_total": 168,
+    "samples": [
+      {
+        "frame": 1,
+        "lowest_pad_z_mm": 149.165,
+        "skin_to_key_at_tip_mm": null,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.432,
+          0.4033
+        ]
+      },
+      {
+        "frame": 20,
+        "lowest_pad_z_mm": 108.165,
+        "skin_to_key_at_tip_mm": 12.013,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.431,
+          0.4021
+        ]
+      },
+      {
+        "frame": 26,
+        "lowest_pad_z_mm": 97.165,
+        "skin_to_key_at_tip_mm": 1.01,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4302,
+          0.4016
+        ]
+      },
+      {
+        "frame": 27,
+        "lowest_pad_z_mm": 96.18,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.43,
+          0.4015
+        ]
+      },
+      {
+        "frame": 28,
+        "lowest_pad_z_mm": 96.069,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.2593,
+        "start_center_screen_xy": [
+          0.4298,
+          0.3999
+        ]
+      },
+      {
+        "frame": 29,
+        "lowest_pad_z_mm": 95.861,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.7407,
+        "start_center_screen_xy": [
+          0.4297,
+          0.397
+        ]
+      },
+      {
+        "frame": 30,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4295,
+          0.3954
+        ]
+      },
+      {
+        "frame": 31,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4293,
+          0.3954
+        ]
+      },
+      {
+        "frame": 32,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.429,
+          0.3953
+        ]
+      },
+      {
+        "frame": 33,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4288,
+          0.3952
+        ]
+      },
+      {
+        "frame": 34,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4285,
+          0.3952
+        ]
+      },
+      {
+        "frame": 35,
+        "lowest_pad_z_mm": 95.952,
+        "skin_to_key_at_tip_mm": 0.16,
+        "pad_compression_shape": 0.5,
+        "start_center_screen_xy": [
+          0.4282,
+          0.396
+        ]
+      },
+      {
+        "frame": 36,
+        "lowest_pad_z_mm": 96.415,
+        "skin_to_key_at_tip_mm": 0.475,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4279,
+          0.398
+        ]
+      },
+      {
+        "frame": 37,
+        "lowest_pad_z_mm": 97.734,
+        "skin_to_key_at_tip_mm": 1.646,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4276,
+          0.4
+        ]
+      },
+      {
+        "frame": 38,
+        "lowest_pad_z_mm": 99.389,
+        "skin_to_key_at_tip_mm": 3.234,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4272,
+          0.4009
+        ]
+      },
+      {
+        "frame": 43,
+        "lowest_pad_z_mm": 111.165,
+        "skin_to_key_at_tip_mm": 15.013,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4256,
+          0.4009
+        ]
+      },
+      {
+        "frame": 72,
+        "lowest_pad_z_mm": 172.165,
+        "skin_to_key_at_tip_mm": null,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.418,
+          0.402
+        ]
+      }
+    ]
+  },
+  "vertical": {
+    "lens_names": [
+      "I. Short press | 81 mm macro",
+      "II. Shoreline | window-light pair"
+    ],
+    "focal_lengths_mm": [
+      81.0,
+      76.0
+    ],
+    "film_frames_total": 168,
+    "samples": [
+      {
+        "frame": 1,
+        "lowest_pad_z_mm": 149.165,
+        "skin_to_key_at_tip_mm": null,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4103,
+          0.4685
+        ]
+      },
+      {
+        "frame": 20,
+        "lowest_pad_z_mm": 108.165,
+        "skin_to_key_at_tip_mm": 12.013,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4095,
+          0.4682
+        ]
+      },
+      {
+        "frame": 26,
+        "lowest_pad_z_mm": 97.165,
+        "skin_to_key_at_tip_mm": 1.01,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4086,
+          0.4681
+        ]
+      },
+      {
+        "frame": 27,
+        "lowest_pad_z_mm": 96.18,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4084,
+          0.4681
+        ]
+      },
+      {
+        "frame": 28,
+        "lowest_pad_z_mm": 96.069,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.2593,
+        "start_center_screen_xy": [
+          0.4082,
+          0.4675
+        ]
+      },
+      {
+        "frame": 29,
+        "lowest_pad_z_mm": 95.861,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 0.7407,
+        "start_center_screen_xy": [
+          0.4081,
+          0.4664
+        ]
+      },
+      {
+        "frame": 30,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4079,
+          0.4658
+        ]
+      },
+      {
+        "frame": 31,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4077,
+          0.4658
+        ]
+      },
+      {
+        "frame": 32,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4074,
+          0.4658
+        ]
+      },
+      {
+        "frame": 33,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4072,
+          0.4657
+        ]
+      },
+      {
+        "frame": 34,
+        "lowest_pad_z_mm": 95.75,
+        "skin_to_key_at_tip_mm": 0.025,
+        "pad_compression_shape": 1.0,
+        "start_center_screen_xy": [
+          0.4069,
+          0.4657
+        ]
+      },
+      {
+        "frame": 35,
+        "lowest_pad_z_mm": 95.952,
+        "skin_to_key_at_tip_mm": 0.16,
+        "pad_compression_shape": 0.5,
+        "start_center_screen_xy": [
+          0.4066,
+          0.466
+        ]
+      },
+      {
+        "frame": 36,
+        "lowest_pad_z_mm": 96.415,
+        "skin_to_key_at_tip_mm": 0.475,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4062,
+          0.4668
+        ]
+      },
+      {
+        "frame": 37,
+        "lowest_pad_z_mm": 97.734,
+        "skin_to_key_at_tip_mm": 1.646,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4059,
+          0.4675
+        ]
+      },
+      {
+        "frame": 38,
+        "lowest_pad_z_mm": 99.389,
+        "skin_to_key_at_tip_mm": 3.234,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4055,
+          0.4678
+        ]
+      },
+      {
+        "frame": 43,
+        "lowest_pad_z_mm": 111.165,
+        "skin_to_key_at_tip_mm": 15.013,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.4037,
+          0.4677
+        ]
+      },
+      {
+        "frame": 72,
+        "lowest_pad_z_mm": 172.165,
+        "skin_to_key_at_tip_mm": null,
+        "pad_compression_shape": 0.0,
+        "start_center_screen_xy": [
+          0.3952,
+          0.4676
+        ]
+      }
+    ]
+  }
+}

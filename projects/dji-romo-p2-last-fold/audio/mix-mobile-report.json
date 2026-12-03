@@ -1,0 +1,23 @@
+{
+  "source": "mix.wav",
+  "master": "mix-mobile.wav",
+  "stereo_width": 0.76,
+  "highpass_hz": 38,
+  "bass_shelf_hz": 150,
+  "bass_shelf_db": -1.4,
+  "gain_db": 1.04,
+  "sample_rate_hz": 48000,
+  "duration_seconds": 48,
+  "pcm_bits": 24,
+  "channels": 2,
+  "ffmpeg_ebu_r128_input": {
+    "input_i": -16.93,
+    "input_tp": -1.4,
+    "input_lra": 9.2,
+    "input_thresh": -27.3
+  },
+  "left_right_correlation": 0.94905,
+  "mono_vs_stereo_rms_db": -0.113,
+  "sha256": "2881d4bbfcf08594665f9cb733527a3c8f85c770d67f7941cf3ca77eb6f61bcd",
+  "source_sha256": "7d2d00b07ebaf2a6763abbc4a3d6ac04abd7543cba091c99fc6aa476ae8952be"
+}

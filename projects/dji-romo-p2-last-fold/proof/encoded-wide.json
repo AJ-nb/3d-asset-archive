@@ -1,0 +1,62 @@
+[
+  {
+    "file": "The-Last-Fold-wide.mp4",
+    "size_bytes": 72745240,
+    "frames": 1152,
+    "fps": 24,
+    "pixels": [
+      1920,
+      1080
+    ],
+    "video_duration": "48.000000",
+    "audio_duration": "48.000000",
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "colour": "bt709",
+    "integrated_lufs": -17.76,
+    "true_peak_dbtp": -1.74,
+    "decoded_to_eof": true
+  },
+  {
+    "file": "The-Last-Fold-wide-clean.mp4",
+    "size_bytes": 68330644,
+    "frames": 1152,
+    "fps": 24,
+    "pixels": [
+      1920,
+      1080
+    ],
+    "video_duration": "48.000000",
+    "audio_duration": "48.000000",
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "colour": "bt709",
+    "integrated_lufs": -17.76,
+    "true_peak_dbtp": -1.74,
+    "decoded_to_eof": true
+  },
+  {
+    "file": "Edge-cleaning-15s-wide.mp4",
+    "size_bytes": 18207698,
+    "frames": 360,
+    "fps": 24,
+    "pixels": [
+      1920,
+      1080
+    ],
+    "video_duration": "15.000000",
+    "audio_duration": "15.000000",
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "colour": "bt709",
+    "integrated_lufs": -17.51,
+    "true_peak_dbtp": -4.83,
+    "decoded_to_eof": true
+  }
+]

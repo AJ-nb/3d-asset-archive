@@ -1,0 +1,35 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: story,Microsoft YaHei,58,&H00F1F6FA,&H00FFFFFF,&H80302720,&H80302720,0,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+Style: product,Microsoft YaHei,54,&H003B2D20,&H00FFFFFF,&H80302720,&H80302720,-1,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+Style: print,SimSun,56,&H00DCEBF4,&H00FFFFFF,&H80302720,&H80302720,0,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+Style: title,SimSun,103,&H00F1F6FA,&H00FFFFFF,&H80302720,&H80302720,-1,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+Style: brand,Arial,48,&H00F1F6FA,&H00FFFFFF,&H80302720,&H80302720,-1,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+Style: line,Microsoft YaHei,42,&H00F1F6FA,&H00FFFFFF,&H80302720,&H80302720,0,0,0,0,100,100,0,0,1,0.86,1.20,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:03.79,story,,0,0,0,,{\an7\pos(-230,856)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(120,90)}m 0 0 l 1075 0 1075 205 0 205
+Dialogue: 1,0:00:00.55,0:00:03.79,story,,0,0,0,,{\pos(132,918)\fad(110,90)}妈妈，海能铺到墙边吗？
+Dialogue: 0,0:00:04.48,0:00:06.74,story,,0,0,0,,{\an7\pos(-230,856)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(120,90)}m 0 0 l 1075 0 1075 205 0 205
+Dialogue: 1,0:00:04.48,0:00:06.74,story,,0,0,0,,{\pos(132,918)\fad(110,90)}最后一折，先等等。
+Dialogue: 1,0:00:07.43,0:00:09.54,product,,0,0,0,,{\pos(132,918)\fad(110,90)\shad0\3c&HFFFFFF&\3a&HBF&}按下启动键
+Dialogue: 0,0:00:10.48,0:00:12.48,story,,0,0,0,,{\an7\pos(-173,97)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(150,90)}m 0 0 l 614 0 614 157 0 157
+Dialogue: 1,0:00:10.48,0:00:12.48,print,,0,0,0,,{\pos(157,140)\fad(110,90)}纸上的海
+Dialogue: 0,0:00:18.83,0:00:20.82,story,,0,0,0,,{\an7\pos(-230,856)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(120,90)}m 0 0 l 1075 0 1075 205 0 205
+Dialogue: 1,0:00:18.83,0:00:20.82,story,,0,0,0,,{\pos(132,918)\fad(110,90)}妈妈，边上有条路。
+Dialogue: 0,0:00:21.42,0:00:23.66,story,,0,0,0,,{\an7\pos(-230,856)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(120,90)}m 0 0 l 1075 0 1075 205 0 205
+Dialogue: 1,0:00:21.42,0:00:23.66,story,,0,0,0,,{\pos(132,918)\fad(110,90)}我把这一角抬起来。
+Dialogue: 1,0:00:28.38,0:00:30.84,product,,0,0,0,,{\pos(1236,98)\fad(110,90)\shad0\3c&HFFFFFF&\3a&HBF&}拖布外摆 · 最大 123°
+Dialogue: 1,0:00:31.52,0:00:34.57,product,,0,0,0,,{\pos(1367,98)\fad(110,90)\shad0\3c&HFFFFFF&\3a&HBF&}沿柜脚，贴边擦拭
+Dialogue: 0,0:00:40.62,0:00:43.70,story,,0,0,0,,{\an7\pos(-230,856)\p1\bord0\shad0\blur79\1c&H251C13&\1a&HAB&\fad(120,90)}m 0 0 l 1075 0 1075 205 0 205
+Dialogue: 1,0:00:40.62,0:00:43.70,story,,0,0,0,,{\pos(132,918)\fad(110,90)}好啦，下水吧。
+Dialogue: 0,0:00:44.14,0:00:48.00,story,,0,0,0,,{\an7\pos(-538,-248)\p1\bord0\shad0\blur216\1c&H251C13&\1a&H88&\fad(230,0)}m 0 0 l 2112 0 2112 756 0 756
+Dialogue: 1,0:00:44.20,0:00:48.00,brand,,0,0,0,,{\pos(131,125)\fad(110,0)}DJI ROMO P2
+Dialogue: 1,0:00:44.46,0:00:48.00,title,,0,0,0,,{\pos(131,191)\fad(180,0)}把海铺到墙边
+Dialogue: 1,0:00:44.82,0:00:48.00,line,,0,0,0,,{\pos(131,315)\fad(110,0)}贴边清洁   /   了解水箱版

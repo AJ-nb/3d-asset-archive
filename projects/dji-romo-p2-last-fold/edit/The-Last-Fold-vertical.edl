@@ -1,0 +1,62 @@
+TITLE: THE LAST FOLD VERTICAL 24FPS
+FCM: NON-DROP FRAME
+
+001  H1V      V     C        00:00:00:00 00:00:04:00 00:00:00:00 00:00:04:00
+* FROM CLIP NAME: h1.mp4
+* FROM FILE: ../human/motion/h1.mp4
+
+002  H2V      V     C        00:00:00:00 00:00:03:00 00:00:04:00 00:00:07:00
+* FROM CLIP NAME: h2.mp4
+* FROM FILE: ../human/motion/h2.mp4
+
+003  P1V      V     C        00:00:00:00 00:00:03:00 00:00:07:00 00:00:10:00
+* FROM CLIP NAME: p1-vertical.mp4
+* FROM FILE: ../product/p1-vertical.mp4
+
+004  V1V      V     C        00:00:00:00 00:00:04:00 00:00:10:00 00:00:14:00
+* FROM CLIP NAME: v1-vertical.mp4
+* FROM FILE: ../virtual/v1-vertical.mp4
+* ORIGINAL COMPOSITE: APERTURE  REC 00:00:09:18 TO 00:00:10:11 EXCLUSIVE; SEE INTERCHANGE.md
+
+005  P2V      V     C        00:00:00:00 00:00:03:00 00:00:14:00 00:00:17:00
+* FROM CLIP NAME: p2-vertical.mp4
+* FROM FILE: ../product/p2-vertical.mp4
+* ORIGINAL COMPOSITE: SLIT  REC 00:00:13:20 TO 00:00:14:06 EXCLUSIVE; SEE INTERCHANGE.md
+
+006  V2V      V     C        00:00:00:00 00:00:04:00 00:00:17:00 00:00:21:00
+* FROM CLIP NAME: v2-vertical.mp4
+* FROM FILE: ../virtual/v2-vertical.mp4
+* ORIGINAL COMPOSITE: ENGRAVE  REC 00:00:16:20 TO 00:00:17:08 EXCLUSIVE; SEE INTERCHANGE.md
+
+007  H3V      V     C        00:00:00:00 00:00:03:00 00:00:21:00 00:00:24:00
+* FROM CLIP NAME: h3.mp4
+* FROM FILE: ../human/motion/h3.mp4
+
+008  V3V      V     C        00:00:00:00 00:00:04:00 00:00:24:00 00:00:28:00
+* FROM CLIP NAME: v3-vertical.mp4
+* FROM FILE: ../virtual/v3-vertical.mp4
+* ORIGINAL COMPOSITE: FOLD  REC 00:00:23:19 TO 00:00:24:09 EXCLUSIVE; SEE INTERCHANGE.md
+
+009  P3V      V     C        00:00:00:00 00:00:03:00 00:00:28:00 00:00:31:00
+* FROM CLIP NAME: p3-vertical.mp4
+* FROM FILE: ../product/p3-vertical.mp4
+* ORIGINAL COMPOSITE: FAN  REC 00:00:27:20 TO 00:00:28:05 EXCLUSIVE; SEE INTERCHANGE.md
+
+010  P4V      V     C        00:00:00:00 00:00:04:00 00:00:31:00 00:00:35:00
+* FROM CLIP NAME: p4-vertical.mp4
+* FROM FILE: ../product/p4-vertical.mp4
+
+011  V4V      V     C        00:00:00:00 00:00:05:00 00:00:35:00 00:00:40:00
+* FROM CLIP NAME: v4-vertical.mp4
+* FROM FILE: ../virtual/v4-vertical.mp4
+* ORIGINAL COMPOSITE: SHORE  REC 00:00:34:08 TO 00:00:35:22 EXCLUSIVE; SEE INTERCHANGE.md
+
+012  H4V      V     C        00:00:00:00 00:00:04:00 00:00:40:00 00:00:44:00
+* FROM CLIP NAME: h4.mp4
+* FROM FILE: ../human/motion/h4.mp4
+* ORIGINAL COMPOSITE: BOAT  REC 00:00:39:14 TO 00:00:40:12 EXCLUSIVE; SEE INTERCHANGE.md
+
+013  P5V      V     C        00:00:00:00 00:00:04:00 00:00:44:00 00:00:48:00
+* FROM CLIP NAME: p5-vertical.mp4
+* FROM FILE: ../product/p5-vertical.mp4
+

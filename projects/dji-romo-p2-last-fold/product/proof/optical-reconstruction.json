@@ -1,0 +1,81 @@
+{
+  "software": {
+    "Python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]",
+    "OpenCV": "4.13.0",
+    "NumPy": "2.3.5",
+    "Pillow": "12.1.0",
+    "FFmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "Blender_scene_authoring": "Blender 5.2.2 LTS"
+  },
+  "method": "Fresh working directory populated from checksum-validated optical ZIP members only. Compared final main and proxy bytes with the frozen release.",
+  "layouts": {
+    "wide": {
+      "archive": "optical-wide.zip",
+      "archive_sha256": "e94959210eef3c02a55988497e0a1c7cebe1b19b3fac445027075b90481498e4",
+      "inputs_checked": 471,
+      "encodes": [
+        {
+          "file": "p2-wide.mp4",
+          "reconstructed_sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b",
+          "released_sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b",
+          "bit_identical": true,
+          "released_proxy_sha256": "226481c06a5126c83bd8372e92b1b13baafee2abc61c056fe0c56049e96c0c0f",
+          "rebuilt_proxy_sha256": "226481c06a5126c83bd8372e92b1b13baafee2abc61c056fe0c56049e96c0c0f",
+          "proxy_bit_identical": true
+        },
+        {
+          "file": "p4-wide.mp4",
+          "reconstructed_sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f",
+          "released_sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f",
+          "bit_identical": true,
+          "released_proxy_sha256": "67ccb5fb068487ef6ce12cb2dd4e69004541f00157d2a1e1181c607fd7fafd00",
+          "rebuilt_proxy_sha256": "67ccb5fb068487ef6ce12cb2dd4e69004541f00157d2a1e1181c607fd7fafd00",
+          "proxy_bit_identical": true
+        },
+        {
+          "file": "p5-wide.mp4",
+          "reconstructed_sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e",
+          "released_sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e",
+          "bit_identical": true,
+          "released_proxy_sha256": "694e9f76a0ec88489555c45b43f2d8510d9c0f3b64e25152a8daf0553b46fce4",
+          "rebuilt_proxy_sha256": "694e9f76a0ec88489555c45b43f2d8510d9c0f3b64e25152a8daf0553b46fce4",
+          "proxy_bit_identical": true
+        }
+      ]
+    },
+    "vertical": {
+      "archive": "optical-vertical.zip",
+      "archive_sha256": "fe2adca280c8dea0ebc82cf5e328db3dc522cff50b83ed1746d9d6c51b0a96a9",
+      "inputs_checked": 471,
+      "encodes": [
+        {
+          "file": "p2-vertical.mp4",
+          "reconstructed_sha256": "907320012a165e5082522e6d3f9e87e75153fe2258c9148a21bac634dc3f7035",
+          "released_sha256": "907320012a165e5082522e6d3f9e87e75153fe2258c9148a21bac634dc3f7035",
+          "bit_identical": true,
+          "released_proxy_sha256": "4f45cea8507793f240bb3eb0e7b0af4bffadb477aa05ab361a2d447f0b791f59",
+          "rebuilt_proxy_sha256": "4f45cea8507793f240bb3eb0e7b0af4bffadb477aa05ab361a2d447f0b791f59",
+          "proxy_bit_identical": true
+        },
+        {
+          "file": "p4-vertical.mp4",
+          "reconstructed_sha256": "df8c80712388b84e6e5ec56756e03746391d32f2a900bfb75977bf928994beba",
+          "released_sha256": "df8c80712388b84e6e5ec56756e03746391d32f2a900bfb75977bf928994beba",
+          "bit_identical": true,
+          "released_proxy_sha256": "bccebbb8acfb4235d9a2ed178f2da24a1db46461e4ba28c6bf895e82818a333c",
+          "rebuilt_proxy_sha256": "bccebbb8acfb4235d9a2ed178f2da24a1db46461e4ba28c6bf895e82818a333c",
+          "proxy_bit_identical": true
+        },
+        {
+          "file": "p5-vertical.mp4",
+          "reconstructed_sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b",
+          "released_sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b",
+          "bit_identical": true,
+          "released_proxy_sha256": "6668c8e7f29d699d961355938e62dbceb3a054f5337aaf230b84276597e06755",
+          "rebuilt_proxy_sha256": "6668c8e7f29d699d961355938e62dbceb3a054f5337aaf230b84276597e06755",
+          "proxy_bit_identical": true
+        }
+      ]
+    }
+  }
+}

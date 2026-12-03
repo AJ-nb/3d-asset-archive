@@ -1,0 +1,433 @@
+{
+  "excludes": [
+    "work/",
+    "__pycache__/",
+    "*.pyc",
+    "*.pending",
+    "*.writing",
+    "*.blend1",
+    "this manifest"
+  ],
+  "files": {
+    "p1-vertical.mp4": {
+      "bytes": 3280890,
+      "sha256": "92d68962a7dae6b1a840e437960bee58fae9da7b0f43cfadf4b33142ba69a672",
+      "source": "Full HD editorial insert. New natural-skin keypress CG from the edited Last Fold scene."
+    },
+    "p1-wide.mp4": {
+      "bytes": 3231246,
+      "sha256": "c07ae7f92d99b588c4652e19cb2c1588d468aad4b68a34f29f64d8059d01d9d1",
+      "source": "Full HD editorial insert. New natural-skin keypress CG from the edited Last Fold scene."
+    },
+    "p2-vertical.mp4": {
+      "bytes": 2154291,
+      "sha256": "907320012a165e5082522e6d3f9e87e75153fe2258c9148a21bac634dc3f7035",
+      "source": "Full HD editorial insert. V3 lens camera and native plates, corrected visible control cover."
+    },
+    "p2-wide.mp4": {
+      "bytes": 2468126,
+      "sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b",
+      "source": "Full HD editorial insert. V3 lens camera and native plates, corrected visible control cover."
+    },
+    "p3-vertical.mp4": {
+      "bytes": 3939110,
+      "sha256": "c5eeca07a9a267d12f08d42f04e31f15036d663ddcd92e1d968315435d8ff85d",
+      "source": "Full HD editorial insert. V3 underside motion render; revised cover fully occluded."
+    },
+    "p3-wide.mp4": {
+      "bytes": 6079410,
+      "sha256": "6f8c0bca8f2a0c82f12e3c4a795d968eb5ae0eca97638cc6689d593dc5a7cee3",
+      "source": "Full HD editorial insert. V3 underside motion render; revised cover fully occluded."
+    },
+    "p4-vertical.mp4": {
+      "bytes": 3819007,
+      "sha256": "df8c80712388b84e6e5ec56756e03746391d32f2a900bfb75977bf928994beba",
+      "source": "Full HD editorial insert. V3 cabinet travel and native plates, corrected visible control cover."
+    },
+    "p4-wide.mp4": {
+      "bytes": 4854097,
+      "sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f",
+      "source": "Full HD editorial insert. V3 cabinet travel and native plates, corrected visible control cover."
+    },
+    "p5-vertical.mp4": {
+      "bytes": 2020559,
+      "sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b",
+      "source": "Full HD editorial insert. New Last Fold print and boat CG, corrected visible control cover."
+    },
+    "p5-wide.mp4": {
+      "bytes": 2864736,
+      "sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e",
+      "source": "Full HD editorial insert. New Last Fold print and boat CG, corrected visible control cover."
+    },
+    "plates/optical-vertical.zip": {
+      "bytes": 74565673,
+      "sha256": "fe2adca280c8dea0ebc82cf5e328db3dc522cff50b83ed1746d9d6c51b0a96a9",
+      "source": "Checksummed matched optical source, topology delta and historical benchmark material; per-member provenance in proof/optical-inputs."
+    },
+    "plates/optical-wide.zip": {
+      "bytes": 97814584,
+      "sha256": "e94959210eef3c02a55988497e0a1c7cebe1b19b3fac445027075b90481498e4",
+      "source": "Checksummed matched optical source, topology delta and historical benchmark material; per-member provenance in proof/optical-inputs."
+    },
+    "proof/action-trajectory.jpg": {
+      "bytes": 199945,
+      "sha256": "05c5a593d036cef612257bcda72d7b13fda3512626ed7e3fc47e5e98ad80b66d",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/button-contact.json": {
+      "bytes": 8713,
+      "sha256": "41717326e49e77df72be71db4a9235a96bdec625ea0bfdb06d1b5f9dea57cf68",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/control-opening-noise.json": {
+      "bytes": 4545,
+      "sha256": "4c2ccf69c2bbe591aff347623fe06de9e37421ae8e4654b8307f5d9de74cca63",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/control-opening-pixel-review.jpg": {
+      "bytes": 187412,
+      "sha256": "69f2f6856987e9b8064de2f6bf39fd2f7769d89b92014c7e69037762a208a4cf",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/control-opening-pixel-review.json": {
+      "bytes": 2476,
+      "sha256": "6646821d890617c0e58e97e6ae0bfc52e3758d16f72ccd1a6344cade5eed62e4",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/control-opening.json": {
+      "bytes": 4260,
+      "sha256": "8ff0ff772ce09b6971eb35921fe80bc1d726d757cea492d544a6e864d83ebc33",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/decode-validation.json": {
+      "bytes": 3553,
+      "sha256": "adc92793684d4c89129dfd0b42c98a2958c3677e3f1a2ac6fc3ce5b8119d99bf",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/locked-ending-check.json": {
+      "bytes": 1473,
+      "sha256": "9a7cf2e078c49d7a9254dfe8c647b786ec68966569014f18b9363a2ce1629a69",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-final-vertical.jpg": {
+      "bytes": 112071,
+      "sha256": "50c5948ed4556b739a898335e9248e21b0c844076ab4e14785e18d18babb708e",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-final-wide.jpg": {
+      "bytes": 132775,
+      "sha256": "1d0726b20d38dc9ad32aab6e5cb95be129f19535a1033a8f4acaddb47b147758",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-inputs-vertical.json": {
+      "bytes": 129529,
+      "sha256": "3875d27971e439d73c64f465a703c7a6d5e1101fcfe801d0a28fe1085a97ae8d",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-inputs-wide.json": {
+      "bytes": 127641,
+      "sha256": "01939840724be7fc071aaec556c9af817010fc2e4945d5185cb3da7952b71cb4",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-reconstruction.json": {
+      "bytes": 4217,
+      "sha256": "2b2ec3baa40c2f8e1c9911df46e59a9f6710918a0540f95158aacbe94f326ec3",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-transfer-vertical.json": {
+      "bytes": 78520,
+      "sha256": "80cafb9647ee07879162dffd04ad022084e18bc54ef847c1193f8ef85f450056",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/optical-transfer-wide.json": {
+      "bytes": 78550,
+      "sha256": "ef54e27d159e3958869e73fb517b75d7ef011583667618cded64cde0f99a3045",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/performer-continuity.jpg": {
+      "bytes": 133913,
+      "sha256": "4c0d09460cdf05143358e123192a26a02a3f2377541615c2e446ccca5308c880",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/press-interference.json": {
+      "bytes": 24450,
+      "sha256": "f149b1b040f601cf24a97e1702a3b8dca324f72d7379b663a593ee52bd479376",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/product-sequence-vertical.jpg": {
+      "bytes": 271316,
+      "sha256": "4bf430a064dd4962c08f9702dc45914acc8f62e8117557825787d0471af8dffc",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/product-sequence-wide.jpg": {
+      "bytes": 352647,
+      "sha256": "0a2c605ef3f0a24270241ee66e5f88456a0319fdddd85b8f470c95e609f6fbc0",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/retime-sample-fidelity.json": {
+      "bytes": 1118,
+      "sha256": "c7e6a57203428f16fdb0e8f32b08d54de54d12aabf38ec54e3245dfcad1fa76b",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/scene-dependencies.json": {
+      "bytes": 803,
+      "sha256": "f8ad845eb88df7f25b5b4a21ca526503c53ecc0af5f197a12d0cadb3913a0c4a",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/story-window.jpg": {
+      "bytes": 102568,
+      "sha256": "54dcd9ce89277737731689c0e88557a7920e3e7cc5331ad3f035a78f8e985fcf",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/vertical-001.jpg": {
+      "bytes": 55875,
+      "sha256": "dac6e65ee9b2fb443876d88d754909b68998722900755b430254f05b4aee9397",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/vertical-030.jpg": {
+      "bytes": 61144,
+      "sha256": "9098afe142e27426a19b8f945577c8b8d4400af499be863951c030c26ae923e5",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/vertical-104.jpg": {
+      "bytes": 54935,
+      "sha256": "733f9c12dc6e6369bdd38de654a410fe2e877253dfa2864b10dc1509eb8e0230",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/wide-001.jpg": {
+      "bytes": 58272,
+      "sha256": "b3b2a89330cd35938e07a87f95a109bbbdf7cd616d2a9dca4b596f31d15606eb",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/wide-030-bare.jpg": {
+      "bytes": 137405,
+      "sha256": "3eda3f13335b6e8898c05d5e5e6687be7a991419d078a4ad0e411e5d77e5a0d0",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/wide-030.jpg": {
+      "bytes": 66152,
+      "sha256": "090d1b98479d75167ddd694cceb8f08cbd91993999931456e76bbf11acb0c616",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proof/wide-104.jpg": {
+      "bytes": 69621,
+      "sha256": "4526f15d7bd72fa8313443f54a16311b2f0e206a4dc8420bf0594ce5c32eb834",
+      "source": "Local final-cut / Blender validation or development reference. The README identifies preflight images and past-stage optical tests."
+    },
+    "proxy/p1-vertical.mp4": {
+      "bytes": 122553,
+      "sha256": "47936005ac628d4c9d06f21f46d30e2b7c2686aa9b14725e3b2758e1d7427ea2",
+      "source": "Proxy. New natural-skin keypress CG from the edited Last Fold scene."
+    },
+    "proxy/p1-wide.mp4": {
+      "bytes": 124220,
+      "sha256": "91581ba03554c594b5342f964ac4948096251d493c86cb591d7a7c12148eba15",
+      "source": "Proxy. New natural-skin keypress CG from the edited Last Fold scene."
+    },
+    "proxy/p2-vertical.mp4": {
+      "bytes": 115452,
+      "sha256": "4f45cea8507793f240bb3eb0e7b0af4bffadb477aa05ab361a2d447f0b791f59",
+      "source": "Proxy. V3 lens camera and native plates, corrected visible control cover."
+    },
+    "proxy/p2-wide.mp4": {
+      "bytes": 153112,
+      "sha256": "226481c06a5126c83bd8372e92b1b13baafee2abc61c056fe0c56049e96c0c0f",
+      "source": "Proxy. V3 lens camera and native plates, corrected visible control cover."
+    },
+    "proxy/p3-vertical.mp4": {
+      "bytes": 341560,
+      "sha256": "e3fe4e811ef121cc91e47fe78c8ee4815519ec6b46ce4dd184640713e39d9892",
+      "source": "Proxy. V3 underside motion render; revised cover fully occluded."
+    },
+    "proxy/p3-wide.mp4": {
+      "bytes": 603803,
+      "sha256": "fb475d9e446d1f14a0bc5ecf11f6ab7de92b170c1465e33f485f13c84128c311",
+      "source": "Proxy. V3 underside motion render; revised cover fully occluded."
+    },
+    "proxy/p4-vertical.mp4": {
+      "bytes": 215442,
+      "sha256": "bccebbb8acfb4235d9a2ed178f2da24a1db46461e4ba28c6bf895e82818a333c",
+      "source": "Proxy. V3 cabinet travel and native plates, corrected visible control cover."
+    },
+    "proxy/p4-wide.mp4": {
+      "bytes": 308926,
+      "sha256": "67ccb5fb068487ef6ce12cb2dd4e69004541f00157d2a1e1181c607fd7fafd00",
+      "source": "Proxy. V3 cabinet travel and native plates, corrected visible control cover."
+    },
+    "proxy/p5-vertical.mp4": {
+      "bytes": 65648,
+      "sha256": "6668c8e7f29d699d961355938e62dbceb3a054f5337aaf230b84276597e06755",
+      "source": "Proxy. New Last Fold print and boat CG, corrected visible control cover."
+    },
+    "proxy/p5-wide.mp4": {
+      "bytes": 116008,
+      "sha256": "694e9f76a0ec88489555c45b43f2d8510d9c0f3b64e25152a8daf0553b46fce4",
+      "source": "Proxy. New Last Fold print and boat CG, corrected visible control cover."
+    },
+    "README.md": {
+      "bytes": 9124,
+      "sha256": "4a5ab70e37cc460263b6d7754b26589c2a32551f7f224157a388c900e7e22e41",
+      "source": "Product photography, evidence, editing and rebuild guide."
+    },
+    "scenes/film/ROMO-P2-V3-vertical.blend": {
+      "bytes": 7989055,
+      "sha256": "01aa3b717bf7e864323fff41d231264246b12d08bd131831728758e3482878a7",
+      "source": "V3 product geometry plus the common formed cover revision. The Last Fold scenes carry new print, paper and performer material."
+    },
+    "scenes/film/ROMO-P2-V3-wide.blend": {
+      "bytes": 7989087,
+      "sha256": "5a7c5d3895e589f7a76e4ceb680e8499d370033bd95bfa395cdc43a91d3b0323",
+      "source": "V3 product geometry plus the common formed cover revision. The Last Fold scenes carry new print, paper and performer material."
+    },
+    "scenes/Last Fold - vertical.blend": {
+      "bytes": 11337945,
+      "sha256": "9d3545e0089a894bf481a8518191f602949fd8604a11290b073017663f7a0869",
+      "source": "V3 product geometry plus the common formed cover revision. The Last Fold scenes carry new print, paper and performer material."
+    },
+    "scenes/Last Fold - wide.blend": {
+      "bytes": 11338671,
+      "sha256": "139af63940304edf29414a7bc2ff334a01a85aca1dbcff385f3de07847b081ab",
+      "source": "V3 product geometry plus the common formed cover revision. The Last Fold scenes carry new print, paper and performer material."
+    },
+    "src/action_inserts.py": {
+      "bytes": 3283,
+      "sha256": "2a3df60b8675b3651def6ef10793016e88696f4382c37ec265bb7ebfaf026af3",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/actor-skin-sample.png": {
+      "bytes": 38166,
+      "sha256": "d27871c32d9c608ab3ded0185d0e61ced92779a4b42b3a374f5c5d9226300ba7",
+      "source": "Local crop from the project H2 performer plate for shot-to-shot skin matching."
+    },
+    "src/apply_socket_grade.py": {
+      "bytes": 4883,
+      "sha256": "8aceef246f7b779b338ced99752aa72fef319fa797a922b8283e41ba60e709f1",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/assemble.py": {
+      "bytes": 4192,
+      "sha256": "8b8d2036b7580239ba262c8a6fb7536ca996e445a6ae6b8ad37d75edecfa28e0",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/check_finger_collision.py": {
+      "bytes": 2017,
+      "sha256": "8ef184cbc3a58396a4719d94af42e804d3426b75735fc0f778debb0c27ff8f52",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/compare_window_probe.py": {
+      "bytes": 2667,
+      "sha256": "4369041feb5dd31bcb67d9d94a5ea3ff3a83585ea00b7398c6600ebbc7a28474",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/control_socket.py": {
+      "bytes": 2913,
+      "sha256": "59107bb290bbb984979597243d2467764aa872c02a7fd27a9498c45f7fcc7a19",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/encode_socket_color.py": {
+      "bytes": 5221,
+      "sha256": "d571b014b17b39db4050a0a4e4d58507b333362ccb36ebc835a29c8a332e9d7c",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/linocut.py": {
+      "bytes": 1617,
+      "sha256": "cad62a6834b41e69c7686314f13ca3a1b0d8374997c0063c414cff581728925b",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/performer_match.py": {
+      "bytes": 1125,
+      "sha256": "7689ff6a8736d0aae47a8e9d91a18ced8b65870e2240dbff5dc650ff6bea584c",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/product_scene.py": {
+      "bytes": 11323,
+      "sha256": "31082b314fe1c2f1ee0c90a97fe9aae7737ddcf4a1b7d1694c2d1c782c24bf4b",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/rebuild_optical_cut.py": {
+      "bytes": 2190,
+      "sha256": "cde5d2bb7b618c3ffd17fb3689955cc030c08f533e13eefe27cbad73bf0605ae",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/render_native.py": {
+      "bytes": 1205,
+      "sha256": "09278761917b7a92fefb35160a100824307b58f8517483a2686e2198354df02b",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/render_window_probe.py": {
+      "bytes": 3110,
+      "sha256": "4c431ec57be7a22a1e6a47d480eeeb180b8b42bc7bef285cb81e541c483ad28b",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/retime_plates.py": {
+      "bytes": 2877,
+      "sha256": "70a1f981b413e7364b303424158e5524b43d9472b94eb425e2d265704eebfe49",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/sea-print.png": {
+      "bytes": 122055,
+      "sha256": "8d1b56a3b6fc0d5175f80cba9ee9fc7b96e55222e38ca7f3af8af2c219db1229",
+      "source": "Original linocut artwork generated by linocut.py for the die-folded coastal paper prop."
+    },
+    "src/skin-pigment.png": {
+      "bytes": 1546800,
+      "sha256": "b772893c758489777b92171b87849df277d5dba6c8342347360b178d4e717ab4",
+      "source": "Procedural scale-matched hand texture derived from actor-skin-sample using skin_detail.py."
+    },
+    "src/skin-relief.png": {
+      "bytes": 1770093,
+      "sha256": "6f5309d3292fba4f3ff1d18f03a64c98f6c579a5b44c3c27191971450463feba",
+      "source": "Procedural scale-matched hand texture derived from actor-skin-sample using skin_detail.py."
+    },
+    "src/skin_detail.py": {
+      "bytes": 2574,
+      "sha256": "ae1fe834543eece66aa6b4fe4bb75ad549bf3def20b1e90c4da4778fb34f3e58",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/skin_performer.py": {
+      "bytes": 9630,
+      "sha256": "261dbd9d97ed1bea357818d35195c72b47cf4a1162084bd0ea9fb9b3f6b76a72",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/sync_control_socket.py": {
+      "bytes": 1446,
+      "sha256": "50853596d87789d47153c35f304f997e4141e3723dc266c28c936b4d228bfbcf",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/verify_contact.py": {
+      "bytes": 3017,
+      "sha256": "a6fe43789224333f448b975927ee129ece7c2268913733f86f4d08d15890fe16",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/verify_delivery.py": {
+      "bytes": 2559,
+      "sha256": "87f34e85d0db52c2335f7eacfbea41b638963d2bc51639122aaf2f9429298aa9",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/verify_optical_transfer.py": {
+      "bytes": 5690,
+      "sha256": "43e730b789ac2cd2c000bfdf20557dbd2db7371a8de3d246f5fea20c368c4cbf",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/verify_retime.py": {
+      "bytes": 1345,
+      "sha256": "0a51fe98bd2f49c2bd769385ae0c37bfc44ac6ce20bc970ab4053ca870aef840",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/verify_socket.py": {
+      "bytes": 3960,
+      "sha256": "94049ad1bab5d1f79c8507ed46ae86e4d30ea990f53772edae7790cff555c1f2",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/window_noise_control.py": {
+      "bytes": 2603,
+      "sha256": "beb31888c3403b157fa31d648962002610c39be6c79caa4b7d046c95aab77115",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    },
+    "src/window_ray_mask.py": {
+      "bytes": 2685,
+      "sha256": "4ae8e508dcdd42e933ffc291fbe097732645475fddc58f10a23a25db1acbaecf",
+      "source": "Project scene authoring, animation, render, retiming or verification program."
+    }
+  }
+}

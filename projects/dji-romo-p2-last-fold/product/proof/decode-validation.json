@@ -1,0 +1,152 @@
+[
+  {
+    "file": "p1-wide.mp4",
+    "bytes": 3231246,
+    "sha256": "c07ae7f92d99b588c4652e19cb2c1588d468aad4b68a34f29f64d8059d01d9d1",
+    "pixels": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p2-wide.mp4",
+    "bytes": 2468126,
+    "sha256": "c6a4d61a1b1c73f71ea687a60aa9ca4954ed03c57867117b5cfa14a1bac7b77b",
+    "pixels": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p3-wide.mp4",
+    "bytes": 6079410,
+    "sha256": "6f8c0bca8f2a0c82f12e3c4a795d968eb5ae0eca97638cc6689d593dc5a7cee3",
+    "pixels": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p4-wide.mp4",
+    "bytes": 4854097,
+    "sha256": "2c57be723c80dc19fedf269c90981224cf8c68a4716bf98446a7cd8bd199528f",
+    "pixels": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames_decoded": 96,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p5-wide.mp4",
+    "bytes": 2864736,
+    "sha256": "b33b3b6c7e1f1a4a39b64daf74afa7d8fd93f301b432859f5458e7225002f60e",
+    "pixels": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames_decoded": 96,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p1-vertical.mp4",
+    "bytes": 3280890,
+    "sha256": "92d68962a7dae6b1a840e437960bee58fae9da7b0f43cfadf4b33142ba69a672",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p2-vertical.mp4",
+    "bytes": 2154291,
+    "sha256": "907320012a165e5082522e6d3f9e87e75153fe2258c9148a21bac634dc3f7035",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p3-vertical.mp4",
+    "bytes": 3939110,
+    "sha256": "c5eeca07a9a267d12f08d42f04e31f15036d663ddcd92e1d968315435d8ff85d",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "frames_decoded": 72,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p4-vertical.mp4",
+    "bytes": 3819007,
+    "sha256": "df8c80712388b84e6e5ec56756e03746391d32f2a900bfb75977bf928994beba",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "frames_decoded": 96,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  },
+  {
+    "file": "p5-vertical.mp4",
+    "bytes": 2020559,
+    "sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "frames_decoded": 96,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "color": "Rec. 709, TV range"
+  }
+]

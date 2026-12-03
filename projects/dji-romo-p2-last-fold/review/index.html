@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>把海铺到墙边 · DJI ROMO P2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11232b;color:#f4efda;font-family:"Microsoft YaHei","PingFang SC",sans-serif}main{width:min(1260px,100%);margin:auto;padding:32px clamp(16px,3.5vw,60px) 24px}header{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 18px}h1{font:540 clamp(30px,4.8vw,68px)/1.05 "Songti SC",SimSun,serif;margin:6px 0 0}p{margin:.25rem 0}.imprint,.info{font:600 11px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.1em;color:#e1946d}.info{color:#bec9bf;white-space:nowrap}.screen{display:grid;place-items:center;background:#091215;border:1px solid #445452}video{display:block;width:100%;height:auto;max-height:74vh;max-height:74svh;object-fit:contain}.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid #455557;flex-wrap:wrap}label{color:#d3d7c6;font-size:13px}select{font:inherit;border:1px solid #5b6b67;background:#192e35;color:#eee8d6;padding:7px 10px;border-radius:3px;margin-left:5px}a{color:#f0ae85;text-underline-offset:.25em;font-size:13px}footer{margin-top:14px;font-size:12px;line-height:1.65;color:#b5c4ba}footer span{color:#edcba8}.screen[data-shape=vertical] video{width:auto;max-width:100%}@media(max-width:600px){main{padding:18px 12px}.info{font-size:9px}.controls{gap:9px}select{padding:6px 3px}video{max-height:68svh}}
+</style>
+<main>
+<header><div><p class="imprint">THE LAST FOLD</p><h1>把海铺到墙边</h1></div><p class="info">DJI ROMO P2<br>水箱版</p></header>
+<div class="screen" id="screen"><video id="player" controls playsinline preload="metadata" aria-label="播放《把海铺到墙边》"></video></div>
+<div class="controls"><div><label>画幅<select id="format"><option value="wide">横版 16∶9</option><option value="vertical">竖版 9∶16</option></select></label>
+<label>剪辑<select id="edition"><option value="main">故事片 · 中文字幕</option><option value="clean">故事片 · 无字幕</option><option value="short">贴边清洁 · 15 秒</option></select></label></div><a id="save" download>下载当前版本</a></div>
+<footer><span>妈妈，海能铺到墙边吗？</span>　一本手印折页，一艘橙色纸船，和挡在最后一折前的茶渍。<br>独立创作的产品 CG 故事短片。　<a href="https://store.dji.com/cn/product/dji-romo-p-2-water-tank-version?set_region=CN">在大疆商城了解水箱版</a></footer>
+</main>
+<script>
+const player=document.querySelector('#player'),format=document.querySelector('#format'),edition=document.querySelector('#edition');
+format.value=matchMedia('(max-width: 650px) and (orientation:portrait)').matches?'vertical':'wide';
+function loadCut(){
+  const f=format.value,e=edition.value;
+  const name=e==='short'?'Edge-cleaning-15s-'+f:'The-Last-Fold-'+f+(e==='clean'?'-clean':'');
+  const path='../master/'+name+'.mp4';
+  player.poster='../master/poster-'+f+'.jpg';
+  player.src=path;
+  player.load();
+  document.querySelector('#save').href=path;
+  document.querySelector('#screen').dataset.shape=f;
+}
+format.addEventListener('change',loadCut);edition.addEventListener('change',loadCut);loadCut();
+</script>
+</html>

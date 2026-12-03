@@ -1,0 +1,75 @@
+{
+  "h1": {
+    "file": "human/motion/h1.mp4",
+    "frames": 96,
+    "sha256": "f90ab69e290cfe4063e56d1317a48f86cd3142a3bffda70910ef4cc9ace53b33"
+  },
+  "h2": {
+    "file": "human/motion/h2.mp4",
+    "frames": 72,
+    "sha256": "b00a77c5855e613bbb163e429e073be3877ea180bd9eb5447f48111c05e55b20"
+  },
+  "p1": {
+    "file": "product/p1-vertical.mp4",
+    "frames": 72,
+    "sha256": "92d68962a7dae6b1a840e437960bee58fae9da7b0f43cfadf4b33142ba69a672"
+  },
+  "v1": {
+    "file": "virtual/v1-vertical.mp4",
+    "frames": 96,
+    "sha256": "8cd367fe85ec9f37dde53734f8bdb2591b4f276c88cf27a498326292be7e6e1e"
+  },
+  "p2": {
+    "file": "product/p2-vertical.mp4",
+    "frames": 72,
+    "sha256": "907320012a165e5082522e6d3f9e87e75153fe2258c9148a21bac634dc3f7035"
+  },
+  "v2": {
+    "file": "virtual/v2-vertical.mp4",
+    "frames": 96,
+    "sha256": "8f73210d455d3b941f02e10126e8df6c997dd15353f39f29967bf98ba1143323"
+  },
+  "h3": {
+    "file": "human/motion/h3.mp4",
+    "frames": 72,
+    "sha256": "5799baecf04be1bd7a87d2c1e2c9ec3dd9041eb4b60c40e902a9e08c82b153cb"
+  },
+  "v3": {
+    "file": "virtual/v3-vertical.mp4",
+    "frames": 96,
+    "sha256": "9f425a96f7050c3e332bd5f4f539cbb41ca5656994fa4b923b98b1f707412ba1"
+  },
+  "p3": {
+    "file": "product/p3-vertical.mp4",
+    "frames": 72,
+    "sha256": "c5eeca07a9a267d12f08d42f04e31f15036d663ddcd92e1d968315435d8ff85d"
+  },
+  "p4": {
+    "file": "product/p4-vertical.mp4",
+    "frames": 96,
+    "sha256": "df8c80712388b84e6e5ec56756e03746391d32f2a900bfb75977bf928994beba"
+  },
+  "v4": {
+    "file": "virtual/v4-vertical.mp4",
+    "frames": 120,
+    "sha256": "86cc082e0ac038a811ba229c4079bfe52ca56d353e406b74cdcac68ae08291c7"
+  },
+  "h4": {
+    "file": "human/motion/h4.mp4",
+    "frames": 96,
+    "sha256": "97cf213136168deea386871a629343b959a0624685bab44651744e03aa4c58ef"
+  },
+  "p5": {
+    "file": "product/p5-vertical.mp4",
+    "frames": 96,
+    "sha256": "516658d749a75514f04fd7d798ea2c5b5bf09cde89d5ff49844089f05fa8951b"
+  },
+  "_mix": {
+    "file": "audio/mix-mobile.wav",
+    "sha256": "2881d4bbfcf08594665f9cb733527a3c8f85c770d67f7941cf3ca77eb6f61bcd"
+  },
+  "_titles": {
+    "file": "edit/vertical-1080.ass",
+    "sha256": "6faf0c2dfa13d2fa10926e5f2bead43305573e52abd6172044ae9d631f0dc707"
+  }
+}

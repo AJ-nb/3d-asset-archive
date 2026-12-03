@@ -1,0 +1,34 @@
+{
+  "scenes/film/ROMO-P2-V3-vertical.blend": {
+    "objects": 650,
+    "packaged_images": [],
+    "unresolved_images": [],
+    "unresolved_libraries": []
+  },
+  "scenes/film/ROMO-P2-V3-wide.blend": {
+    "objects": 650,
+    "packaged_images": [],
+    "unresolved_images": [],
+    "unresolved_libraries": []
+  },
+  "scenes/Last Fold - vertical.blend": {
+    "objects": 711,
+    "packaged_images": [
+      "sea-print.png",
+      "skin-pigment.png",
+      "skin-relief.png"
+    ],
+    "unresolved_images": [],
+    "unresolved_libraries": []
+  },
+  "scenes/Last Fold - wide.blend": {
+    "objects": 711,
+    "packaged_images": [
+      "sea-print.png",
+      "skin-pigment.png",
+      "skin-relief.png"
+    ],
+    "unresolved_images": [],
+    "unresolved_libraries": []
+  }
+}

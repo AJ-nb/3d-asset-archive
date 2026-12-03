@@ -1,0 +1,47 @@
+{
+  "method": "Rebuild from each 1536x1024 source plate and archived 576x384 FFV1 sequence. Decode all native RGB samples and compare the rebuilt H.264 stream byte for byte.",
+  "tested_environment": {
+    "python": "3.13.11",
+    "opencv": "4.13.0",
+    "numpy": "2.3.5",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "shots": {
+    "h1": {
+      "frames": 96,
+      "fps": 24,
+      "source_pixels_sha256": "24adbd134dacba230b2205979bba8c30187a3ba427a32eb532b821665e41788b",
+      "plate_sha256": "55e2c4de32b46822c30e10b6282d44e54f9659fe18ea2528f9d190be8653f757",
+      "archived_motion_sha256": "54576439ff077dbc8110bfe6af752a1ad162b2e57d164b18554e818490fa9bf0",
+      "approved_and_rebuilt_mp4_sha256": "f90ab69e290cfe4063e56d1317a48f86cd3142a3bffda70910ef4cc9ace53b33",
+      "identical_bytes": true
+    },
+    "h2": {
+      "frames": 72,
+      "fps": 24,
+      "source_pixels_sha256": "faf3bac8e112456fb06c2e96e11d3e63823aba70a622cf20ad9281d887999a60",
+      "plate_sha256": "28fcc733481a808731ae78953602add0de92e8694761f98f9381a32743016dd4",
+      "archived_motion_sha256": "7757498931527c8bdaa6dfb4294680b4231843c36c3c00a65b30d71a71bc21ca",
+      "approved_and_rebuilt_mp4_sha256": "b00a77c5855e613bbb163e429e073be3877ea180bd9eb5447f48111c05e55b20",
+      "identical_bytes": true
+    },
+    "h3": {
+      "frames": 72,
+      "fps": 24,
+      "source_pixels_sha256": "9582b106acca5bf90b7b7f833fabba94e94129741a43675d22cfb675bf147fc0",
+      "plate_sha256": "f935047dd36a76bcf3ab6d70b17e1d11e2922b64c447d73e0fa6c40589ddb020",
+      "archived_motion_sha256": "2c1b8615bd8b2cbe9158fb86ef08883beab2f28bcdf0065ac3ab1429493cd634",
+      "approved_and_rebuilt_mp4_sha256": "5799baecf04be1bd7a87d2c1e2c9ec3dd9041eb4b60c40e902a9e08c82b153cb",
+      "identical_bytes": true
+    },
+    "h4": {
+      "frames": 96,
+      "fps": 24,
+      "source_pixels_sha256": "a23dfd9e827e7f4d13a33823c67dd120d7ea9180f9a3aa08ac59be8e7dd69681",
+      "plate_sha256": "a8d8cd9861ffde77ad58f725f5c6c83515d67aebfde9d9b42c3119a2cda5b937",
+      "archived_motion_sha256": "78d0e1278ce10f1ec660128707907387518c6a10e3db74ef1589e02052e9c4fa",
+      "approved_and_rebuilt_mp4_sha256": "97cf213136168deea386871a629343b959a0624685bab44651744e03aa4c58ef",
+      "identical_bytes": true
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "project": "把海铺到墙边 / The Last Fold",
+  "timebase": "24 fps, zero-based frame starts",
+  "duration_seconds": 48,
+  "frames": 1152,
+  "sample_rate_hz": 48000,
+  "samples_per_channel": 2304000,
+  "pcm_bits": 24,
+  "channels": 2,
+  "stems": [
+    "music",
+    "paper",
+    "machine",
+    "spaces"
+  ],
+  "peak_stem_sum_error_pcm_codes": 0,
+  "original_synthesis": "All recorded samples are generated analytically from the included source. The button, robot and printing foley are designed sounds. No external recordings, samples or music libraries. The D-A-G motif bridges paper and product.",
+  "gain_db": 8.6,
+  "ffmpeg_ebu_r128_input": {
+    "input_i": -17.76,
+    "input_tp": -1.7,
+    "input_lra": 9.2,
+    "input_thresh": -28.06
+  },
+  "shot_rms": {
+    "H1": {
+      "in_s": 0,
+      "out_s_exclusive": 4,
+      "rms_dbfs": -23.3
+    },
+    "H2": {
+      "in_s": 4,
+      "out_s_exclusive": 7,
+      "rms_dbfs": -25.46
+    },
+    "P1": {
+      "in_s": 7,
+      "out_s_exclusive": 10,
+      "rms_dbfs": -23.64
+    },
+    "V1": {
+      "in_s": 10,
+      "out_s_exclusive": 14,
+      "rms_dbfs": -18.12
+    },
+    "P2": {
+      "in_s": 14,
+      "out_s_exclusive": 17,
+      "rms_dbfs": -21.27
+    },
+    "V2": {
+      "in_s": 17,
+      "out_s_exclusive": 21,
+      "rms_dbfs": -19.15
+    },
+    "H3": {
+      "in_s": 21,
+      "out_s_exclusive": 24,
+      "rms_dbfs": -22.38
+    },
+    "V3": {
+      "in_s": 24,
+      "out_s_exclusive": 28,
+      "rms_dbfs": -24.15
+    },
+    "P3": {
+      "in_s": 28,
+      "out_s_exclusive": 31,
+      "rms_dbfs": -23.1
+    },
+    "P4": {
+      "in_s": 31,
+      "out_s_exclusive": 35,
+      "rms_dbfs": -18.32
+    },
+    "V4": {
+      "in_s": 35,
+      "out_s_exclusive": 40,
+      "rms_dbfs": -16.24
+    },
+    "H4": {
+      "in_s": 40,
+      "out_s_exclusive": 44,
+      "rms_dbfs": -24.23
+    },
+    "P5": {
+      "in_s": 44,
+      "out_s_exclusive": 48,
+      "rms_dbfs": -22.18
+    }
+  },
+  "cue_count": 113,
+  "sha256": {
+    "music.wav": "d55246dc91e57bba65aafdfc0d3d14c3af785b92d218b21141eee3b9dc49ca56",
+    "paper.wav": "a2b8c7d117b1a529552c770cab0169aa02dcdd75ef0f540b822d214235560765",
+    "machine.wav": "f5b4117df7ecd03faf9f2aa348b093e81ce9d623587c8aa4ec41133d7cd3a618",
+    "spaces.wav": "96c01f5191b4d73a8daf92dc23d813160a358e5cbb31f3f3c61c8ac8c71251c5",
+    "mix.wav": "7d2d00b07ebaf2a6763abbc4a3d6ac04abd7543cba091c99fc6aa476ae8952be",
+    "cues.csv": "be3d4c27f6dd2f03afe167798a5eaf72c4069b1a45879bc2c16fee73e6cd1466"
+  }
+}

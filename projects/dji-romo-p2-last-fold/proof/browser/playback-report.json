@@ -1,0 +1,1949 @@
+{
+  "tested_utc": "2026-12-03T09:36:37.455Z",
+  "scope": "Local file URL; Chromium on Windows, mobile viewport and touch emulated. No physical device test.",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "tests": [
+    {
+      "device": "desktop",
+      "format": "wide",
+      "edition": "main",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-wide.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "The-Last-Fold-wide.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          653
+        ],
+        "playbackRect": [
+          134,
+          151,
+          1158,
+          651
+        ],
+        "selectorArea": [
+          133,
+          803,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          826,
+          78,
+          18
+        ],
+        "scrollHeight": 947
+      },
+      "playedTo": 1.121715,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.601715,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "desktop",
+      "format": "wide",
+      "edition": "clean",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-wide-clean.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "The-Last-Fold-wide-clean.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          653
+        ],
+        "playbackRect": [
+          134,
+          151,
+          1158,
+          651
+        ],
+        "selectorArea": [
+          133,
+          803,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          826,
+          78,
+          18
+        ],
+        "scrollHeight": 947
+      },
+      "playedTo": 1.107229,
+      "framesAdvanced": 31,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.587229,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "desktop",
+      "format": "wide",
+      "edition": "short",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "Edge-cleaning-15s-wide.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "Edge-cleaning-15s-wide.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 15,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          653
+        ],
+        "playbackRect": [
+          134,
+          151,
+          1158,
+          651
+        ],
+        "selectorArea": [
+          133,
+          803,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          826,
+          78,
+          18
+        ],
+        "scrollHeight": 947
+      },
+      "playedTo": 1.120296,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.270296,
+      "featureAt": 6.4,
+      "packshotAt": 13.35,
+      "userGesture": true
+    },
+    {
+      "device": "desktop",
+      "format": "vertical",
+      "edition": "main",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-vertical.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "The-Last-Fold-vertical.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          668
+        ],
+        "playbackRect": [
+          526,
+          151,
+          375,
+          666
+        ],
+        "selectorArea": [
+          133,
+          818,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          841,
+          78,
+          18
+        ],
+        "scrollHeight": 962
+      },
+      "playedTo": 1.117285,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.597285,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "desktop",
+      "format": "vertical",
+      "edition": "clean",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-vertical-clean.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "The-Last-Fold-vertical-clean.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          668
+        ],
+        "playbackRect": [
+          526,
+          151,
+          375,
+          666
+        ],
+        "selectorArea": [
+          133,
+          818,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          841,
+          78,
+          18
+        ],
+        "scrollHeight": 962
+      },
+      "playedTo": 1.120977,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.600977,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "desktop",
+      "format": "vertical",
+      "edition": "short",
+      "defaultOnLoad": {
+        "shape": "wide",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "Edge-cleaning-15s-vertical.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "Edge-cleaning-15s-vertical.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 15,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": false,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          1440,
+          900
+        ],
+        "viewport": [
+          1441,
+          900
+        ],
+        "clientWidth": 1426,
+        "scrollWidth": 1426,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          133,
+          150,
+          1159,
+          668
+        ],
+        "playbackRect": [
+          526,
+          151,
+          375,
+          666
+        ],
+        "selectorArea": [
+          133,
+          818,
+          1159,
+          66
+        ],
+        "downloadRect": [
+          1214,
+          841,
+          78,
+          18
+        ],
+        "scrollHeight": 962
+      },
+      "playedTo": 1.108838,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.258838,
+      "featureAt": 6.4,
+      "packshotAt": 13.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "vertical",
+      "edition": "main",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-vertical.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "The-Last-Fold-vertical.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          576
+        ],
+        "playbackRect": [
+          34,
+          97,
+          323,
+          574
+        ],
+        "selectorArea": [
+          12,
+          672,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          729,
+          78,
+          18
+        ],
+        "scrollHeight": 855
+      },
+      "playedTo": 1.127794,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.607794,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "vertical",
+      "edition": "clean",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-vertical-clean.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "The-Last-Fold-vertical-clean.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          576
+        ],
+        "playbackRect": [
+          34,
+          97,
+          323,
+          574
+        ],
+        "selectorArea": [
+          12,
+          672,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          729,
+          78,
+          18
+        ],
+        "scrollHeight": 855
+      },
+      "playedTo": 1.129945,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.609945,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "vertical",
+      "edition": "short",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "Edge-cleaning-15s-vertical.mp4",
+        "posterFile": "poster-vertical.jpg",
+        "downloadFile": "Edge-cleaning-15s-vertical.mp4",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "duration": 15,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          576
+        ],
+        "playbackRect": [
+          34,
+          97,
+          323,
+          574
+        ],
+        "selectorArea": [
+          12,
+          672,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          729,
+          78,
+          18
+        ],
+        "scrollHeight": 855
+      },
+      "playedTo": 1.137236,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.287236,
+      "featureAt": 6.4,
+      "packshotAt": 13.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "wide",
+      "edition": "main",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-wide.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "The-Last-Fold-wide.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          207
+        ],
+        "playbackRect": [
+          13,
+          97,
+          365,
+          205
+        ],
+        "selectorArea": [
+          12,
+          303,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          360,
+          78,
+          18
+        ],
+        "scrollHeight": 844
+      },
+      "playedTo": 1.146987,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.626987,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "wide",
+      "edition": "clean",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "The-Last-Fold-wide-clean.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "The-Last-Fold-wide-clean.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 48,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          207
+        ],
+        "playbackRect": [
+          13,
+          97,
+          365,
+          205
+        ],
+        "selectorArea": [
+          12,
+          303,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          360,
+          78,
+          18
+        ],
+        "scrollHeight": 844
+      },
+      "playedTo": 1.137501,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.617501,
+      "featureAt": 32.72,
+      "packshotAt": 46.35,
+      "userGesture": true
+    },
+    {
+      "device": "mobile",
+      "format": "wide",
+      "edition": "short",
+      "defaultOnLoad": {
+        "shape": "vertical",
+        "edition": "main"
+      },
+      "initial": {
+        "source": "Edge-cleaning-15s-wide.mp4",
+        "posterFile": "poster-wide.jpg",
+        "downloadFile": "Edge-cleaning-15s-wide.mp4",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 15,
+        "currentTime": 0,
+        "controls": true,
+        "inline": true,
+        "muted": true,
+        "paused": true,
+        "ready": 4,
+        "error": null,
+        "decodedFrames": 0,
+        "droppedFrames": 0,
+        "deviceScreen": [
+          390,
+          844
+        ],
+        "viewport": [
+          391,
+          844
+        ],
+        "clientWidth": 391,
+        "scrollWidth": 391,
+        "maximumHorizontalScrollTest": 0,
+        "screen": [
+          12,
+          96,
+          367,
+          207
+        ],
+        "playbackRect": [
+          13,
+          97,
+          365,
+          205
+        ],
+        "selectorArea": [
+          12,
+          303,
+          367,
+          90
+        ],
+        "downloadRect": [
+          12,
+          360,
+          78,
+          18
+        ],
+        "scrollHeight": 844
+      },
+      "playedTo": 1.146697,
+      "framesAdvanced": 32,
+      "droppedFrames": 0,
+      "nativeTimelineKeyTo": 1.296697,
+      "featureAt": 6.4,
+      "packshotAt": 13.35,
+      "userGesture": true
+    }
+  ],
+  "continuousMainPlayback": [
+    {
+      "samples": [
+        {
+          "time": 0,
+          "wall": 0.00020000004768371582,
+          "videoFrames": 159,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible"
+        },
+        {
+          "time": 1.252005,
+          "wall": 1.3896000000238418,
+          "videoFrames": 190,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 61,
+          "mediaTime": 1.25
+        },
+        {
+          "time": 2.048094,
+          "wall": 2.1865,
+          "videoFrames": 209,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 80,
+          "mediaTime": 2.041667
+        },
+        {
+          "time": 3.110423,
+          "wall": 3.248,
+          "videoFrames": 235,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 106,
+          "mediaTime": 3.125
+        },
+        {
+          "time": 4.17885,
+          "wall": 4.315299999952316,
+          "videoFrames": 260,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 131,
+          "mediaTime": 4.166667
+        },
+        {
+          "time": 5.236468,
+          "wall": 5.372899999976158,
+          "videoFrames": 286,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 157,
+          "mediaTime": 5.25
+        },
+        {
+          "time": 6.035834,
+          "wall": 6.172799999952316,
+          "videoFrames": 305,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 176,
+          "mediaTime": 6.041667
+        },
+        {
+          "time": 7.098825,
+          "wall": 7.2355,
+          "videoFrames": 330,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 201,
+          "mediaTime": 7.083333
+        },
+        {
+          "time": 8.16105,
+          "wall": 8.298100000023842,
+          "videoFrames": 356,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 227,
+          "mediaTime": 8.166667
+        },
+        {
+          "time": 9.220011,
+          "wall": 9.357100000023841,
+          "videoFrames": 381,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 252,
+          "mediaTime": 9.208333
+        },
+        {
+          "time": 10.017836,
+          "wall": 10.155299999952316,
+          "videoFrames": 400,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 271,
+          "mediaTime": 10
+        },
+        {
+          "time": 11.084002,
+          "wall": 11.220399999976157,
+          "videoFrames": 426,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 297,
+          "mediaTime": 11.083333
+        },
+        {
+          "time": 12.142665,
+          "wall": 12.28,
+          "videoFrames": 451,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 322,
+          "mediaTime": 12.125
+        },
+        {
+          "time": 13.208054,
+          "wall": 13.344700000047684,
+          "videoFrames": 477,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 348,
+          "mediaTime": 13.208333
+        },
+        {
+          "time": 14.002491,
+          "wall": 14.139899999976159,
+          "videoFrames": 496,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 367,
+          "mediaTime": 14
+        },
+        {
+          "time": 15.069518,
+          "wall": 15.206399999976158,
+          "videoFrames": 522,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 393,
+          "mediaTime": 15.083333
+        },
+        {
+          "time": 16.131042,
+          "wall": 16.267299999952318,
+          "videoFrames": 547,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 418,
+          "mediaTime": 16.125
+        },
+        {
+          "time": 17.194133,
+          "wall": 17.3315,
+          "videoFrames": 573,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 444,
+          "mediaTime": 17.208333
+        },
+        {
+          "time": 18.261947,
+          "wall": 18.3985,
+          "videoFrames": 598,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 469,
+          "mediaTime": 18.25
+        },
+        {
+          "time": 19.048984,
+          "wall": 19.186200000047684,
+          "videoFrames": 617,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 488,
+          "mediaTime": 19.041667
+        },
+        {
+          "time": 20.110864,
+          "wall": 20.248,
+          "videoFrames": 643,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 513,
+          "mediaTime": 20.083333
+        },
+        {
+          "time": 21.173468,
+          "wall": 21.311299999952315,
+          "videoFrames": 668,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 539,
+          "mediaTime": 21.166667
+        },
+        {
+          "time": 22.236064,
+          "wall": 22.373100000023843,
+          "videoFrames": 694,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 564,
+          "mediaTime": 22.208333
+        },
+        {
+          "time": 23.032569,
+          "wall": 23.1695,
+          "videoFrames": 713,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 584,
+          "mediaTime": 23.041667
+        },
+        {
+          "time": 24.094975,
+          "wall": 24.23210000002384,
+          "videoFrames": 738,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 609,
+          "mediaTime": 24.083333
+        },
+        {
+          "time": 25.157038,
+          "wall": 25.29460000002384,
+          "videoFrames": 764,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 635,
+          "mediaTime": 25.166667
+        },
+        {
+          "time": 26.23051,
+          "wall": 26.36760000002384,
+          "videoFrames": 789,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 660,
+          "mediaTime": 26.208333
+        },
+        {
+          "time": 27.018674,
+          "wall": 27.15489999997616,
+          "videoFrames": 808,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 679,
+          "mediaTime": 27
+        },
+        {
+          "time": 28.086031,
+          "wall": 28.223200000047683,
+          "videoFrames": 834,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 705,
+          "mediaTime": 28.083333
+        },
+        {
+          "time": 29.150682,
+          "wall": 29.287299999952317,
+          "videoFrames": 859,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 730,
+          "mediaTime": 29.125
+        },
+        {
+          "time": 30.21101,
+          "wall": 30.348200000047683,
+          "videoFrames": 885,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 756,
+          "mediaTime": 30.208333
+        },
+        {
+          "time": 31.003059,
+          "wall": 31.13989999997616,
+          "videoFrames": 904,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 775,
+          "mediaTime": 31
+        },
+        {
+          "time": 32.068935,
+          "wall": 32.2065,
+          "videoFrames": 930,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 800,
+          "mediaTime": 32.041667
+        },
+        {
+          "time": 33.129001,
+          "wall": 33.265899999976156,
+          "videoFrames": 955,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 826,
+          "mediaTime": 33.125
+        },
+        {
+          "time": 34.18896,
+          "wall": 34.32589999997616,
+          "videoFrames": 980,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 851,
+          "mediaTime": 34.166667
+        },
+        {
+          "time": 35.253106,
+          "wall": 35.38989999997616,
+          "videoFrames": 1006,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 877,
+          "mediaTime": 35.25
+        },
+        {
+          "time": 36.048209,
+          "wall": 36.1855,
+          "videoFrames": 1025,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 896,
+          "mediaTime": 36.041667
+        },
+        {
+          "time": 37.11004,
+          "wall": 37.247899999976156,
+          "videoFrames": 1050,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 921,
+          "mediaTime": 37.083333
+        },
+        {
+          "time": 38.175244,
+          "wall": 38.311600000023844,
+          "videoFrames": 1076,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 947,
+          "mediaTime": 38.166667
+        },
+        {
+          "time": 39.235495,
+          "wall": 39.37320000004768,
+          "videoFrames": 1102,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 972,
+          "mediaTime": 39.208333
+        },
+        {
+          "time": 40.03304,
+          "wall": 40.1705,
+          "videoFrames": 1121,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 992,
+          "mediaTime": 40.041667
+        },
+        {
+          "time": 41.098111,
+          "wall": 41.234399999976155,
+          "videoFrames": 1146,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1017,
+          "mediaTime": 41.083333
+        },
+        {
+          "time": 42.161669,
+          "wall": 42.29829999995231,
+          "videoFrames": 1172,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1043,
+          "mediaTime": 42.166667
+        },
+        {
+          "time": 43.22095,
+          "wall": 43.35729999995232,
+          "videoFrames": 1197,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1068,
+          "mediaTime": 43.208333
+        },
+        {
+          "time": 44.017706,
+          "wall": 44.15460000002384,
+          "videoFrames": 1216,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1087,
+          "mediaTime": 44
+        },
+        {
+          "time": 45.085725,
+          "wall": 45.22329999995232,
+          "videoFrames": 1242,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1113,
+          "mediaTime": 45.083333
+        },
+        {
+          "time": 46.15193,
+          "wall": 46.28989999997616,
+          "videoFrames": 1267,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1138,
+          "mediaTime": 46.125
+        },
+        {
+          "time": 47.209162,
+          "wall": 47.34610000002384,
+          "videoFrames": 1293,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1164,
+          "mediaTime": 47.208333
+        },
+        {
+          "time": 48,
+          "wall": 48.137,
+          "videoFrames": 1307,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1182,
+          "mediaTime": 47.958333
+        },
+        {
+          "time": 48,
+          "wall": 48.22189999997616,
+          "videoFrames": 1307,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1182,
+          "mediaTime": 47.958333
+        }
+      ],
+      "events": [
+        {
+          "event": "playing",
+          "time": 0,
+          "wall": 0.07379999995231629
+        },
+        {
+          "event": "ended",
+          "time": 48,
+          "wall": 48.13710000002384
+        }
+      ],
+      "initialVisibility": "visible",
+      "playedRanges": [
+        [
+          0,
+          48
+        ]
+      ],
+      "ended": true,
+      "muted": false,
+      "duration": 48,
+      "finalError": null,
+      "framesDecoded": 1148,
+      "dropped": 0,
+      "wallSeconds": 48.221699999928475,
+      "device": "desktop",
+      "shape": "wide"
+    },
+    {
+      "samples": [
+        {
+          "time": 0,
+          "wall": 0,
+          "videoFrames": 158,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible"
+        },
+        {
+          "time": 1.02202,
+          "wall": 1.1080999999046326,
+          "videoFrames": 183,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 55,
+          "mediaTime": 1
+        },
+        {
+          "time": 2.084444,
+          "wall": 2.171799999952316,
+          "videoFrames": 208,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 80,
+          "mediaTime": 2.041667
+        },
+        {
+          "time": 3.146337,
+          "wall": 3.2333999999761582,
+          "videoFrames": 234,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 106,
+          "mediaTime": 3.125
+        },
+        {
+          "time": 4.209027,
+          "wall": 4.2952999999523165,
+          "videoFrames": 259,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 131,
+          "mediaTime": 4.166667
+        },
+        {
+          "time": 5.006755,
+          "wall": 5.092399999976158,
+          "videoFrames": 278,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 150,
+          "mediaTime": 4.958333
+        },
+        {
+          "time": 6.069576,
+          "wall": 6.155399999976158,
+          "videoFrames": 304,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 176,
+          "mediaTime": 6.041667
+        },
+        {
+          "time": 7.130345,
+          "wall": 7.217199999928474,
+          "videoFrames": 329,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 201,
+          "mediaTime": 7.083333
+        },
+        {
+          "time": 8.195058,
+          "wall": 8.280899999976159,
+          "videoFrames": 355,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 227,
+          "mediaTime": 8.166667
+        },
+        {
+          "time": 9.255043,
+          "wall": 9.341899999976158,
+          "videoFrames": 380,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 252,
+          "mediaTime": 9.208333
+        },
+        {
+          "time": 10.05303,
+          "wall": 10.138799999952317,
+          "videoFrames": 399,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 271,
+          "mediaTime": 10
+        },
+        {
+          "time": 11.115514,
+          "wall": 11.202299999952317,
+          "videoFrames": 425,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 297,
+          "mediaTime": 11.083333
+        },
+        {
+          "time": 12.177432,
+          "wall": 12.263799999952317,
+          "videoFrames": 450,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 322,
+          "mediaTime": 12.125
+        },
+        {
+          "time": 13.242012,
+          "wall": 13.328099999904632,
+          "videoFrames": 476,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 348,
+          "mediaTime": 13.208333
+        },
+        {
+          "time": 14.039049,
+          "wall": 14.124799999952316,
+          "videoFrames": 495,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 367,
+          "mediaTime": 14
+        },
+        {
+          "time": 15.082317,
+          "wall": 15.189299999952317,
+          "videoFrames": 521,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 392,
+          "mediaTime": 15.041667
+        },
+        {
+          "time": 16.140967,
+          "wall": 16.248199999928474,
+          "videoFrames": 546,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 418,
+          "mediaTime": 16.125
+        },
+        {
+          "time": 17.206028,
+          "wall": 17.312,
+          "videoFrames": 572,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 444,
+          "mediaTime": 17.208333
+        },
+        {
+          "time": 18.002849,
+          "wall": 18.1085,
+          "videoFrames": 591,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 463,
+          "mediaTime": 18
+        },
+        {
+          "time": 19.045061,
+          "wall": 19.171099999904634,
+          "videoFrames": 615,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 487,
+          "mediaTime": 19
+        },
+        {
+          "time": 20.107072,
+          "wall": 20.2335,
+          "videoFrames": 641,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 513,
+          "mediaTime": 20.083333
+        },
+        {
+          "time": 21.169046,
+          "wall": 21.295199999928474,
+          "videoFrames": 666,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 538,
+          "mediaTime": 21.125
+        },
+        {
+          "time": 22.232015,
+          "wall": 22.357799999952316,
+          "videoFrames": 692,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 564,
+          "mediaTime": 22.208333
+        },
+        {
+          "time": 23.02805,
+          "wall": 23.154399999976157,
+          "videoFrames": 711,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 583,
+          "mediaTime": 23
+        },
+        {
+          "time": 24.091032,
+          "wall": 24.217699999928474,
+          "videoFrames": 736,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 608,
+          "mediaTime": 24.041667
+        },
+        {
+          "time": 25.153165,
+          "wall": 25.27989999997616,
+          "videoFrames": 762,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 634,
+          "mediaTime": 25.125
+        },
+        {
+          "time": 26.21757,
+          "wall": 26.343299999952315,
+          "videoFrames": 787,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 659,
+          "mediaTime": 26.166667
+        },
+        {
+          "time": 27.012711,
+          "wall": 27.139799999952317,
+          "videoFrames": 806,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 678,
+          "mediaTime": 26.958333
+        },
+        {
+          "time": 28.075838,
+          "wall": 28.20259999990463,
+          "videoFrames": 832,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 704,
+          "mediaTime": 28.041667
+        },
+        {
+          "time": 29.137978,
+          "wall": 29.26489999997616,
+          "videoFrames": 857,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 729,
+          "mediaTime": 29.083333
+        },
+        {
+          "time": 30.201021,
+          "wall": 30.327,
+          "videoFrames": 883,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 755,
+          "mediaTime": 30.166667
+        },
+        {
+          "time": 31.262374,
+          "wall": 31.388899999976157,
+          "videoFrames": 908,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 780,
+          "mediaTime": 31.208333
+        },
+        {
+          "time": 32.060022,
+          "wall": 32.186799999952314,
+          "videoFrames": 928,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 800,
+          "mediaTime": 32.041667
+        },
+        {
+          "time": 33.12304,
+          "wall": 33.249399999976156,
+          "videoFrames": 953,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 825,
+          "mediaTime": 33.083333
+        },
+        {
+          "time": 34.183476,
+          "wall": 34.31089999997616,
+          "videoFrames": 979,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 850,
+          "mediaTime": 34.125
+        },
+        {
+          "time": 35.208028,
+          "wall": 35.373699999928476,
+          "videoFrames": 1004,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 876,
+          "mediaTime": 35.208333
+        },
+        {
+          "time": 36.004527,
+          "wall": 36.17069999992847,
+          "videoFrames": 1023,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 895,
+          "mediaTime": 36
+        },
+        {
+          "time": 37.067766,
+          "wall": 37.2335,
+          "videoFrames": 1049,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 921,
+          "mediaTime": 37.083333
+        },
+        {
+          "time": 38.129028,
+          "wall": 38.29529999995231,
+          "videoFrames": 1074,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 946,
+          "mediaTime": 38.125
+        },
+        {
+          "time": 39.191652,
+          "wall": 39.35919999992847,
+          "videoFrames": 1100,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 972,
+          "mediaTime": 39.208333
+        },
+        {
+          "time": 40.234031,
+          "wall": 40.42,
+          "videoFrames": 1124,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 996,
+          "mediaTime": 40.208333
+        },
+        {
+          "time": 41.031539,
+          "wall": 41.21819999992847,
+          "videoFrames": 1143,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1015,
+          "mediaTime": 41
+        },
+        {
+          "time": 42.093874,
+          "wall": 42.28029999995232,
+          "videoFrames": 1169,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1041,
+          "mediaTime": 42.083333
+        },
+        {
+          "time": 43.154416,
+          "wall": 43.342,
+          "videoFrames": 1194,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1066,
+          "mediaTime": 43.125
+        },
+        {
+          "time": 44.218198,
+          "wall": 44.40439999997616,
+          "videoFrames": 1220,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1092,
+          "mediaTime": 44.208333
+        },
+        {
+          "time": 45.016142,
+          "wall": 45.201799999952314,
+          "videoFrames": 1239,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1111,
+          "mediaTime": 45
+        },
+        {
+          "time": 46.079047,
+          "wall": 46.26519999992848,
+          "videoFrames": 1264,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1136,
+          "mediaTime": 46.041667
+        },
+        {
+          "time": 47.142017,
+          "wall": 47.32779999995232,
+          "videoFrames": 1290,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1162,
+          "mediaTime": 47.125
+        },
+        {
+          "time": 48,
+          "wall": 48.1995,
+          "videoFrames": 1306,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1182,
+          "mediaTime": 47.958333
+        },
+        {
+          "time": 48,
+          "wall": 48.23719999992847,
+          "videoFrames": 1306,
+          "droppedFrames": 0,
+          "rate": 1,
+          "visibility": "visible",
+          "presentedFrames": 1182,
+          "mediaTime": 47.958333
+        }
+      ],
+      "events": [
+        {
+          "event": "playing",
+          "time": 0.005214,
+          "wall": 0.050699999928474425
+        },
+        {
+          "event": "ended",
+          "time": 48,
+          "wall": 48.19969999992848
+        }
+      ],
+      "initialVisibility": "visible",
+      "playedRanges": [
+        [
+          0,
+          48
+        ]
+      ],
+      "ended": true,
+      "muted": true,
+      "duration": 48,
+      "finalError": null,
+      "framesDecoded": 1148,
+      "dropped": 0,
+      "wallSeconds": 48.23719999992847,
+      "device": "mobile",
+      "shape": "vertical"
+    }
+  ],
+  "reviewHtmlSha256": "f38287683277e269d76c9dc2bfac2503d8d54d7ab86729e142e44bb213024432",
+  "testedMedia": {
+    "poster-wide.jpg": "5dceb2bed94393797cee22a51653c891b581f312c2be9b344e2dfd71338cb606",
+    "The-Last-Fold-wide.mp4": "c333f4f3b808ffde1199994e859a091617f677e99281c1f75bcf8e3a833e89f1",
+    "The-Last-Fold-wide-clean.mp4": "d16527b653e080aac44e78b29f314ee3671c15df4efda6490b75e0beb7acdd48",
+    "Edge-cleaning-15s-wide.mp4": "d8920e9917748c8f22bfa54f9039b81c98c57c41216d23cb8f2f28cf0ab303e4",
+    "poster-vertical.jpg": "bd72b86eec735fc4bd6faeb8b21a16f45fa2b8fd2087544ca75a0e4b59e429dc",
+    "The-Last-Fold-vertical.mp4": "8882def68acd998d429768b0ac49691a84effe507aaf3ffa6edeb62513db8228",
+    "The-Last-Fold-vertical-clean.mp4": "7241f9ecea6f9800f1487a9da822625a1dc9a30859b04783f01439e5ca57c4ab",
+    "Edge-cleaning-15s-vertical.mp4": "24d3b18d94f27afac322c9a01adb907e9524b30f0765353317b60fa6fdc007ae"
+  },
+  "result": "passed",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "mobile": false,
+      "defaultShape": "wide"
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "defaultShape": "vertical"
+    }
+  ]
+}

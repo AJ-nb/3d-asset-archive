@@ -1,0 +1,48 @@
+{
+  "wide": {
+    "virtual_last": {
+      "cx": 0.4448,
+      "cy": 0.5375,
+      "width": 0.1604,
+      "height": 0.0889,
+      "pixels": 3017
+    },
+    "home_first": {
+      "cx": 0.4256,
+      "cy": 0.4948,
+      "width": 0.1875,
+      "height": 0.1963,
+      "pixels": 8739
+    },
+    "home_12": {
+      "cx": 0.4327,
+      "cy": 0.5263,
+      "width": 0.1729,
+      "height": 0.2019,
+      "pixels": 8112
+    }
+  },
+  "vertical": {
+    "virtual_last": {
+      "cx": 0.4993,
+      "cy": 0.403,
+      "width": 0.5,
+      "height": 0.0896,
+      "pixels": 9227
+    },
+    "home_first": {
+      "cx": 0.485,
+      "cy": 0.4288,
+      "width": 0.5,
+      "height": 0.1656,
+      "pixels": 19359
+    },
+    "home_12": {
+      "cx": 0.497,
+      "cy": 0.4575,
+      "width": 0.463,
+      "height": 0.1719,
+      "pixels": 18146
+    }
+  }
+}

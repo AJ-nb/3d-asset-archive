@@ -1,0 +1,50 @@
+[
+  {
+    "shot": "p2",
+    "layout": "wide",
+    "edit_frame_one_based": 38,
+    "source_frame": 67.5,
+    "luma_ssim": 0.99031,
+    "rgb_mean_absolute_error_8bit": 0.723
+  },
+  {
+    "shot": "p3",
+    "layout": "wide",
+    "edit_frame_one_based": 38,
+    "source_frame": 103.5,
+    "luma_ssim": 0.93967,
+    "rgb_mean_absolute_error_8bit": 3.013
+  },
+  {
+    "shot": "p4",
+    "layout": "wide",
+    "edit_frame_one_based": 38,
+    "source_frame": 148.75,
+    "luma_ssim": 0.97399,
+    "rgb_mean_absolute_error_8bit": 1.181
+  },
+  {
+    "shot": "p2",
+    "layout": "vertical",
+    "edit_frame_one_based": 38,
+    "source_frame": 67.5,
+    "luma_ssim": 0.98954,
+    "rgb_mean_absolute_error_8bit": 0.553
+  },
+  {
+    "shot": "p3",
+    "layout": "vertical",
+    "edit_frame_one_based": 38,
+    "source_frame": 103.5,
+    "luma_ssim": 0.97111,
+    "rgb_mean_absolute_error_8bit": 1.419
+  },
+  {
+    "shot": "p4",
+    "layout": "vertical",
+    "edit_frame_one_based": 38,
+    "source_frame": 148.75,
+    "luma_ssim": 0.9826,
+    "rgb_mean_absolute_error_8bit": 0.895
+  }
+]

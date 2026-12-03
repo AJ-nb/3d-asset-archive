@@ -1,0 +1,2362 @@
+{
+  "archive": "optical-vertical.zip",
+  "bytes": 74565673,
+  "archive_sha256": "fe2adca280c8dea0ebc82cf5e328db3dc522cff50b83ed1746d9d6c51b0a96a9",
+  "inputs": {
+    "work/optical-source/frames/vertical/f_0049.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 145797,
+      "sha256": "01fe9edb6e2c6432a30dd8ca216e0c80e4ec7f3aab9cf454a751178d43dbeb93"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0049.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15948,
+      "sha256": "b01c3a965a975138f3855343c7129b7b65d29c7d804ff75052c37ec9ae22dbf8"
+    },
+    "work/optical-source/frames/vertical/f_0050.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 145605,
+      "sha256": "cc150bbbd579cd3f35cbf1034450c1c2947eec9246017fcbe8841a061cf2770b"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0050.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16042,
+      "sha256": "f196f59eafd4047756a1c87e8df0491482dcda9fd7843d0e9adc1d7fe3d9f2ad"
+    },
+    "work/optical-source/frames/vertical/f_0051.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 145567,
+      "sha256": "6da3eefa1bd28d4f40e32a9f5ddfa0ccf821ef4cd1226fa64185379865dae5d1"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0051.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15935,
+      "sha256": "fbe023a487a35252ee92b9a3827521525794298de1f62b8f27869ccbb8daa15c"
+    },
+    "work/optical-source/frames/vertical/f_0052.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 145886,
+      "sha256": "c9a4d115d4f2821939bce1561f0f13c6bf0dd896aa790b95dd0c4320115bc337"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0052.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15310,
+      "sha256": "5bd956bd7f1300445b05c727c2714eb370c5a7d7e9b7830614d16cc8ac43f0c2"
+    },
+    "work/optical-source/frames/vertical/f_0053.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 146693,
+      "sha256": "1ad79e22eb371751c32f60ce224498388042de8289f0c4150f84b742df4b4d1e"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0053.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15534,
+      "sha256": "a4a0d7ce0d3138b9b9c401d1725677759859c185d068f6ff182d033408322f2e"
+    },
+    "work/optical-source/frames/vertical/f_0054.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 147013,
+      "sha256": "40a58d7af4f90d761e48dcf77200ae46b3ffc348fd3c0576cb8e7291ae92aee9"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0054.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15472,
+      "sha256": "12b0cf530b5d0ec21301c7d5da107f47e4ad052ab4789324dfc0c4834a59c10c"
+    },
+    "work/optical-source/frames/vertical/f_0055.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 147534,
+      "sha256": "4e43faccb621b0fd09d24f184ed73c3dd7ee172320c071ee251fc4a2d5b05ccc"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0055.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16977,
+      "sha256": "d90cf6d1955724df27d5827608bf808c6c0102611d76d252ca2031c779487fd0"
+    },
+    "work/optical-source/frames/vertical/f_0056.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 147989,
+      "sha256": "c6dd122cba77ef5276e39b10ede4f3bceda45a4f5919afb19a4211b2f70e4eb5"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0056.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16359,
+      "sha256": "9735be45e227ab82b48f2c1b7b1b743faed1157c90213bb38b5a92d9d91564d5"
+    },
+    "work/optical-source/frames/vertical/f_0057.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 147923,
+      "sha256": "e7beeb9a0c661d486b772b622060d62986fd0a411e96a91ca8694807b27ad80f"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0057.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16970,
+      "sha256": "f0bbe07fbd4887c7826f66eb8a671dd2b2afa6890760f0f453e6599ae538ad13"
+    },
+    "work/optical-source/frames/vertical/f_0058.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 148825,
+      "sha256": "435f169ed5e9e75152da94e0b29a17d680f2a3a8e378a65780940a805d3dacfd"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0058.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17061,
+      "sha256": "d87294d861336834d6242d405482dd086011d0fac8fae489259dbdc5ccfbe6d9"
+    },
+    "work/optical-source/frames/vertical/f_0059.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 149629,
+      "sha256": "4e2c36a11b74d94ece57d0b3938f495ef877b2577081cab00d68f2ee8889c053"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0059.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17510,
+      "sha256": "3805687e269610698fe96b5a939b49667e02237628915e5330992d1add434e28"
+    },
+    "work/optical-source/frames/vertical/f_0060.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 149165,
+      "sha256": "40d1abd3d2f1688e937dcbd9f9bce121cca365973de884facd5615cf94793242"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0060.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16899,
+      "sha256": "76968f26f47282bb9d08916fb97121cbf3dd7c3738f233f710f460b9df10c4d4"
+    },
+    "work/optical-source/frames/vertical/f_0061.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 149567,
+      "sha256": "f78f01a3a770f44f93b909dd33197ba12dbe8c40c34f0dac582fa08345030701"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0061.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17496,
+      "sha256": "33b3c788ad127baea63590d30b03dc5429c4050ea6f0ebad8b20c9f20564a812"
+    },
+    "work/optical-source/frames/vertical/f_0062.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 150450,
+      "sha256": "252beb301079c2ae57b402d0d857158cb42263c218b33afa237fd0984941ff2a"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0062.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17354,
+      "sha256": "a6a3dd5419c7f5aa8fe1e0206ecfe2761a5b0c1ff76c5d4c8f65d049d40dffe2"
+    },
+    "work/optical-source/frames/vertical/f_0063.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 151438,
+      "sha256": "13ed92d284b7c83513567f132b914902364df68785cbff1e18d14de229254eba"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0063.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 18042,
+      "sha256": "06bd5b90c2a676dca7ee4bfb4b9d95f8707f7767b344746559013aeae6e70fe9"
+    },
+    "work/optical-source/frames/vertical/f_0064.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 151985,
+      "sha256": "a850cf8aa85adf6de05834efd5e4be4fc6d459443df34d5dec32f90ae28ee2ad"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0064.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 18747,
+      "sha256": "ef0157e9bf7f98753c1f1076888516874ff6a48927013ce782545aa630b1cc5c"
+    },
+    "work/optical-source/frames/vertical/f_0065.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 152751,
+      "sha256": "3bd1b5392c2e0d0ab912c7f5661a0824e0fbc3fcccf313a37dd044c0388dc4d5"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0065.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 19170,
+      "sha256": "3602dd99400adbbea7a75f881b71ed448bf032f72f6aceb6c37186082f504588"
+    },
+    "work/optical-source/frames/vertical/f_0066.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 153267,
+      "sha256": "bd61273aca39f59b38d432a91dd4d7d68f39303987c0d671737f7dc2f64639e0"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0066.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 19294,
+      "sha256": "f309fc9ccb4ccde01ecee5b9fb624d3eecc9aa680b92257f3deba031ca11e802"
+    },
+    "work/optical-source/frames/vertical/f_0067.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 154064,
+      "sha256": "f353a7c91fac4aac152a6a3d55a0c0637512ac9138a9da5e4201fc9120b04061"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0067.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 21191,
+      "sha256": "21c5e0bc7894e759b65c7d3ff795fc5477871e66d74e28ad5d8cb74fba6d9572"
+    },
+    "work/optical-source/frames/vertical/f_0068.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 154173,
+      "sha256": "e066ee95e6d358c20ba44613477ab3fc7aba87eef927965035b60c88e20764a1"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0068.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 19656,
+      "sha256": "be56ecd98d98e5935ff9d41cc0c17c039d6638dd1cd8fa57834c16550241c1ad"
+    },
+    "work/optical-source/frames/vertical/f_0069.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 154742,
+      "sha256": "ae0fbb3a25999f98e6ad3ad87e006ee0d2e95416cf7176e9b0293303fc82c299"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0069.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 21144,
+      "sha256": "0645b246c84eb82730e87937d8d393780bf9e5f71ec10af531016f9f4a61b907"
+    },
+    "work/optical-source/frames/vertical/f_0070.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 156022,
+      "sha256": "33f29c7046b5a6c1cc2efb324662aef489fdf1d5e6a6475cd38b4f5d6b8fedd1"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0070.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 21106,
+      "sha256": "93391c51793a2b887913523c45973fbaf41fb276fed8ac1cc36ae2bdaaf0c669"
+    },
+    "work/optical-source/frames/vertical/f_0071.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 156325,
+      "sha256": "a52079ddfa001196ac10f5756b7b04f948018d0c2350ae2f56560f5d03e3f38b"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0071.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 20527,
+      "sha256": "92deafe28b86a2a30f6c41424c442a116b8cea3febf21a897b428fcd192d1f0a"
+    },
+    "work/optical-source/frames/vertical/f_0072.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 157381,
+      "sha256": "d84d034aeb42eb5dad01ca40dc06d626358f3f4e0926b7f5794ac91b5e249c79"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0072.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 20732,
+      "sha256": "b7eb8e1157df74cb2fd7134095434c37ce1f0efd01093d481e004826aa18c3cd"
+    },
+    "work/optical-source/frames/vertical/f_0073.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 158736,
+      "sha256": "71871f1aa3df900fd5f2112c41c5b18da35a25345f358229d3a1067788da3def"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0073.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 21089,
+      "sha256": "07a265436e962e4d853001799a9759a06e4836717b9fd6364b63581708749570"
+    },
+    "work/optical-source/frames/vertical/f_0074.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 159312,
+      "sha256": "c00dbe66b5ec1316b6e339ccd383f953f9a0941ac5d5a5b4803b95a5013eeddf"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0074.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 21818,
+      "sha256": "1f557351486b50c701e700fd9ba5e89f26314f5f6a1ba5c6678a52be10914293"
+    },
+    "work/optical-source/frames/vertical/f_0075.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 160107,
+      "sha256": "c7efd0ef2e2cc9c20c2ecc1f76de1d4198400579a12a8d02d071e382542a39f2"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0075.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 22502,
+      "sha256": "f1adad042f4ef201ac34c2d9dc2e7e371813601b1e9556e8bc6dd09344444ca2"
+    },
+    "work/optical-source/frames/vertical/f_0076.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 161358,
+      "sha256": "a20749271045ec2322e157b39e8ac668f174623c2cdcde2679ea27755e879303"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0076.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 23775,
+      "sha256": "e55b80f579ccc39029d73492d20b7b80395b0837f0db38c9d076e35233749002"
+    },
+    "work/optical-source/frames/vertical/f_0077.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 161770,
+      "sha256": "15a3fc47f18dd011b2f553fdc798e0a8b8a90a760476db0dbcb32945bea2e2a3"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0077.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 22814,
+      "sha256": "31e1f89b7855e3734ab8627e09a223777f5bc24c42175629c145b73950f474e5"
+    },
+    "work/optical-source/frames/vertical/f_0078.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 162032,
+      "sha256": "65204bd799e6f8eba73f0b0aecd54bb953b556abbf2492b4fc07cf7a27c9f75d"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0078.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 23198,
+      "sha256": "246c9440410f4ae8446c2d9f1046fa60168951df5d90d8698b1db0305460c741"
+    },
+    "work/optical-source/frames/vertical/f_0079.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 162323,
+      "sha256": "8d9e2b687b29daeee330eb186af14825fa02d3508c39d5d7cd0727636e64c44e"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0079.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 24048,
+      "sha256": "2d3ebd535fb519ebc4d81909db148cdb343c5bb18abe81513c535c356f950810"
+    },
+    "work/optical-source/frames/vertical/f_0080.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 163073,
+      "sha256": "a112bf88507d1921b4caa732a5099d506833de9ecc1310a7e7f481d35cadf0fa"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0080.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 24121,
+      "sha256": "ec49b6a45b08b47edfef2fa4016b75705a6bea8c34c9b630afd6a74113b1adf7"
+    },
+    "work/optical-source/frames/vertical/f_0081.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 162977,
+      "sha256": "ca1cbb1fd8b07739df348b5c3e7ab8afd7fbbd92531b08d62cf9b4f29fcd7c95"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0081.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 23697,
+      "sha256": "fa1fe74f6dfee40be7e9eb9460547a9bd88b9a9fd47479323e5f767aff7ff47c"
+    },
+    "work/optical-source/frames/vertical/f_0082.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 163111,
+      "sha256": "7ef2591cf80361f229a753ff528fa6b77158c4e452a6d67c3320d62697bb48a9"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0082.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 23800,
+      "sha256": "893b37f7de80144875b322521d5d21252d1cfb52b3b3f19fb67148e53c9a0785"
+    },
+    "work/optical-source/frames/vertical/f_0083.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 163305,
+      "sha256": "3e1085690fd0230256c44f30cfdcd34ae898c0902ccf07f0c2d88392a035cdf9"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0083.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 25089,
+      "sha256": "7f687dc3c52e050088b806d5ef5db69f2359d858c883d5e1bd8c48ecbb185c22"
+    },
+    "work/optical-source/frames/vertical/f_0084.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 163614,
+      "sha256": "c74c9a34b88b08fe9ddb66eaa509c2bc955ebca1508cfac4d795083e0d4e59af"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0084.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 24312,
+      "sha256": "dc6ac2c01520fd1cbcbca7425f0c59f5245f7694057eb940d6959380e43220b2"
+    },
+    "work/optical-source/retime/p2/vertical/f_0002.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 188372,
+      "sha256": "2f0fc8ac96205ea562db67d6f15dfdc617a14e105d1538bee14ff85bf418876d"
+    },
+    "work/optical-source/retime/p2/vertical/f_0004.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 190123,
+      "sha256": "f1e2f3b301312f25fdee4dfd726355b5adaaf002138b6d04706414755a449bad"
+    },
+    "work/optical-source/retime/p2/vertical/f_0006.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 191614,
+      "sha256": "4fe97235e076952c98fc52e4aec66833271d3ab4975c7e7f0fefaabb80a4d6e1"
+    },
+    "work/optical-source/retime/p2/vertical/f_0008.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 194243,
+      "sha256": "9552254b7e6eb9a6fa32b1f0fb7369bc34fc488a13405d99701028d306d800ad"
+    },
+    "work/optical-source/retime/p2/vertical/f_0010.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 195417,
+      "sha256": "8977dcbcde981539614623b8a15ac880e3f80e2150eb7a10db05e13db0c115b1"
+    },
+    "work/optical-source/retime/p2/vertical/f_0012.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 195940,
+      "sha256": "9557018d995de5eb1d132fbc21baf37ca6d44c3dc54687a306cd4e7611287d91"
+    },
+    "work/optical-source/retime/p2/vertical/f_0014.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 196863,
+      "sha256": "1bb77ad0523d3394708a1a14ffb58397185bc9b77af86342bc144de770cd6b93"
+    },
+    "work/optical-source/retime/p2/vertical/f_0016.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 197487,
+      "sha256": "dddfd65e5ecdb1982cba36694165e3d70fcd5a5e31ffba952a9cf46bf409f360"
+    },
+    "work/optical-source/retime/p2/vertical/f_0018.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 197878,
+      "sha256": "b71a10230c73645f11fd3bbddaf669cf855c04c77b9285094e7b9caf74e51d54"
+    },
+    "work/optical-source/retime/p2/vertical/f_0020.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 199509,
+      "sha256": "4f1630dcd6acc9cee40a24c16bd086a477b23bea6dd23ab4f052ef7ecccc9be8"
+    },
+    "work/optical-source/retime/p2/vertical/f_0022.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 200245,
+      "sha256": "aede5d51a34b6f891917aaa314589ec6d5389ac19b2478334cdf63c175ee9cfc"
+    },
+    "work/optical-source/retime/p2/vertical/f_0024.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 200521,
+      "sha256": "6a27e8d6214cf10ab15e46881a8576efbc29397899d7e2cc1b5b862cf5027e5c"
+    },
+    "work/optical-source/retime/p2/vertical/f_0026.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 200648,
+      "sha256": "4d6c55ac55dbf229f7be1e18e122b7e27d042f049da25da4eca723383a9827af"
+    },
+    "work/optical-source/retime/p2/vertical/f_0028.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 200910,
+      "sha256": "d864326b41bb13220207cf6a84530dfbba119064e0fc50f89a936f3eb76c4439"
+    },
+    "work/optical-source/retime/p2/vertical/f_0030.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 201532,
+      "sha256": "2115cfa0adf20fa3f1c905d885fadaa285fbc5927a8ca6b18bd709f9bd4a6f46"
+    },
+    "work/optical-source/retime/p2/vertical/f_0032.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 202181,
+      "sha256": "3cf463dfc6549af5f5d644c2e86c9d3bcb4ce3f49f60faf6727cd93fdc492fa2"
+    },
+    "work/optical-source/retime/p2/vertical/f_0034.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 203349,
+      "sha256": "3f96e61085cb9a2491d92ad303562b28b6d517acbf871c86cef81a9080cdd946"
+    },
+    "work/optical-source/retime/p2/vertical/f_0036.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 204036,
+      "sha256": "0a2612112c2399025d2616d392c14536f906f0732ed9d3def206fb8e22af6556"
+    },
+    "work/optical-source/retime/p2/vertical/f_0038.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 205055,
+      "sha256": "6012de4a2e723d137f4707c10a9ec20deeaf225c7e75c751f77813ab7154e98d"
+    },
+    "work/optical-source/retime/p2/vertical/f_0040.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 206114,
+      "sha256": "9d0ecdaff08b3929e4d85f74926c81ab48bf8a34b5beef30ed16268445060b12"
+    },
+    "work/optical-source/retime/p2/vertical/f_0042.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 207549,
+      "sha256": "5c665dc10cd1e5e0ef51633ee4c44437bbc720e3cb8c876411237bbd252d93da"
+    },
+    "work/optical-source/retime/p2/vertical/f_0044.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 208350,
+      "sha256": "7d77387229f97d9b7f9b71dbc45e40054fc05d47651703a59c041360368e2110"
+    },
+    "work/optical-source/retime/p2/vertical/f_0046.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 209911,
+      "sha256": "68cf19d88dd44f760618dbbae973b5dfbad1df5452565f9615bedbc2eae04aa7"
+    },
+    "work/optical-source/retime/p2/vertical/f_0048.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 211146,
+      "sha256": "53d10fb52ccef4bddbbf0876f77dce16671c8e8b56c492a75f259b0511914673"
+    },
+    "work/optical-source/retime/p2/vertical/f_0050.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 211716,
+      "sha256": "b57fa67121f2ad399168d77bd2a8089735805077bea77f55eb921f03db61d6c4"
+    },
+    "work/optical-source/retime/p2/vertical/f_0052.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 212826,
+      "sha256": "404606f0d84bba6645c769638c768cac9c11acc5ada469876f63acd7e3a4eddb"
+    },
+    "work/optical-source/retime/p2/vertical/f_0054.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 213560,
+      "sha256": "9f71c6a75986090c96bfa10fcb2189030506f73d8d6af4a59e56459e0167b500"
+    },
+    "work/optical-source/retime/p2/vertical/f_0056.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 213916,
+      "sha256": "ecd86a7f7bdffecf0a08ee45c09dc8f9a1ee7c97149c63b3bb608d7f2afdd39e"
+    },
+    "work/optical-source/retime/p2/vertical/f_0058.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 213701,
+      "sha256": "8d8aac61a0a1a690f0b5571233b631694cebf11bac6ebc23c5961d6c05bbc6ee"
+    },
+    "work/optical-source/retime/p2/vertical/f_0060.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 213591,
+      "sha256": "d5ba23d085c29bd86a8b5df4b729c4c05d76245262ab18fec7460a7a408cc6e9"
+    },
+    "work/optical-source/retime/p2/vertical/f_0062.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 214117,
+      "sha256": "17a222f6dc48f23b0bbc7b41e6fd917fdd8351fa0287ab951e8c06a3d84edb61"
+    },
+    "work/optical-source/retime/p2/vertical/f_0064.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 213159,
+      "sha256": "e05cdc587bfd39df5c3c74a946bb5f41e708645431f460fba709ceeed9f91b3c"
+    },
+    "work/optical-source/retime/p2/vertical/f_0066.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 211759,
+      "sha256": "776f0281f3c054300f18150752fd7d9d33373cff12cb04bf89906accca25de7a"
+    },
+    "work/optical-source/retime/p2/vertical/f_0068.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 210179,
+      "sha256": "658989c90b9329316724cb7b6af25a0e1fbde645251f5480fd483b839c4168fc"
+    },
+    "work/optical-source/retime/p2/vertical/f_0070.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 209025,
+      "sha256": "51d84877860ffadf9ff27d0c0d69f9d521312d12c1d5bfe86d0b6662effa21c2"
+    },
+    "work/socket-film/previous/p2-vertical.mp4": {
+      "source_role": "Previous encode for independent image-difference QA",
+      "bytes": 2148838,
+      "sha256": "01be815ff98f302034e645b208ce343682fda38a021873aee7fa8b5bfaa8ff22"
+    },
+    "work/optical-source/frames/vertical/f_0121.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215469,
+      "sha256": "d8a783c080752d9aca33e2cc18b8c821d43c7ef42e71c17411d6afa2b53c2750"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0121.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15191,
+      "sha256": "c558354517c470dd8e6ad4debf49be3191d351f2b77c52790d4a02911854df75"
+    },
+    "work/optical-source/frames/vertical/f_0122.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215548,
+      "sha256": "995448fea538477c36147d4f03de9cbd76c9aca0098a19c7255ca3c78bdd5180"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0122.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14890,
+      "sha256": "7d9c38e5fbf9a454bf7c7a5080d3de1d00836afa54e1591d67d18160a1e8ae3e"
+    },
+    "work/optical-source/frames/vertical/f_0123.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215567,
+      "sha256": "c5ba402546c3e2624f05387054a993bee7894c22c5c0adeb6694d8fabf6126c7"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0123.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14794,
+      "sha256": "91da092a8efe84effaaaa75500d79c9a0ba2dd0fc0c81d9a2b99d38794b42306"
+    },
+    "work/optical-source/frames/vertical/f_0124.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215514,
+      "sha256": "64c7f6236f281ef94775a4a6051c0d7b3d2fe7e9d8c4eca7ee39a616a1eb6b08"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0124.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16436,
+      "sha256": "5f1bb61f2f995e12332926659cbd3abfeecb0d121d99e5a982c54425b7f549ee"
+    },
+    "work/optical-source/frames/vertical/f_0125.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215330,
+      "sha256": "547a9813f4c9965cb3d9407ee6b8f224d370bcc1c63fd6ba7ad653ee4fe85b71"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0125.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14651,
+      "sha256": "6eaf2870f93b9fdd4e46fb2676428ee64b6eeaafad0745abf60ebb5ce3f84a15"
+    },
+    "work/optical-source/frames/vertical/f_0126.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215288,
+      "sha256": "674fd7c8465773bfa392518ef9bd06ed70c525ae0f7e2fe7f7a402cfe1e323b2"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0126.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14836,
+      "sha256": "eaa168aa5493e1af9705b7f66580f9d4681bb2542b89761a014d263f55decf2e"
+    },
+    "work/optical-source/frames/vertical/f_0127.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215339,
+      "sha256": "b627571a4297be024d4ca20280b7c7b8903ea068adc003369da42bc31e1d5bda"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0127.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15554,
+      "sha256": "d669df6efbeead701c6692a916b613c72003b13955ecab78fea0c676635805fa"
+    },
+    "work/optical-source/frames/vertical/f_0128.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 215487,
+      "sha256": "c4c997b07a82a97c57caecf6b5b8ea9a12d487ca615cf728c6ccc288dee3d991"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0128.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 13974,
+      "sha256": "447d28fdb4090cdf43f5b0104ecdb3321791a2d7fa2e9d51a35835b4ae7182d4"
+    },
+    "work/optical-source/frames/vertical/f_0129.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 214936,
+      "sha256": "f8430959cdb4d2e1d7aec571545c03c3462368f58507d321afd2bf4e77ba6301"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0129.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16139,
+      "sha256": "89500e0867bc48a328923d0a21d8d5e1566b8fa2a7516441f8fe8cf76888a451"
+    },
+    "work/optical-source/frames/vertical/f_0130.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 214478,
+      "sha256": "080c83b47e3da1dd8349f7a5c72d75524eccdf434571bc83145cebd3b1ca6b65"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0130.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17940,
+      "sha256": "3a506c20c876848ba38f1572d09a1beee10b264ddad729f0f5985c65ca9ec448"
+    },
+    "work/optical-source/frames/vertical/f_0131.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 214373,
+      "sha256": "47f80dd7ef3fc6e69d9f83f0e51191afed7aac4cb71c3a5d20d760c55064a344"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0131.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15245,
+      "sha256": "b2dd0174e99d0f0909ab714bf6033be51a03fabc9e09c6095388f5b747363679"
+    },
+    "work/optical-source/frames/vertical/f_0132.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 214773,
+      "sha256": "a21e83042d0a287528bb7f5a93e1b7f9cf2ab34b813b32ef574c8128baa7fc4a"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0132.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 13952,
+      "sha256": "74f7dee5cfdae4889b2486c9d78f1027d90a8c92e592b0c242231ade0bb7ec32"
+    },
+    "work/optical-source/frames/vertical/f_0133.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 214149,
+      "sha256": "8d7800a63bb34c2f24afba6adf8b6742b8abb9a9a3a628d860d68b465041eb86"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0133.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14197,
+      "sha256": "db80ac10dba37f3edabbbb1c2fc4b7245a33e30c10a8ea54c9d825d1085c1172"
+    },
+    "work/optical-source/frames/vertical/f_0134.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 213724,
+      "sha256": "a6e8645ad0b3c9f221f9e9308389c6f61d32dafcd658cb0fa47e252da0c93190"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0134.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14805,
+      "sha256": "eefbee5fad3119f0d4c15e2e4656af770e6f2490da575ced981b3e1198251338"
+    },
+    "work/optical-source/frames/vertical/f_0135.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 213152,
+      "sha256": "25c6c0d4c41d54dabd3036070dec920e6c8c515795343e5559b4fba93f8c3417"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0135.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14470,
+      "sha256": "cd2ec1e6471427fca4486f978b3a6d8951f35ea67ed754d4ea89ffc6e7c6c838"
+    },
+    "work/optical-source/frames/vertical/f_0136.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 212642,
+      "sha256": "8b114db663148d8ae4f46ad94e6eaad0de1fb4715ca4417b62e95a3ccf03f120"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0136.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17548,
+      "sha256": "72a461ebf6cfdaf27c9199ff87d070925b8395c05bb5c0aa60af76b0ad18cc92"
+    },
+    "work/optical-source/frames/vertical/f_0137.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 212138,
+      "sha256": "34880df0b316fbdcc342b7039b97fc1c3c358fa5d2deb6e8f99dd3cb85eb5643"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0137.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15307,
+      "sha256": "29fd96db2af2cc04aa5bbce2764644c22100c042b1afba007c16b7e7f37680c3"
+    },
+    "work/optical-source/frames/vertical/f_0138.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 211557,
+      "sha256": "ba7f43e7781dde4092563f4a2bdf5351f9d25d87be78a181257885d42a229b13"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0138.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15438,
+      "sha256": "2bacfd39aba3a56992e7f76437d666848290f3236a7839efa8e94cbc2f3ab3aa"
+    },
+    "work/optical-source/frames/vertical/f_0139.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 210861,
+      "sha256": "aaca86355477818e8496de07faf79fb8d247896e54568d9f2c057a8f0fac5610"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0139.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17943,
+      "sha256": "b45c7543514ba28e8d77b2259f3889823d6e956bf82d4a4f7f335c535d8440d9"
+    },
+    "work/optical-source/frames/vertical/f_0140.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 210509,
+      "sha256": "a3aac3a9b236cb0445d0ee8276bdf40754aa859dbd0a09053df9fd40730a3a55"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0140.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15401,
+      "sha256": "5c8d0166bbb60a1d8386b595c6e0f044796899c8b6d2b6fd2c02ff7457f804d4"
+    },
+    "work/optical-source/frames/vertical/f_0141.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 210197,
+      "sha256": "cba8c278cc9f0238f13e8a40173eb48783a7b945772fa64c31fbf3fa801c75ab"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0141.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14585,
+      "sha256": "1030625f9734cef1fa8bd36f7255c2a5b6c45497a265272d11ee27a1d9d70174"
+    },
+    "work/optical-source/frames/vertical/f_0142.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 210016,
+      "sha256": "bddc09a72e26c222b6ce165739eba6cd06edad7d4a921465fe4e209d5b40e35f"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0142.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14136,
+      "sha256": "00c745dc8f7f85fad15eb14dfa48bd695bb6f0fbca89142b48d7755bff0d88ca"
+    },
+    "work/optical-source/frames/vertical/f_0143.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 209775,
+      "sha256": "d89ee7435ce12a083f72701729d66cfd0a730c0c0bcc70df79e4ac9d2cc9a035"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0143.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16646,
+      "sha256": "189b2e70fa47efbe07952431e656be38ef9a4864bd1708921b35b081aa6a422e"
+    },
+    "work/optical-source/frames/vertical/f_0144.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 209198,
+      "sha256": "d6505b45b00df8ee569a119d9e2c091a5e3ae79962299c18b683e6f33bbb35e4"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0144.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15618,
+      "sha256": "f2c93b16ff1c33aedafd9faffdfe3b0b0ddc89408d02c2239d86bdd3a22f2188"
+    },
+    "work/optical-source/frames/vertical/f_0145.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 209052,
+      "sha256": "78295d0758a94f1a919836a2898970ac066ded132e007492db44608358b4b8f0"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0145.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15678,
+      "sha256": "2b9aa388111255b6da10cf08147e813bd6ce1af9d22f7828b1a0454a2f7303b7"
+    },
+    "work/optical-source/frames/vertical/f_0146.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 208956,
+      "sha256": "469e865f3c9e7d14d4e244698ea98e6b6783d484b22e2c254f149805b08d92f0"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0146.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15344,
+      "sha256": "d40bb20b702a752e10fb96875d3d185091b4c488f12e1efd882a80d22d8e112a"
+    },
+    "work/optical-source/frames/vertical/f_0147.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 208702,
+      "sha256": "a86462978c80b5c51b42ce961791a11be0ca3853451d2e01fb8482d9c03e1ff9"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0147.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 18122,
+      "sha256": "2e51e60334cba34c52a5c1cd3754e820213b2f3054893e6c07f36616af256a3f"
+    },
+    "work/optical-source/frames/vertical/f_0148.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 208578,
+      "sha256": "fd2d324e0a713e2e9c1198725cfcc3d74001d7cdbe9b7f9521b539f27e95f322"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0148.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14884,
+      "sha256": "c28062ee1cbace341d3ac5d6932ad700a0b4c2e1686f4a492b602c1b227418a9"
+    },
+    "work/optical-source/frames/vertical/f_0149.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 207720,
+      "sha256": "96dcc7b08711eca7cb47dedf9448b0c9d55603cf9a0b6c7919a3bc4173ce8804"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0149.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 18923,
+      "sha256": "3148289ae840a2761ca7f9eb19d0fc06c5af2fdf80aab41abf30bb38c6d50320"
+    },
+    "work/optical-source/frames/vertical/f_0150.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 207285,
+      "sha256": "3f42fe36c372772447fbca86b88b813dc0e5610711e2932eb0349ef605b1b34b"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0150.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16100,
+      "sha256": "5dc0d6cf93a6367fbaf7470d5ea530fa6ebb9446e631b472fad75a218c39b3ed"
+    },
+    "work/optical-source/frames/vertical/f_0151.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 206744,
+      "sha256": "fcf7f8180e99171655dcf935aecb9bbb046f07f8df16de2929cd9e3e79a23b5c"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0151.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17684,
+      "sha256": "1853dfed3b4b8c9576a6466df416ea8f02105abb50ee20521f513473458eca8f"
+    },
+    "work/optical-source/frames/vertical/f_0152.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 206396,
+      "sha256": "d0c76addac528a6d2d9db838ab6214f5148e165c520d005b3d8f7a6cb9bc2020"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0152.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14783,
+      "sha256": "418ecfc2cb2f1a3d79f9536583e4b0b3bf73ec7bd76d0768e3e5fdf4f10fbd34"
+    },
+    "work/optical-source/frames/vertical/f_0153.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 205433,
+      "sha256": "acd42d2f9ef3d0c097cf845658567dffc047d4b61303a0ef54f87b44cebc9c94"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0153.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17096,
+      "sha256": "6a661fbf88ddab3542f7a9fbcc5311d22cd62e5071ef2d75cbc21412b9786014"
+    },
+    "work/optical-source/frames/vertical/f_0154.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 204569,
+      "sha256": "c0720079def084927a792c9ba6e208f5fadf09f656d46b855c4aa13a0b9c7936"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0154.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14300,
+      "sha256": "a5397b8109a28ada49cdd5a34a731b8d94753ba28c620e2c782d688e6ad2fead"
+    },
+    "work/optical-source/frames/vertical/f_0155.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 203718,
+      "sha256": "a8ece88a39a5fd6dfc32e3500eb8a7c88d73ad27f751ae13db5e2dac4ec9b692"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0155.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14540,
+      "sha256": "c18ed91f5826c1c142d092f276e561fc7f110d990bd7dedd742cea054c0d04e9"
+    },
+    "work/optical-source/frames/vertical/f_0156.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 203750,
+      "sha256": "a3b0df565a963a9870c739ee74ea4c27cddfedc803642805a1b5a1112df0b9f9"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0156.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15148,
+      "sha256": "58709d3469aff019c23d901d75e66711ed3583f30012f48774a12c23bd2a7479"
+    },
+    "work/optical-source/frames/vertical/f_0157.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 203522,
+      "sha256": "0fe4b03a41c77f9d71ed6702b0732e8932227ac07af72d9ef680d0588101d32d"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0157.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15189,
+      "sha256": "4af5002606dd22f3f4dd86e1377d65b0d20ac9dcdf783e205f254ecf553615b1"
+    },
+    "work/optical-source/frames/vertical/f_0158.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 203326,
+      "sha256": "ce15cfaa5721de51c73e38ef00ae88114bc1381599500e5e45f609b6cdd960ad"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0158.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15623,
+      "sha256": "798dcb04fb7a86e2663016804edec1b1fe2a17563bfe9137328f3383ff2a1508"
+    },
+    "work/optical-source/frames/vertical/f_0159.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 202636,
+      "sha256": "422aae203d6c458607b5d3e2d327bfcd5f6607852c3ed4601d4aea405b955415"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0159.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16529,
+      "sha256": "03892fdcd4505eca3ef89a9b3e75a853d68e848c37fb43d00bf8c33b99e4bf1c"
+    },
+    "work/optical-source/frames/vertical/f_0160.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 202822,
+      "sha256": "f40f72e5aa2f43f0cb0da3ebc0db68b4cdabf462a7caf3670248498b518683c6"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0160.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15583,
+      "sha256": "bf9a83f081863cc3f7b19d9d7fbb66cc52025096c31ece269d85a260a575b5cc"
+    },
+    "work/optical-source/frames/vertical/f_0161.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 202819,
+      "sha256": "1a07d324f65bc941a27a75d4f622a10c9a21f6756068f900aef047e412e69ab2"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0161.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15228,
+      "sha256": "334bcc82a4eb83ee020055d82be68cecb62afe6761f1e32097c62c2cc89a610c"
+    },
+    "work/optical-source/frames/vertical/f_0162.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 202051,
+      "sha256": "71c296dc101c8236016e7ea1f9391dbd61db27afd7c5579674061d8fc6dd5399"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0162.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16700,
+      "sha256": "1857692e5e639a6d4c6abaa999c9f100ea277ed3a2a82b692a224b724d832468"
+    },
+    "work/optical-source/frames/vertical/f_0163.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 201525,
+      "sha256": "4dc877ef3b7f5c1951f2f116d7f4f1ffbcd48ede5b611e37a74bde0d66b536e5"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0163.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16707,
+      "sha256": "4f760c61cf81913c9e8df9c11af0ceecac32c9d5fdda72659a96e9de6a45d45e"
+    },
+    "work/optical-source/frames/vertical/f_0164.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 200990,
+      "sha256": "8830e417f274000cacfd4c4bba029803f2e29a5d340f0b96318b701c069c470e"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0164.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15652,
+      "sha256": "14a9604a2f6fb1fc74992e7436f8facc4c0dc697031d85363ef782a4d9b7bedd"
+    },
+    "work/optical-source/frames/vertical/f_0165.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 200927,
+      "sha256": "88666068cc488857553b93ed6264e48dfb5c075206e9fbe75a88e25b315b8f1e"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0165.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16870,
+      "sha256": "897f7c957a99d4bdec0dc2b2615e7ed1d41d295c0f11aa54f0e0e3333d3a7c41"
+    },
+    "work/optical-source/frames/vertical/f_0166.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 200261,
+      "sha256": "037e875b28af8440c25e7eadb49d2ed0b418b464d41119eed107aa754102c028"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0166.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14638,
+      "sha256": "0ebca39090d04cfe99293fc8894a33caac70db25a1cc46b7a7b2b0e009e3b56d"
+    },
+    "work/optical-source/frames/vertical/f_0167.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 200343,
+      "sha256": "8b300de98eaf23ecf6d0e2c8cb5a3f899597ea8d90990cfcf0262f028cd51766"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0167.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14701,
+      "sha256": "c6608fd928b822b4595a626f91c8f1c6de74adc3b8cad407220358b33a78ab28"
+    },
+    "work/optical-source/frames/vertical/f_0168.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 199672,
+      "sha256": "2489c89bcf1e8e0f2170659c2145df5c1209fde71a8abdd84d34da298ffda58c"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0168.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15041,
+      "sha256": "13c186ae14e8cafec7759f5260d04c9f090d8d339000289a4c5545257c0ccd27"
+    },
+    "work/optical-source/frames/vertical/f_0169.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 198804,
+      "sha256": "988d07fa40036f5ebb10503ca38ba84a70449a36cf1e9a13df18fbef7f61e7e0"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0169.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15157,
+      "sha256": "89da90cdae3748b42c6baf147ac57278e8593333f1c9f67ba47d15d7006d2f83"
+    },
+    "work/optical-source/frames/vertical/f_0170.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 198388,
+      "sha256": "01020b03baf3d590a12aa96656274d1b35fe3f008379a9dd0315d167974e4615"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0170.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15467,
+      "sha256": "a3c4da5d49fdbbda32758372b2c909acde84708a3119d8debe6ba3db681399ec"
+    },
+    "work/optical-source/frames/vertical/f_0171.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 197681,
+      "sha256": "77aca6a0a20112b2ed822592a368999133ccb287a43ed116c6c4bbc932139cc3"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0171.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14663,
+      "sha256": "0ff2be1d491cec9799ad005aad842c0337a93de93697dd481bb5fa258d600f11"
+    },
+    "work/optical-source/frames/vertical/f_0172.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 197387,
+      "sha256": "c941b44d72c574104647e2d61f6f9e1660a4dd6e2fc097c87a579acb053d21aa"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0172.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14690,
+      "sha256": "b0611f651242edffc5ba22c8c20419293e4e608d7d6baac6d1675044fc8ba3e0"
+    },
+    "work/optical-source/frames/vertical/f_0173.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 197287,
+      "sha256": "d880d80bd9e9fd387db74f60f151be60f133890a9bc55b5172ada082603bc85b"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0173.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14202,
+      "sha256": "694215fc7125f4091ca865cf16abf3d08db224d6754ba2bf81bd4ac90436b129"
+    },
+    "work/optical-source/frames/vertical/f_0174.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 197079,
+      "sha256": "e8ac84cc075d4ebe2c00ef33d7add1252f274edf240501a3e8ad91637d614e3a"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0174.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15357,
+      "sha256": "fad95440af71a4fb8b3cf721edf97f7d960b591405e306d53b90177b35c680a5"
+    },
+    "work/optical-source/frames/vertical/f_0175.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196801,
+      "sha256": "a674bcc957b5ee7404ab2e3425462a388874b9a5dfda2b2c3cee060464efc056"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0175.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15496,
+      "sha256": "df1beb334011ce9f029f4c9329cfc9eba3fc5cb7840a947fc84b20a58cbfafcd"
+    },
+    "work/optical-source/frames/vertical/f_0176.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196382,
+      "sha256": "ac54a9a2e2658b110c64ef4e9e553eac49c39b67bd5fbee0a5e897015f5c216b"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0176.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 13930,
+      "sha256": "6f5231d02bd01b06a98a29836f6a4e504fa92db96066f4d0af73ac417d33b927"
+    },
+    "work/optical-source/frames/vertical/f_0177.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196040,
+      "sha256": "332291c3ebd96b8b2c4f2d0ffaf3a8e881797b52f6f405e3dca83d364dd35a61"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0177.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 17129,
+      "sha256": "1a35e577d3713b2335af80da94e284f8a933ec47dba6b64a5f6b15d11454d791"
+    },
+    "work/optical-source/frames/vertical/f_0178.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196309,
+      "sha256": "812c6e68f02e72b16adba6cbae99031694ea4c665e0eb1051a22323944590d07"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0178.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14787,
+      "sha256": "abc4257e48a26e5f860c7787362bfa7595d14cc29f904b3e9aea91235dad9194"
+    },
+    "work/optical-source/frames/vertical/f_0179.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196227,
+      "sha256": "fa8cb239977d5ecd7c74a1f8e814081b86f8a1e5e7e8dba20a78d83a1d05f397"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0179.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15491,
+      "sha256": "8bd63f16fb16f43fd66d66f5f203251e8a1dd34911adebe247ae4138f1ca7583"
+    },
+    "work/optical-source/frames/vertical/f_0180.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196302,
+      "sha256": "adeff7d4805842a6b4d1b3788b1b0ba275a780fb3583562305d2fd26daf23dbe"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0180.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 16311,
+      "sha256": "f4a780d92085f70850065d3a5ee62e469f49958b1b063f38fce8f2366aee6d1f"
+    },
+    "work/optical-source/frames/vertical/f_0181.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196507,
+      "sha256": "7b4c677199fa68371cde27f303599c8147bc259f75beba4fbc8f0714d03b5a43"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0181.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14120,
+      "sha256": "b09dd8c16b7454fd53e1fa94e8945d3aeba797a5a2770ef1ae4a2b034c159bea"
+    },
+    "work/optical-source/frames/vertical/f_0182.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 196550,
+      "sha256": "c8255fc794c95bdb8bece5c31197424d62f4d426c488c4d0cde76571c5ca0215"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0182.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14449,
+      "sha256": "34105abb421cb9d59c199351714b3a1e04de70985275699ecdca4362f4be1156"
+    },
+    "work/optical-source/frames/vertical/f_0183.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195766,
+      "sha256": "dd5c9e6b394eda216961a62b6634c15b619637e8ca15078122a4dbe5c25bffab"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0183.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14470,
+      "sha256": "a2e7c2cc56cbcf840cec9d3bed9c99487abbadef63651699c755df4a69c46ac9"
+    },
+    "work/optical-source/frames/vertical/f_0184.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195436,
+      "sha256": "a08e28c99b131e12528f9668932a4ea3583072c29eac1cb96727c6f4105dac36"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0184.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 13239,
+      "sha256": "193a88850ed8d78d64c523f060f309b779a6905b49d7a4133ce96f5c2c93ae2e"
+    },
+    "work/optical-source/frames/vertical/f_0185.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195771,
+      "sha256": "794b4655a2966e10cc0f97ab6e1324efdfd44277568d664b4990704e0579adbc"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0185.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15000,
+      "sha256": "2b307cda43f00fb83cc62f324559837c487fbb802f2faf2ee5e67145e5e6b3ac"
+    },
+    "work/optical-source/frames/vertical/f_0186.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195772,
+      "sha256": "147fb2c186aec89ab98e05da3df3f051d73819a44cf46612ce5f20199d110ff3"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0186.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14951,
+      "sha256": "758d469d7bf750f5720418d9f64f2ebb87b9e3a4afc77cc44ee07b08c3dad7cb"
+    },
+    "work/optical-source/frames/vertical/f_0187.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195576,
+      "sha256": "17348c3c8e04ac7d94aa9949c7d64ffbaf839876c8038932ded3e97b9ef08130"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0187.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15226,
+      "sha256": "c83d31396e13ea6dbee87aba0e4249221eeb9ee12b2384fb2fbe6dc2b5978c52"
+    },
+    "work/optical-source/frames/vertical/f_0188.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195848,
+      "sha256": "bed222f0fcd4874668a13d19bb3e04033b74daf5c154b95a9e6da8778d416006"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0188.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 15931,
+      "sha256": "d20c6f035169c0a62ddcb17500bb6a96997641b2adface71694535ae3ddc247d"
+    },
+    "work/optical-source/frames/vertical/f_0189.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195758,
+      "sha256": "8ad62edc33d107db50fb27d9c8a819618309d39028f13b03e572f723568c939f"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0189.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14688,
+      "sha256": "bf401970756ff50c8b781dd4a1b411d3d32229148d64c36f17a750b9c181c5e6"
+    },
+    "work/optical-source/frames/vertical/f_0190.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195649,
+      "sha256": "d2e3785cca422cba1c20642d0723bd5c64c2dd064f04b0cf3dd04239112e398d"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0190.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14401,
+      "sha256": "0c02114d56bcfbcf4bfcc6a239306701e10c2c12047a63f0ea15b0e3d7fec121"
+    },
+    "work/optical-source/frames/vertical/f_0191.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195539,
+      "sha256": "7accc73c4878db0e9d924487bfb5e73beb73e1cf749e8ea8e22f72f59e991616"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0191.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14713,
+      "sha256": "ec769fe27a6ee19d6536547009719405eeb6b92f77daf5dca59416eac699e0fd"
+    },
+    "work/optical-source/frames/vertical/f_0192.jpg": {
+      "source_role": "Original V3 native full-resolution Cycles action plate",
+      "bytes": 195291,
+      "sha256": "59efaee6bca5b0e82f34f59c8120ccfde512e84e3425d6278795430b644eef6f"
+    },
+    "work/socket-film/render/vertical/actions/paired/f_0192.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 14912,
+      "sha256": "2ac19cdb2558e39634985465fda94e7ad314035fb3e863669b02ac0c2ed8baca"
+    },
+    "work/optical-source/retime/p4/vertical/f_0002.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 267190,
+      "sha256": "3ce0363ed76856c8978960d42c2e1616ed21358b023695dc569beef278e7aea8"
+    },
+    "work/optical-source/retime/p4/vertical/f_0003.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 269538,
+      "sha256": "37facfb2d7d20d08631827dc6251f03f2424ec6cce0d59293e880fbc8367c33b"
+    },
+    "work/optical-source/retime/p4/vertical/f_0004.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266216,
+      "sha256": "88e95ce864a8485a5758cc904088aed390c9a3db9b692cc2cc9f1f1b2d253edc"
+    },
+    "work/optical-source/retime/p4/vertical/f_0006.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266274,
+      "sha256": "3987d39dcc4c51912814c7d57f80f3fa63c3a8488b3eb57481bc2a7c5c19b31f"
+    },
+    "work/optical-source/retime/p4/vertical/f_0007.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 271318,
+      "sha256": "38c67859718124de1cd1cfcc8babf244189527100d69636fcf20b4a17503cd70"
+    },
+    "work/optical-source/retime/p4/vertical/f_0008.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 267831,
+      "sha256": "731ad762894f018e1b4c7f6d78bb6e5d2071aced41f16f51a1cbbac36efac10d"
+    },
+    "work/optical-source/retime/p4/vertical/f_0010.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 268624,
+      "sha256": "31ccbab42c7e8e551bc0053a681c12bb9f054d687ba4ee28ec77695f8f72a7e9"
+    },
+    "work/optical-source/retime/p4/vertical/f_0011.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 272312,
+      "sha256": "fb9ed7a08cf7069201bc493fcf304425719ea7bdc7228f526fff3d6f28a40363"
+    },
+    "work/optical-source/retime/p4/vertical/f_0012.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 268712,
+      "sha256": "344990600055cedd8874d37b80566e8e4d37ce43d77ca54b755dcea81fd28266"
+    },
+    "work/optical-source/retime/p4/vertical/f_0014.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 269216,
+      "sha256": "4230638b34a73be2d2e0dbe2f17ea164855644a08ca76271272bc4974744b323"
+    },
+    "work/optical-source/retime/p4/vertical/f_0015.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 272135,
+      "sha256": "aa30fb0269710b67bbb17fa4c8f48a0bd5df604369a23b5bd523122361857d54"
+    },
+    "work/optical-source/retime/p4/vertical/f_0016.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 269831,
+      "sha256": "6f879efb2a2394209be75ebf766238d9974867592370ff1c3c4b06ab1ab4ff70"
+    },
+    "work/optical-source/retime/p4/vertical/f_0018.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 268359,
+      "sha256": "6044f3e6e9f8fdc7900850f5c62ea06742e5aa947bf976591e0659f5978c3cc0"
+    },
+    "work/optical-source/retime/p4/vertical/f_0019.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 270313,
+      "sha256": "8b40514da8355fd20782e3ebe0f384f33f68ff7c7d5207c69f5d893a8fa075d3"
+    },
+    "work/optical-source/retime/p4/vertical/f_0020.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 267695,
+      "sha256": "ce6821b2cf35ce0ed9a2d019d3061febdb69454af79fe39d6527233d19d38187"
+    },
+    "work/optical-source/retime/p4/vertical/f_0022.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 267981,
+      "sha256": "3694d32689ab6018458b91035550cd58eebf1ea3052fb4669407d1cf792b2347"
+    },
+    "work/optical-source/retime/p4/vertical/f_0023.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 268594,
+      "sha256": "a6952ff47c2e595e252682c66708a4e5dd9b73e55accd02062734fbcef0d3b95"
+    },
+    "work/optical-source/retime/p4/vertical/f_0024.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266704,
+      "sha256": "c8c4527a2abad1f5529501a4f7c2bfd1888abb63ae6e301493377cbb4151b5ad"
+    },
+    "work/optical-source/retime/p4/vertical/f_0026.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266046,
+      "sha256": "81e0187f121da39e924e746ceb3ca0524388e96319f296d39b8be0b79c643e44"
+    },
+    "work/optical-source/retime/p4/vertical/f_0027.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 265716,
+      "sha256": "5e0f531e76888f0e02ab43d2102e0c15d7aabfc7e3afb1891c2d84c53be57cd8"
+    },
+    "work/optical-source/retime/p4/vertical/f_0028.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266009,
+      "sha256": "93270fc12504870a8019d03fcddd327f2d176990f0e6d0ccaa93176f0f7799f3"
+    },
+    "work/optical-source/retime/p4/vertical/f_0030.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266347,
+      "sha256": "7d3b185e72ed9c0180884d6f95ed51841b0769c2572e2535bad1dcf3cecfcfb9"
+    },
+    "work/optical-source/retime/p4/vertical/f_0031.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266570,
+      "sha256": "16c223879b81b69ad3e04fe0e95450ff272ab7e227803126a33649b5e9ac2e9b"
+    },
+    "work/optical-source/retime/p4/vertical/f_0032.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 265169,
+      "sha256": "f7b45f00305590fa5b28eee6795b96d5cce0ea13dd8de4dd2f06b8af45e2fa27"
+    },
+    "work/optical-source/retime/p4/vertical/f_0034.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 265742,
+      "sha256": "5dc824735581f05619e9320021acb540c318b894ba30ebdffb84d75b8346f3c0"
+    },
+    "work/optical-source/retime/p4/vertical/f_0035.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 266504,
+      "sha256": "2e90b77d3eb235491db552f5a75fe7eaadc132b40e1a8222895fed0b92ee5711"
+    },
+    "work/optical-source/retime/p4/vertical/f_0036.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 265809,
+      "sha256": "a96ac5c12c3f723a13b971b401e373c25182a501256d2e01b62acdc9490653ae"
+    },
+    "work/optical-source/retime/p4/vertical/f_0038.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 264854,
+      "sha256": "15ddb827b793979ad8fd106c14cdfac4419f4c0f2374c165d5d07eefc6601d61"
+    },
+    "work/optical-source/retime/p4/vertical/f_0039.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 264432,
+      "sha256": "019f618f342f06f0aad895f4778cabcc9008c235b9f7b19066e8815fa520a594"
+    },
+    "work/optical-source/retime/p4/vertical/f_0040.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 264675,
+      "sha256": "4f36003b9b6251882fdef897749bb506877fd8d1d4b01243b9e4d2dc9a8bf0d1"
+    },
+    "work/optical-source/retime/p4/vertical/f_0042.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 263997,
+      "sha256": "38ee2d552a477d6f44bc7cadbee9d262513ce1bef3451bc0c8b819574969b3ba"
+    },
+    "work/optical-source/retime/p4/vertical/f_0043.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 263938,
+      "sha256": "4968e21ff102f9a726142c2897662ea778917ee4e013ed3a9817a7b661e8d8c9"
+    },
+    "work/optical-source/retime/p4/vertical/f_0044.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 263630,
+      "sha256": "037e93aba1b89ff20f9873f1369f763dd78ef0c89fd05e0b08cdc9c87a1c9a76"
+    },
+    "work/optical-source/retime/p4/vertical/f_0046.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 261447,
+      "sha256": "bec3688cc4121d6580299d220fe2a954e3ba3cf866c0cb7f6bc455f36a4e930d"
+    },
+    "work/optical-source/retime/p4/vertical/f_0047.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 260874,
+      "sha256": "8964d7b7a746d830ffe7b0b7b7476b3091f70563f3da106d864fa4f11d316715"
+    },
+    "work/optical-source/retime/p4/vertical/f_0048.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 261029,
+      "sha256": "c793ed367ea5de2d888161ad08e87031d59c9a65382b1628c11d5c23121191e0"
+    },
+    "work/optical-source/retime/p4/vertical/f_0050.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 260311,
+      "sha256": "63943bfb6b7653425c1ca3e7aa28c90494414e1188d500330eac6dc6aec4c15f"
+    },
+    "work/optical-source/retime/p4/vertical/f_0051.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 260960,
+      "sha256": "68ee50e3d7d0c55e539f8431f79a0bba1cc3acc82bbc2f7c6d034a567ed85ee3"
+    },
+    "work/optical-source/retime/p4/vertical/f_0052.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 260400,
+      "sha256": "6518531b4b4fabbdfe83a335393bb82073df04dbea25bb1a6525ada261878832"
+    },
+    "work/optical-source/retime/p4/vertical/f_0054.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 259956,
+      "sha256": "52d58e203197df200977fb256a5b283abb547bccdc7c2078d7c92c9d4dfe08e7"
+    },
+    "work/optical-source/retime/p4/vertical/f_0055.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 260239,
+      "sha256": "6dc9d3cb7bc4c451c9c8b7cd2fe057ea7d1b4b60632fdbb2169381971c12047a"
+    },
+    "work/optical-source/retime/p4/vertical/f_0056.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 257799,
+      "sha256": "a4478ebc4e836fc94f5bfa855ed10239b1a14d7ead90e302345c9bbb46be5996"
+    },
+    "work/optical-source/retime/p4/vertical/f_0058.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 257634,
+      "sha256": "ff3245e823781b699b1218da9cb379f1690d111a844c35db3f8fffb46af5bd86"
+    },
+    "work/optical-source/retime/p4/vertical/f_0059.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 258231,
+      "sha256": "44e70d9ccfd50264969783b27e2779be82c84410d75dca5de5e1572aff7d81ee"
+    },
+    "work/optical-source/retime/p4/vertical/f_0060.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 255742,
+      "sha256": "c3e7e7c114fd051c60c0463df97b679bc3d7678669d2da740a6d536ecfb948f9"
+    },
+    "work/optical-source/retime/p4/vertical/f_0062.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 256009,
+      "sha256": "5ec2379fb4913cf0b3b4c32e16c774a2c9816e00f4acd194081c832845599a25"
+    },
+    "work/optical-source/retime/p4/vertical/f_0063.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 257000,
+      "sha256": "e100db9d7dd19ee97646430a605ef6b84a24ccf8adff3ab1c0b2e505baf95529"
+    },
+    "work/optical-source/retime/p4/vertical/f_0064.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 252618,
+      "sha256": "1d0e5bfcaed232669571c47488a4d10cdca9eedf86f8281680adea9eb3fcbb42"
+    },
+    "work/optical-source/retime/p4/vertical/f_0066.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 252859,
+      "sha256": "bccb63197588edf6f5f96138e59f82ec5deef80295f7374b9d73c35e6c526918"
+    },
+    "work/optical-source/retime/p4/vertical/f_0067.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 254090,
+      "sha256": "12395702b20f61cc2390dfa59967d6ebf1318b2b5df20dd54c652866fc138947"
+    },
+    "work/optical-source/retime/p4/vertical/f_0068.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 250369,
+      "sha256": "e289154ef19e4aedbf5376bf94e23ef04e59b0cbe3c5afb6bfa1b38cdbce626b"
+    },
+    "work/optical-source/retime/p4/vertical/f_0070.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 250478,
+      "sha256": "0b78ec306d8bc850f72824254cc9d321f4890ad980604fc578727f3c147472b3"
+    },
+    "work/optical-source/retime/p4/vertical/f_0071.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 252278,
+      "sha256": "a1c991957d1050e354718b1b5208da97c4b1afe73481f3376c624c9e51f2c6ec"
+    },
+    "work/optical-source/retime/p4/vertical/f_0072.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 248670,
+      "sha256": "0039c4c926e78270ac35cc965c301a85db2280ad9216145de655d51b1edd1886"
+    },
+    "work/optical-source/retime/p4/vertical/f_0074.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 247896,
+      "sha256": "4afb9b2a7777532b5751ee023288c085f3657858d1dabbff9cd8d2cc1d6d6c2a"
+    },
+    "work/optical-source/retime/p4/vertical/f_0075.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 250065,
+      "sha256": "1cb506c8246ae125b344aa7c53b3a18d2c0f2b5ea93290982df07e53703a344a"
+    },
+    "work/optical-source/retime/p4/vertical/f_0076.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 245863,
+      "sha256": "825c85f7a564b6d3eb7f437372d6b7f5bf223ed2ca9d07b4891f0d0288307f52"
+    },
+    "work/optical-source/retime/p4/vertical/f_0078.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 245735,
+      "sha256": "eb8bc7ca37c32e0a7bac11a24fdceac84df57f7f471fa788bf51a7cb54d28bc8"
+    },
+    "work/optical-source/retime/p4/vertical/f_0079.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 249852,
+      "sha256": "60220ce4af901a4699f7042bf9aaa5f1d080178d6635180422af5fb009a55c7e"
+    },
+    "work/optical-source/retime/p4/vertical/f_0080.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 244896,
+      "sha256": "0287e7bc9e7d4bb70b425580e22ea7a89aa35dd1839480c42c5d1b27cfd2210c"
+    },
+    "work/optical-source/retime/p4/vertical/f_0082.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 245156,
+      "sha256": "8a790c356144d332473f0d001508c653bf819cf4e6b08ede90559b249002242b"
+    },
+    "work/optical-source/retime/p4/vertical/f_0083.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 249577,
+      "sha256": "2acb77a7805881f8424aa3dacbf5bb21736803ca12a8b4141ed1dbc3694999d0"
+    },
+    "work/optical-source/retime/p4/vertical/f_0084.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243674,
+      "sha256": "7a4bcc0e25adfd9162fc2d81b05da31711a5f3ba327c837d80dc4ca37f5817ab"
+    },
+    "work/optical-source/retime/p4/vertical/f_0086.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243513,
+      "sha256": "4070d5909980138e31b246843da727bbd495c43c946b988bb3a8d2daa1bb6184"
+    },
+    "work/optical-source/retime/p4/vertical/f_0087.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 248616,
+      "sha256": "e54f6e8e16211d7ead9e947f38566ad04e2939a2f0c518b47467834659c11cdc"
+    },
+    "work/optical-source/retime/p4/vertical/f_0088.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243135,
+      "sha256": "629cc222a5acbb4aa0a2ffeba2710a05941e319caf528e9a24c142e7062a3eec"
+    },
+    "work/optical-source/retime/p4/vertical/f_0090.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243255,
+      "sha256": "22879f273edaf7383ff85dd7baff80dc9a1b55b13662b0d1dbc5821d075aa6a7"
+    },
+    "work/optical-source/retime/p4/vertical/f_0091.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 247549,
+      "sha256": "461c8d438c3311183adc04485d06aa5792438d59a2177cf7e9f449faf5dac38b"
+    },
+    "work/optical-source/retime/p4/vertical/f_0092.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243619,
+      "sha256": "26ab38c4fbe1486bef5170446b3e3d0f187b33210021547bd3f7f3845660b332"
+    },
+    "work/optical-source/retime/p4/vertical/f_0094.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 243333,
+      "sha256": "44cadbafc899ddb386ad5eb8205861df36a16545723a32f0daad0ba70de5e081"
+    },
+    "work/optical-source/retime/p4/vertical/f_0095.jpg": {
+      "source_role": "Original motion-compensated fractional editorial plate",
+      "bytes": 245734,
+      "sha256": "b9812b25334af6f6f1f274fe6e24450a9656a61f29238f8f4cd44ac2f7785504"
+    },
+    "work/socket-film/previous/p4-vertical.mp4": {
+      "source_role": "Previous encode for independent image-difference QA",
+      "bytes": 3810309,
+      "sha256": "0f30f6bbdc07a7a83e43007225466b084840d2011c36716b1474ce7a39a7ae94"
+    },
+    "work/optical-source/hero/vertical/f_0073.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253185,
+      "sha256": "64f00a725af01a2285a9c749dca872040e55b5274274776f4391de0aa5d55cda"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0073.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6409,
+      "sha256": "c817d3e1483cc53ff67918c097c5e045c785a39e47e1b512727a068d17a5b68e"
+    },
+    "work/optical-source/hero/vertical/f_0074.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253331,
+      "sha256": "de066293c836f7d8836414bf3cb4766b4c002f8dca816b0d61ee0dc1a09c921d"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0074.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6435,
+      "sha256": "5bd128e0f56058dbfb1987ca37808541f994ec7e3843ef00855ae806679b8168"
+    },
+    "work/optical-source/hero/vertical/f_0075.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253088,
+      "sha256": "0b44a6aa1554f94174145f81e41e801e85403affc9b127500dc8d2c754ffb6dc"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0075.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6387,
+      "sha256": "28520e2add464946749a754f8ce54a39f8aaa3e47a2806f3dfad98db1b35bdc5"
+    },
+    "work/optical-source/hero/vertical/f_0076.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253009,
+      "sha256": "031c106acb8a9afe32fe69fa29b8b3e0894a0fc25db86af2cedab6861ef59a6e"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0076.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6678,
+      "sha256": "7270e67d34b9fc4296da2f3bdf0cccd28cb57728e4e31114e383dcf9400d84b5"
+    },
+    "work/optical-source/hero/vertical/f_0077.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252913,
+      "sha256": "115dc64e42ebadc34ae1f242643568489148ae46405debd7ee64cb1e4dd3fc97"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0077.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6434,
+      "sha256": "557278f7867772ade918c47ec850d70824cde2ef18cd2305a537a4969a9d0719"
+    },
+    "work/optical-source/hero/vertical/f_0078.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252909,
+      "sha256": "10f9b66fb5900ab43dc89e3eae1a9537faca0a1d6221ad84bc714127d22335dc"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0078.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6326,
+      "sha256": "9f3bde5f44337f1104025478f3f10b2c38b6abcbb8ae633216d3453328c3af3e"
+    },
+    "work/optical-source/hero/vertical/f_0079.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253057,
+      "sha256": "4d5a951efca5bdd6a8e1ea2f3109eaa967d8c9dac89594e0502e1c380586f844"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0079.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5979,
+      "sha256": "ac0b35c7a441e2b99ac798a51193282a87fb7701545a70946c7c839a55c2fcc6"
+    },
+    "work/optical-source/hero/vertical/f_0080.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252979,
+      "sha256": "f7c0cd6bd13b84a89fd23f2d5460d7fd3431081a888fe9164167a690ff44d80c"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0080.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5936,
+      "sha256": "912b9da3359fb052e3c1e9897d8a0c7e4a890026c1c3fd8af601ad7ab1989f3d"
+    },
+    "work/optical-source/hero/vertical/f_0081.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253079,
+      "sha256": "fb2c8971d590defaf0df396c9391f9b15104e4c3cf6d97ae7695a82e81c97512"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0081.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5782,
+      "sha256": "cc119673a0917d51207bb95baeaa0778db500cb077bf22acc976a4924651ad68"
+    },
+    "work/optical-source/hero/vertical/f_0082.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252975,
+      "sha256": "86a1d0b084ca898b09a77d80409ec348d3031f2ed884f8711aa2196b961c78e4"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0082.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5956,
+      "sha256": "4829a16cd27bb7de95678d7477a5a030a8c5c7f2564eb2e94bce7b27457ccd4c"
+    },
+    "work/optical-source/hero/vertical/f_0083.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252711,
+      "sha256": "6a807d91cd43a7f485724e946111b7ef2efbc7c44931e8f6972856e1dea88039"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0083.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5825,
+      "sha256": "da5dd9ff33d9e55fb7680016bb3492f885c96bae06b4ea9ac715630dd1674ea5"
+    },
+    "work/optical-source/hero/vertical/f_0084.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252972,
+      "sha256": "7534bbae5f43e94d73501bb108b23d9d6b70f7af8e6baba2e85652a0a3ac6bc0"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0084.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5670,
+      "sha256": "7e096d5037c13566dd349bd83ebd78a5d3c32aef3b9de3a4679efd6bee15fd82"
+    },
+    "work/optical-source/hero/vertical/f_0085.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253028,
+      "sha256": "e48c816d00dad9f32b1b55af4a352984b6bda771ff95fd85751e40a077c71ac1"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0085.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5790,
+      "sha256": "155ff031c41e18dfee082452f5848a570291413c2c3a2dd10bc2cbc618cca10b"
+    },
+    "work/optical-source/hero/vertical/f_0086.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253130,
+      "sha256": "3426ab65888df211e9ba2fcfdf87e341d500e049f1ef32c476bba3e5a133dc5d"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0086.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5924,
+      "sha256": "e49a5eac010c4ab1df2125f4edb8de57024413109a5fcc7d8e0584bd46069269"
+    },
+    "work/optical-source/hero/vertical/f_0087.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253095,
+      "sha256": "3431d4990aabbcaf3147539f26fd81cd2eb31101e224b8948fb943e529b701f0"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0087.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5766,
+      "sha256": "751aef88759e912de98222288bf62befd2d4959675672d7a1f9746a39559e46b"
+    },
+    "work/optical-source/hero/vertical/f_0088.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253289,
+      "sha256": "71c8b13d44384c97d2d132e7925f509f2a725002e7a0bb51da655a67ba359516"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0088.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5818,
+      "sha256": "dc66299b3861d1170bafd0afc7c29a966d55eb474ad0f459794fc79f189be904"
+    },
+    "work/optical-source/hero/vertical/f_0089.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253189,
+      "sha256": "7b8988c770c4da60518b6aae80437622a370e782bb5ff01f7be2ef1cd5e5611d"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0089.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5993,
+      "sha256": "5f27225efb9383ae3254fb08c53eceacc7080dba727b1063d724d9908a269a88"
+    },
+    "work/optical-source/hero/vertical/f_0090.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253142,
+      "sha256": "08818ae6d5660881ad4ace87a7ae1c1ee07d2325c453a40e3ae5f03a09c06e08"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0090.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5731,
+      "sha256": "2ba77832ac10e435105ab05dd71208b829b9939191fa95f706feca596822bc54"
+    },
+    "work/optical-source/hero/vertical/f_0091.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253428,
+      "sha256": "504e86bed9b41f56ad2cbe1bcad9b4ea25df0135e689acec64f12091caf39044"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0091.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5768,
+      "sha256": "b63ebfad696ba6c61ab6284580825d2105b0388432cdb0b290b6177e3512d336"
+    },
+    "work/optical-source/hero/vertical/f_0092.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253375,
+      "sha256": "0cce2cee39f41bbfb68bfaabf9332ee45423017b89826ef0f89498ee1e1c72cc"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0092.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5509,
+      "sha256": "3de0d9943838149018bca43dd51c33d4b02a1ad3e82ec65424ee58f09e79ccb5"
+    },
+    "work/optical-source/hero/vertical/f_0093.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253458,
+      "sha256": "eae15bd5ef057808162a27c1a218f56f9c2a3c6e47766df7ec971b16e60056ff"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0093.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5545,
+      "sha256": "eef20d38f1e662c27fdcf378b5ab1b9700727af85994a851d0afd87b264e7476"
+    },
+    "work/optical-source/hero/vertical/f_0094.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253375,
+      "sha256": "7d4ce15820c9738e377d0d988a15d838efbf90432d01e4910f99a18e6fb5d173"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0094.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5524,
+      "sha256": "30e82be07a8b3ac81fa44633898add523b50c87a2bad0a7f720b9089aa18b0fa"
+    },
+    "work/optical-source/hero/vertical/f_0095.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253102,
+      "sha256": "0a5a5f72f98ac47d1296585f729e63750acd9ff0557071dd1f58067040112984"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0095.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5570,
+      "sha256": "ac7881112810273deba72a0a83189f472e19cf2c4c938617b5c3cf8ce84bf471"
+    },
+    "work/optical-source/hero/vertical/f_0096.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253153,
+      "sha256": "e5a1e0fe3937ec5cfa3cf635f628208f0ff1b1a8489ac7f761a6c92e109d0a04"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0096.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5420,
+      "sha256": "d7f75c93aa26088283f6948d2c186b54d0d80d4b7d0702f6848ea6cd7e2038ba"
+    },
+    "work/optical-source/hero/vertical/f_0097.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252804,
+      "sha256": "f4d4a03d2dd68a4e366ecb07dab94cfbf62cb3ba464f9d843f2f77a7293194f5"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0097.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5618,
+      "sha256": "ea780afecd072961f53a70d3de6f4f1e2c2ea0ef6ae60ba1e82e6dffdb79aaba"
+    },
+    "work/optical-source/hero/vertical/f_0098.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252777,
+      "sha256": "0371f7af0bdd255b04594a5726be119801866698b3a6a48fe3b3e7d01a06b31c"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0098.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5405,
+      "sha256": "34c43b76847e9c982d97efb135bd5ca15759ad63498f5db03f0ecc6c17a48c65"
+    },
+    "work/optical-source/hero/vertical/f_0099.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252790,
+      "sha256": "7f29ebee0aba8f223a6d6b4ce4af81ed18151ec9f66ef2c2f89d3a4afa4d4932"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0099.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5705,
+      "sha256": "bc08bb677b1e4f10f1c32c9f92d0a7d49f2f9baf053f0fab600c96c0571798b0"
+    },
+    "work/optical-source/hero/vertical/f_0100.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252535,
+      "sha256": "5404a5d4d126d3b92cb96c8f6db55f153d9751a5887ae058248106bd8260e9f1"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0100.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5548,
+      "sha256": "427e8682907d870bf430c530c68732e195016244d2acea64cc2613c1464d4eb5"
+    },
+    "work/optical-source/hero/vertical/f_0101.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252822,
+      "sha256": "1977523dd7f7e3959a29027472c6416df50caba07b7161365662df95aee49ea9"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0101.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5664,
+      "sha256": "f7a4dcd5a9bb6b18b3a11f82b9d54ca62cc7af544fac52ddc680a97935001554"
+    },
+    "work/optical-source/hero/vertical/f_0102.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252804,
+      "sha256": "7add1e9a05ffb2b186bdde4cd4a2d0c6fc031ad9f57c45b1e5d4b734bcfa6c75"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0102.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6083,
+      "sha256": "2be89e244f48d45f1384044fb486aff5e278bc8c87701041e7e1bd1a7eca22e8"
+    },
+    "work/optical-source/hero/vertical/f_0103.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252587,
+      "sha256": "5ce7c194a56baf926cff8b8950d51f86a3d482d040324b3e5aca1aa3ade4bf29"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0103.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5776,
+      "sha256": "648a2ce4f06fb15e54777178d88de5a1c0c4e812e9b23473bc32d4f1353a2565"
+    },
+    "work/optical-source/hero/vertical/f_0104.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 253159,
+      "sha256": "3986559f050493dc396a1bad9ddc88327e058cbb7be9af309f27fbd1d8d5ea8c"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0104.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5740,
+      "sha256": "d461431a4d5f4af4b49ac20e42475f690a721ff79ef8a0abc785b2057ea35258"
+    },
+    "work/optical-source/hero/vertical/f_0105.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252644,
+      "sha256": "ac76c0f8db09c00bd8e1bf7f9fec119846d30e154c73e72cbb8c78b98db6fe94"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0105.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5577,
+      "sha256": "4ba1a053d82bb3a03fb18046a6afcedfd09efbc4f388400f9acc329f786fd862"
+    },
+    "work/optical-source/hero/vertical/f_0106.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252793,
+      "sha256": "3dd51e08bf3c9104cbb4955967c64c2146331adb0588ca5cc936c83258ce9dc1"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0106.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6027,
+      "sha256": "a63641760aba887c3341d49aa058b3698d39f119c0be69ba30a3ecbfa50cfe4a"
+    },
+    "work/optical-source/hero/vertical/f_0107.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252951,
+      "sha256": "24d00dcd18f3dbad71d2f1e9ad88f8435c965042bd30a96c12abeccc331345e4"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0107.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5694,
+      "sha256": "770cbd1b4053cf8b51e9da189295155a38e1b7f17a123b5810155ad5eae6122b"
+    },
+    "work/optical-source/hero/vertical/f_0108.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252776,
+      "sha256": "3aebd841795b36abb2705338aeb33503cd90112d74962a210b828c64385b93ca"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0108.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5815,
+      "sha256": "bd1e254d541f66981f2afa14e6ab65e2192ecb1b1febe200f594ba06bd05a9bc"
+    },
+    "work/optical-source/hero/vertical/f_0109.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252880,
+      "sha256": "2c9a0f0e7ed61d45a3e462d9cf85a71c7f0405333689c29baa9b15be3f4c6f5f"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0109.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5885,
+      "sha256": "4caa290ad5aa9a3d2a4999bf686dbb3a576769dbdd1b9a9a35e790018ba0c29f"
+    },
+    "work/optical-source/hero/vertical/f_0110.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252708,
+      "sha256": "69cb53e2cb4c10fb1063664a8e1c1a36570a256dd9af5a6df9b1b4f3125bf363"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0110.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5621,
+      "sha256": "d8f7e1a3e7734e99204d45c977e49a662aac832350e36b3ccfcf7e47ecf5d59a"
+    },
+    "work/optical-source/hero/vertical/f_0111.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252651,
+      "sha256": "6410b65fa81c2ea7647c182ad30189516e4b08df83944bbd146dd827f207b317"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0111.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5906,
+      "sha256": "987a0e657055e791e0a69b172df984dc1d720a688cff0d96c2f600cf9bdde275"
+    },
+    "work/optical-source/hero/vertical/f_0112.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252433,
+      "sha256": "667ea8512daf6d9e0a062410a0e1c6c01ab110b43dc9fc084b54e4c81495cb3f"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0112.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6561,
+      "sha256": "22d5152ed78e0f64329533f379fea3c7591e6be90b6410f8f1dfdb6fca05452e"
+    },
+    "work/optical-source/hero/vertical/f_0113.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252645,
+      "sha256": "72bb360488034fc6becd8202ef9a4f1e4893f3dee843bdec5046d691c1a73913"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0113.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5890,
+      "sha256": "fd27ab56eed80281fd5896d7dd834dbaa2f85371030f4bdcf91c3d1eddeabec5"
+    },
+    "work/optical-source/hero/vertical/f_0114.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252440,
+      "sha256": "849f434aefc4f5f171571fcb4ed5f4bcb81d3a40e03d6f6d27930d8105b1bab4"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0114.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6113,
+      "sha256": "267a0a5624831ce735ae4d9f08a85978a385e774e7a3ce51276eb6bde2e39157"
+    },
+    "work/optical-source/hero/vertical/f_0115.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252557,
+      "sha256": "bd4db50a7a52b24f56826c0e37bde44ca6f1cabf1f4a4662dbe850a924495aa3"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0115.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6726,
+      "sha256": "025c27e441c8f67df9cbfd4f4181573f2de43a2c5556424208fb7bd81b6655fb"
+    },
+    "work/optical-source/hero/vertical/f_0116.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252610,
+      "sha256": "9330a3a95c97668e0c6f9d684dafc47ed6fbb6b9892625119cb3efad49cb557d"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0116.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6746,
+      "sha256": "9127f253343cbce2e7c11485a9d8de94d93a7d2995437b1434b109a3bc0315d6"
+    },
+    "work/optical-source/hero/vertical/f_0117.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252933,
+      "sha256": "5c43ee8d754c60ca4f96404b20634c3edafa1a1a85c67d52cf512379166cf3a6"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0117.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5964,
+      "sha256": "0d1b8a9e52c5235c92a6eb513fac3a0ed250354ea0655ef3d152dd3df7058128"
+    },
+    "work/optical-source/hero/vertical/f_0118.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252600,
+      "sha256": "8aacd872602602cb40c2c097835753569c791f08ecc974d5b183a205fad19b7f"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0118.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5986,
+      "sha256": "46180e6c1baf06150ccc15a0ba960d6186d58409cb301ce2ab0163c76997be0b"
+    },
+    "work/optical-source/hero/vertical/f_0119.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252427,
+      "sha256": "e4dcd157d9626174e0491971deb9f6fa5f37d8dd0850a322434a79a3ae1f90a3"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0119.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5675,
+      "sha256": "fd25780a0956b05775246d0aa84b7cd99b5d3c87dee7cecf5dcfbbbd223b51cb"
+    },
+    "work/optical-source/hero/vertical/f_0120.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252359,
+      "sha256": "309a0d8745fac5676491b33ed28ed2efc4ce69097abf760371e6356ca216c839"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0120.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5589,
+      "sha256": "cfb588f25fd2bd4d2159197d10ab50f553409910fea7243da4233ed7dc69c7e0"
+    },
+    "work/optical-source/hero/vertical/f_0121.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252419,
+      "sha256": "d38f38cf2b8c42dfee58d346dd1524aa39973b886125843456e995b3491a09fd"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0121.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5613,
+      "sha256": "1b5cfeef1d8bf119c4e5b5f9719498a43f727391e5717edd27c6ca38337578f0"
+    },
+    "work/optical-source/hero/vertical/f_0122.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252192,
+      "sha256": "f58431a812abab87ef731aa0232e5763e6ca1f948e383389448d7e6287e33c85"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0122.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5560,
+      "sha256": "a5153a7438e8e5d6675256ea98af7c536c1f8bd5380d9bb6568e319dfe53a733"
+    },
+    "work/optical-source/hero/vertical/f_0123.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252329,
+      "sha256": "deee754ab2de24e3742f23d64314a70e1c84e9902777fc88c206706fd025cf10"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0123.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5831,
+      "sha256": "9d67eb2f4cc0396593e7fcf4639050e01440eafb71f2abbaeaa3fa8273e95585"
+    },
+    "work/optical-source/hero/vertical/f_0124.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252173,
+      "sha256": "3213a811528684134cec6cfe753f4089cfcf61808bfc5830d98dd2bba05f4692"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0124.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5632,
+      "sha256": "9c98aafe42aad1bace1d473503f7160349516b030416c80671b442d7f74e5330"
+    },
+    "work/optical-source/hero/vertical/f_0125.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252083,
+      "sha256": "66d8c3c236aab3b20b7f123cb0cdd99d3915ff5128e3769cb24981a51fda1b72"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0125.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5722,
+      "sha256": "0709c27189edf236c207276e8fe3b4931bc08fd7c4e42aa88f06531e8666c5a8"
+    },
+    "work/optical-source/hero/vertical/f_0126.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 252068,
+      "sha256": "4c7a4e0742cc6a5f71d05c152ae113ebdc46dc97e5918da758ef5a9df46158ae"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0126.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5484,
+      "sha256": "f6c2c42953f4cd31ac129277aa40a79059876dfaec9693e96e7f29493ecd4774"
+    },
+    "work/optical-source/hero/vertical/f_0127.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251582,
+      "sha256": "2a23316a93d4c1d7e77c17024abd6a831920fc52202ec2507e739ff99ea2afb2"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0127.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6333,
+      "sha256": "f3e01e709fc379bfa930c160f49965a60ff7b6cfdb39c5b1792651af11a5a151"
+    },
+    "work/optical-source/hero/vertical/f_0128.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251856,
+      "sha256": "ec2f32824ae585fe07a3f83ed5a6f1c3337bd43fd797559b5368c8ecaf80c3e3"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0128.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5796,
+      "sha256": "57050bcdb82ee14a49c15345da05342c4e5928b4ec36000ee7b98cac1b554167"
+    },
+    "work/optical-source/hero/vertical/f_0129.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251750,
+      "sha256": "df4570148b92534cbffd90bbeee46ef970d600f7fef44734b492636335627658"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0129.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5581,
+      "sha256": "f28bf75b2800d3af1c6d94e050af1d33a8de42cb0bb3dba67fb39f624d94cbd0"
+    },
+    "work/optical-source/hero/vertical/f_0130.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251326,
+      "sha256": "b52910acb93d4dd450139765b9f4e0176cb096f78af1eb6153eb52ae3cab9922"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0130.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5689,
+      "sha256": "3bb09c9c1988b2edbda4be73a8c914bdd51991e6cf34f31398b47d25e883eb10"
+    },
+    "work/optical-source/hero/vertical/f_0131.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251222,
+      "sha256": "4c1b908762f8484a381103f7b25ee8a11cd99e201dc5ee88a1a5c39e477970f3"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0131.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5399,
+      "sha256": "89132560dafc22065668b8df95ad9e6f8eb35a9b16a8eec6d6829666deae5c19"
+    },
+    "work/optical-source/hero/vertical/f_0132.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251523,
+      "sha256": "60f222b9ad37426dc63608250d18a250825a343da34c8db6e7a17d1a6a8dabe9"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0132.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5444,
+      "sha256": "d1fbb25bc2b4286f3a8f7ce1ec3df6cf60b97046e3263d8dae9e0746d26627cb"
+    },
+    "work/optical-source/hero/vertical/f_0133.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251329,
+      "sha256": "2d4e5eb9beafe9e45bbfab3499f3b9af6b4a398af3734c305cee4f76872134fa"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0133.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5626,
+      "sha256": "d0a11ef26cdb00f5f49829bb62e7f1e29cffc79e4499dc497cf3acfe3e9bde03"
+    },
+    "work/optical-source/hero/vertical/f_0134.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251329,
+      "sha256": "d99a528472cbcd67eb229949e7b886ac8305cec123bfb57ba6cc927341ab6544"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0134.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5563,
+      "sha256": "0354890f0621d22f4e039cb28f38a253153104b7500eff875839a7932a3301a4"
+    },
+    "work/optical-source/hero/vertical/f_0135.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251336,
+      "sha256": "d1319b8a5b4d6a5b246f5773413317aedcc5138dac12d8a03d512e60c67c522b"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0135.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6092,
+      "sha256": "1dca88b31ce3adb79acd66473d0ae46aa75b68e5b4187ac2074819fac50731e7"
+    },
+    "work/optical-source/hero/vertical/f_0136.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251294,
+      "sha256": "bc4286a3138156602e3eb6bea5b860baf75d02e64b6761b5b40bea1e23695c92"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0136.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5776,
+      "sha256": "366201d116001e71d74d575e67caf5e7831adf20c4c9868314b508aa41592c7c"
+    },
+    "work/optical-source/hero/vertical/f_0137.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251518,
+      "sha256": "a934a5aaeed4ae88e20a53177bf94ec5c7c412588cd4bbe68cd7283bc6e2f4fb"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0137.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5932,
+      "sha256": "c1e72875a51321601f41ad3f78d20cadb818a4cbd73c19edb1c9fc2ca3bf7297"
+    },
+    "work/optical-source/hero/vertical/f_0138.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251380,
+      "sha256": "16a84b7c8f6535327121515535d35ff5b0ef604dc12532bfff2326545cd58399"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0138.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6083,
+      "sha256": "209de0e3ececbc6f29b96fbaa4f1c923f57da1a6ff2013ac5bfd3acbb69f5aee"
+    },
+    "work/optical-source/hero/vertical/f_0139.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251415,
+      "sha256": "a7f7039448fd057bdae1bda198041c5e0a929b1e2ea2e77e70f4c22e00d21a08"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0139.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5930,
+      "sha256": "e0a401ba42394f5fab7d8a602447cfcb54fc24c73c9ba98f252f4ca5b7fce63f"
+    },
+    "work/optical-source/hero/vertical/f_0140.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251430,
+      "sha256": "16e52c8e46ac2b5b6bf437729f38a8a5a5ac64a6118dccdcc9aab51a6cc79d7c"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0140.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6040,
+      "sha256": "0be45613e13ba5fb662bd6e68c0b32e09d20da8a2e3baa5e32950a2c652f4f81"
+    },
+    "work/optical-source/hero/vertical/f_0141.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251768,
+      "sha256": "5f1a24fb13e123feea7757caaee85ecbcacb00f9bd42b956777a3657f3014cb3"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0141.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6057,
+      "sha256": "550f39116d96df055ec0f769b69a00842c691bad885ab7f82bd98c57121c8bfe"
+    },
+    "work/optical-source/hero/vertical/f_0142.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251659,
+      "sha256": "cf01c0678125cc562488bc1c68fa9d4037930fd5771731d555c1b9df9e2a5525"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0142.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6018,
+      "sha256": "eac0d813b1801ae87cd3b9eb5d9ae009b1548178ba8a948e7974454fcf867ffe"
+    },
+    "work/optical-source/hero/vertical/f_0143.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251548,
+      "sha256": "e8106a2632748db41ae34810aad508f60f9e2cadc422e398e3bf378ee10d0d5b"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0143.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6261,
+      "sha256": "9285eae4fda22532de8b96565b131b0bc02bb5b4c99ebd745fd9e574696193a5"
+    },
+    "work/optical-source/hero/vertical/f_0144.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251528,
+      "sha256": "5c031f5d3721cede09d47abe917f1dc8089615b041f32cb97ed51cdbb4e1cfac"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0144.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 6047,
+      "sha256": "e0dae13005e495c5c15c6d4904d8a516f1a04c5536c96fa11845f99c1c1e6ec4"
+    },
+    "work/optical-source/hero/vertical/f_0145.jpg": {
+      "source_role": "Approved Last Fold studio full-resolution Cycles ending before forming the opening",
+      "bytes": 251758,
+      "sha256": "9e0f1cd1c4c5e6db1adacd7cf583b24ee70fefc50736f9a8397ce5e3cf40a308"
+    },
+    "work/socket-film/render/vertical/ending/paired/f_0145.npz": {
+      "source_role": "Native RGB optical change, stored as signed 16-bit BGR and full-resolution region bounds",
+      "bytes": 5929,
+      "sha256": "5d1b515c78c3bfb9bee175187706fed4475b8f2ad45d6de332a07a3e26905d07"
+    },
+    "work/socket-film/previous/p5-vertical.mp4": {
+      "source_role": "Previous encode for independent image-difference QA",
+      "bytes": 2019427,
+      "sha256": "72bfc84a0a17163386c8e6dc5111b1875e9e38e78438a577afa31ea6876eddf5"
+    }
+  }
+}
