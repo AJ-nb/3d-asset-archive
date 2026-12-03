@@ -1,0 +1,2142 @@
+{
+  "pass": true,
+  "blender_version": "5.2.2 LTS",
+  "fps": 24,
+  "duration_seconds": 5,
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "native_sha256": "428778e02e02e7c0ab19c464ad08b30b51af7f6ad582288e6b99f7ae2cea206c",
+  "glb_sha256": "deba37270407159c36ff3da6fb242a0cff8bd35a0f9f338b6ae0e9c4243cd186",
+  "reproduction": "blender -b -P build/motion.py -- --existing-native",
+  "frames_sampled": 121,
+  "mechanical_landmarks": [
+    "D2.clean D-profile lid seam",
+    "D2.clean compressed tank lid seal",
+    "D2.clean reservoir body",
+    "D2.clean shaped smoked tank lid",
+    "D2.clean tank hinge pin",
+    "D2.clean upper lid collar",
+    "D2.detergent keyed case",
+    "D2.disinfectant keyed case",
+    "D2.service glazing",
+    "D2.waste D-profile lid seam",
+    "D2.waste compressed tank lid seal",
+    "D2.waste reservoir body",
+    "D2.waste shaped smoked tank lid",
+    "D2.waste tank hinge pin",
+    "D2.waste upper lid collar",
+    "Dock_Hatch_lower_hinge_X",
+    "Dock_Root",
+    "Dock_clean_tank_lid_hinge",
+    "Dock_clean_tank_lift",
+    "Dock_detergent_cartridge",
+    "Dock_disinfectant_cartridge",
+    "Dock_waste_tank_lid_hinge",
+    "Dock_waste_tank_lift",
+    "RF_BodyCarrier",
+    "RF_Caster_Axle",
+    "RF_Caster_Yaw",
+    "RF_MechanicalFoot_L",
+    "RF_MechanicalFoot_R",
+    "RF_Mop arm hinge heel",
+    "RF_MopSwingPivot",
+    "RF_Mop_L",
+    "RF_Mop_R",
+    "RF_Right mop actuator service cover",
+    "RF_Right mop moulded recess",
+    "RF_Roller_L",
+    "RF_Roller_R",
+    "RF_SideBrushMount_R",
+    "RF_SideBrushRotor_L",
+    "RF_SideBrushRotor_R",
+    "RF_Wheel_L",
+    "RF_Wheel_R",
+    "RobotRoot"
+  ],
+  "roundtrip_comparisons": 5082,
+  "source_pose_values": {
+    "1": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 0.0,
+      "foot_deploy": 0.0,
+      "caster_yaw": 0.0,
+      "drive": 0.0,
+      "brush_spin": 0.0,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 0.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "13": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.008,
+      "side_swing": 0.12,
+      "foot_deploy": 0.0,
+      "caster_yaw": -0.4,
+      "drive": 0.0,
+      "brush_spin": 0.9,
+      "RF_Mop_L carriage lift mm": 8.0,
+      "RF_MopSwingPivot carriage lift mm": 8.0,
+      "Dock_Hatch_lower_hinge_X deg": 30.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "31": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.016,
+      "side_swing": 0.48,
+      "foot_deploy": 0.2,
+      "caster_yaw": -1.5,
+      "drive": 1.1,
+      "brush_spin": 3.1,
+      "RF_Mop_L carriage lift mm": 16.0,
+      "RF_MopSwingPivot carriage lift mm": 16.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 45.89999,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "47": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 0.72,
+      "caster_yaw": -3.14159,
+      "drive": 2.5,
+      "brush_spin": 6.4,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 165.75,
+      "Dock_waste_tank_lift mm": 76.5,
+      "Dock_detergent_cartridge mm": -63.35999,
+      "Dock_disinfectant_cartridge mm": -35.64,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "61": {
+      "mop_swing": 0.42,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 1.0,
+      "caster_yaw": -0.75,
+      "drive": 3.8,
+      "brush_spin": 9.2,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 255.0,
+      "Dock_waste_tank_lift mm": 255.0,
+      "Dock_detergent_cartridge mm": -132.0,
+      "Dock_disinfectant_cartridge mm": -97.68,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "77": {
+      "mop_swing": 1.0,
+      "mop_lift": 0.0,
+      "side_swing": 1.0,
+      "foot_deploy": 1.0,
+      "caster_yaw": 3.14159,
+      "drive": 4.6,
+      "brush_spin": 12.57,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 255.0,
+      "Dock_waste_tank_lift mm": 255.0,
+      "Dock_detergent_cartridge mm": -132.0,
+      "Dock_disinfectant_cartridge mm": -132.0,
+      "Dock_clean_tank_lid_hinge deg": -85.0,
+      "Dock_waste_tank_lid_hinge deg": -85.0
+    },
+    "91": {
+      "mop_swing": 0.49,
+      "mop_lift": 0.0,
+      "side_swing": 0.34,
+      "foot_deploy": 0.5,
+      "caster_yaw": 1.4,
+      "drive": 3.0,
+      "brush_spin": 8.9,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 100.0,
+      "Dock_clean_tank_lift mm": 137.70002,
+      "Dock_waste_tank_lift mm": 96.89999,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "105": {
+      "mop_swing": 0.12,
+      "mop_lift": 0.0,
+      "side_swing": 0.12,
+      "foot_deploy": 0.1,
+      "caster_yaw": 0.45,
+      "drive": 1.26,
+      "brush_spin": 3.85,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 45.0,
+      "Dock_clean_tank_lift mm": 45.89999,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    },
+    "121": {
+      "mop_swing": 0.0,
+      "mop_lift": 0.0,
+      "side_swing": 0.0,
+      "foot_deploy": 0.0,
+      "caster_yaw": 0.0,
+      "drive": 0.0,
+      "brush_spin": 0.0,
+      "RF_Mop_L carriage lift mm": 0.0,
+      "RF_MopSwingPivot carriage lift mm": 0.0,
+      "Dock_Hatch_lower_hinge_X deg": 0.0,
+      "Dock_clean_tank_lift mm": 0.0,
+      "Dock_waste_tank_lift mm": 0.0,
+      "Dock_detergent_cartridge mm": 0.0,
+      "Dock_disinfectant_cartridge mm": 0.0,
+      "Dock_clean_tank_lid_hinge deg": 0.0,
+      "Dock_waste_tank_lid_hinge deg": 0.0
+    }
+  },
+  "native_controls": {
+    "service_armature": [
+      "Hatch · lower hinge",
+      "Clean tank · lift",
+      "Waste tank · lift",
+      "Detergent · extract",
+      "Disinfectant · extract",
+      "Clean tank · lid hinge",
+      "Waste tank · lid hinge"
+    ],
+    "robot_root": [
+      "mop_swing",
+      "mop_lift",
+      "side_swing",
+      "foot_deploy",
+      "caster_yaw",
+      "drive",
+      "brush_spin"
+    ]
+  },
+  "source_neutral_to_endpoint_delta_mm": 0.0,
+  "max_roundtrip_errors": {
+    "translation_mm": 0.00018431718463976653,
+    "orientation_deg": 3.99726572842234e-05,
+    "scale_vector": 7.609811624767604e-07,
+    "neutral_extent_mm": 0.0
+  },
+  "neutral_extents_mm_source": {
+    "RobotRoot": [
+      350.9993,
+      350.75,
+      98.0
+    ],
+    "Dock_Root": [
+      425.0,
+      453.0,
+      440.0
+    ]
+  },
+  "neutral_extents_mm_reimport": {
+    "RobotRoot": [
+      350.9993,
+      350.75,
+      98.0
+    ],
+    "Dock_Root": [
+      425.0,
+      453.0,
+      440.0
+    ]
+  },
+  "portable_content": {
+    "clip": "ROMO P2 V3 | Service and articulation",
+    "nodes": 633,
+    "mesh_objects": 589,
+    "materials": 89,
+    "curves_text_converted": 121,
+    "alpha_blend_glazings": [
+      "D2 | clear injection moulded PC",
+      "D2 | polished moulded edge",
+      "D2 | smoked reservoir lids",
+      "D2 | translucent side shell",
+      "RF_Clear molded shell",
+      "RF_Clear polished lips",
+      "RF_Fisheye front dielectric",
+      "RF_Translucent grey bin walls"
+    ],
+    "animated_rigid_nodes": [
+      "Dock_Hatch_lower_hinge_X",
+      "Dock_clean_tank_lid_hinge",
+      "Dock_clean_tank_lift",
+      "Dock_detergent_cartridge",
+      "Dock_disinfectant_cartridge",
+      "Dock_waste_tank_lid_hinge",
+      "Dock_waste_tank_lift",
+      "RF_BodyCarrier",
+      "RF_Caster_Axle",
+      "RF_Caster_Yaw",
+      "RF_MechanicalFoot_L",
+      "RF_MechanicalFoot_R",
+      "RF_MopSwingPivot",
+      "RF_Mop_L",
+      "RF_Mop_R",
+      "RF_Roller_L",
+      "RF_Roller_R",
+      "RF_SideBrushMount_R",
+      "RF_SideBrushRotor_L",
+      "RF_SideBrushRotor_R",
+      "RF_Wheel_L",
+      "RF_Wheel_R"
+    ],
+    "gltf_y_up": true,
+    "blender_front": "-Y",
+    "restored_initial_frame": 0,
+    "animation_channels_by_path": {
+      "translation": 8,
+      "rotation": 16
+    }
+  },
+  "limitations": [
+    "The two appliances are separated on the diagnostic stage; this is not a docking simulation.",
+    "Tank lift, bottle withdrawal, mechanical foot deployment and hatch endpoint are reconstruction / test poses, not factory measured travel.",
+    "Round trip checks rigid transforms at every authored frame and both neutral mesh bounds in Blender; they do not establish swept-volume clearance for all parts or validate a physical product.",
+    "glTF clear layers use alpha-blended PBR approximations. Procedural microscopic shading is native to Blender."
+  ],
+  "tank_lid_motion": {
+    "basis": "The DJI manual shows hinged tank lids. Hinge locations, -85 degree end stops and the 255 mm extraction are CG reconstruction values.",
+    "validation": "Open only with both tanks held at full extraction; close before lowering. Columns are native frame, lift in millimetres and local X angle in degrees.",
+    "samples": {
+      "clean": [
+        [
+          1,
+          0.0,
+          0.0
+        ],
+        [
+          2,
+          0.0,
+          0.0
+        ],
+        [
+          3,
+          0.0,
+          0.0
+        ],
+        [
+          4,
+          0.0,
+          0.0
+        ],
+        [
+          5,
+          0.0,
+          0.0
+        ],
+        [
+          6,
+          0.0,
+          0.0
+        ],
+        [
+          7,
+          0.0,
+          0.0
+        ],
+        [
+          8,
+          0.0,
+          0.0
+        ],
+        [
+          9,
+          0.0,
+          0.0
+        ],
+        [
+          10,
+          0.0,
+          0.0
+        ],
+        [
+          11,
+          0.0,
+          0.0
+        ],
+        [
+          12,
+          0.0,
+          0.0
+        ],
+        [
+          13,
+          0.0,
+          0.0
+        ],
+        [
+          14,
+          0.1291,
+          0.0
+        ],
+        [
+          15,
+          0.5192,
+          0.0
+        ],
+        [
+          16,
+          1.1749,
+          0.0
+        ],
+        [
+          17,
+          2.1005,
+          0.0
+        ],
+        [
+          18,
+          3.3006,
+          0.0
+        ],
+        [
+          19,
+          4.7796,
+          0.0
+        ],
+        [
+          20,
+          6.5419,
+          0.0
+        ],
+        [
+          21,
+          8.592,
+          0.0
+        ],
+        [
+          22,
+          10.9343,
+          0.0
+        ],
+        [
+          23,
+          13.5733,
+          0.0
+        ],
+        [
+          24,
+          16.5134,
+          0.0
+        ],
+        [
+          25,
+          19.7592,
+          0.0
+        ],
+        [
+          26,
+          23.3149,
+          0.0
+        ],
+        [
+          27,
+          27.1852,
+          0.0
+        ],
+        [
+          28,
+          31.3744,
+          0.0
+        ],
+        [
+          29,
+          35.8869,
+          0.0
+        ],
+        [
+          30,
+          40.7273,
+          0.0
+        ],
+        [
+          31,
+          45.9,
+          0.0
+        ],
+        [
+          32,
+          51.4066,
+          0.0
+        ],
+        [
+          33,
+          57.2371,
+          0.0
+        ],
+        [
+          34,
+          63.3789,
+          0.0
+        ],
+        [
+          35,
+          69.8192,
+          0.0
+        ],
+        [
+          36,
+          76.5453,
+          0.0
+        ],
+        [
+          37,
+          83.5445,
+          0.0
+        ],
+        [
+          38,
+          90.8039,
+          0.0
+        ],
+        [
+          39,
+          98.3109,
+          0.0
+        ],
+        [
+          40,
+          106.0527,
+          0.0
+        ],
+        [
+          41,
+          114.0166,
+          0.0
+        ],
+        [
+          42,
+          122.1898,
+          0.0
+        ],
+        [
+          43,
+          130.5596,
+          0.0
+        ],
+        [
+          44,
+          139.1132,
+          0.0
+        ],
+        [
+          45,
+          147.8381,
+          0.0
+        ],
+        [
+          46,
+          156.7212,
+          0.0
+        ],
+        [
+          47,
+          165.75,
+          0.0
+        ],
+        [
+          48,
+          174.8952,
+          0.0
+        ],
+        [
+          49,
+          184.0614,
+          0.0
+        ],
+        [
+          50,
+          193.137,
+          0.0
+        ],
+        [
+          51,
+          202.0099,
+          0.0
+        ],
+        [
+          52,
+          210.5685,
+          0.0
+        ],
+        [
+          53,
+          218.7009,
+          0.0
+        ],
+        [
+          54,
+          226.2954,
+          0.0
+        ],
+        [
+          55,
+          233.24,
+          0.0
+        ],
+        [
+          56,
+          239.423,
+          0.0
+        ],
+        [
+          57,
+          244.7326,
+          0.0
+        ],
+        [
+          58,
+          249.0568,
+          0.0
+        ],
+        [
+          59,
+          252.284,
+          0.0
+        ],
+        [
+          60,
+          254.3024,
+          0.0
+        ],
+        [
+          61,
+          255.0,
+          0.0
+        ],
+        [
+          62,
+          255.0,
+          -2.38
+        ],
+        [
+          63,
+          255.0,
+          -8.84
+        ],
+        [
+          64,
+          255.0,
+          -18.36
+        ],
+        [
+          65,
+          255.0,
+          -29.92
+        ],
+        [
+          66,
+          255.0,
+          -42.5
+        ],
+        [
+          67,
+          255.0,
+          -55.08
+        ],
+        [
+          68,
+          255.0,
+          -66.64
+        ],
+        [
+          69,
+          255.0,
+          -76.16
+        ],
+        [
+          70,
+          255.0,
+          -82.62
+        ],
+        [
+          71,
+          255.0,
+          -85.0
+        ],
+        [
+          72,
+          255.0,
+          -85.0
+        ],
+        [
+          73,
+          255.0,
+          -85.0
+        ],
+        [
+          74,
+          255.0,
+          -85.0
+        ],
+        [
+          75,
+          255.0,
+          -85.0
+        ],
+        [
+          76,
+          255.0,
+          -85.0
+        ],
+        [
+          77,
+          255.0,
+          -85.0
+        ],
+        [
+          78,
+          255.0,
+          -85.0
+        ],
+        [
+          79,
+          255.0,
+          -85.0
+        ],
+        [
+          80,
+          255.0,
+          -76.16
+        ],
+        [
+          81,
+          255.0,
+          -55.08
+        ],
+        [
+          82,
+          255.0,
+          -29.92
+        ],
+        [
+          83,
+          255.0,
+          -8.84
+        ],
+        [
+          84,
+          255.0,
+          0.0
+        ],
+        [
+          85,
+          255.0,
+          0.0
+        ],
+        [
+          86,
+          255.0,
+          0.0
+        ],
+        [
+          87,
+          245.9482,
+          0.0
+        ],
+        [
+          88,
+          223.1527,
+          0.0
+        ],
+        [
+          89,
+          193.153,
+          0.0
+        ],
+        [
+          90,
+          162.4889,
+          0.0
+        ],
+        [
+          91,
+          137.7,
+          0.0
+        ],
+        [
+          92,
+          119.5334,
+          0.0
+        ],
+        [
+          93,
+          104.2017,
+          0.0
+        ],
+        [
+          94,
+          91.4426,
+          0.0
+        ],
+        [
+          95,
+          80.9941,
+          0.0
+        ],
+        [
+          96,
+          72.5938,
+          0.0
+        ],
+        [
+          97,
+          65.9796,
+          0.0
+        ],
+        [
+          98,
+          60.8892,
+          0.0
+        ],
+        [
+          99,
+          57.0605,
+          0.0
+        ],
+        [
+          100,
+          54.2313,
+          0.0
+        ],
+        [
+          101,
+          52.1393,
+          0.0
+        ],
+        [
+          102,
+          50.5224,
+          0.0
+        ],
+        [
+          103,
+          49.1184,
+          0.0
+        ],
+        [
+          104,
+          47.665,
+          0.0
+        ],
+        [
+          105,
+          45.9,
+          0.0
+        ],
+        [
+          106,
+          43.6196,
+          0.0
+        ],
+        [
+          107,
+          40.8528,
+          0.0
+        ],
+        [
+          108,
+          37.6871,
+          0.0
+        ],
+        [
+          109,
+          34.2098,
+          0.0
+        ],
+        [
+          110,
+          30.5085,
+          0.0
+        ],
+        [
+          111,
+          26.6704,
+          0.0
+        ],
+        [
+          112,
+          22.783,
+          0.0
+        ],
+        [
+          113,
+          18.9337,
+          0.0
+        ],
+        [
+          114,
+          15.21,
+          0.0
+        ],
+        [
+          115,
+          11.6991,
+          0.0
+        ],
+        [
+          116,
+          8.4886,
+          0.0
+        ],
+        [
+          117,
+          5.6658,
+          0.0
+        ],
+        [
+          118,
+          3.3181,
+          0.0
+        ],
+        [
+          119,
+          1.533,
+          0.0
+        ],
+        [
+          120,
+          0.3978,
+          0.0
+        ],
+        [
+          121,
+          0.0,
+          0.0
+        ]
+      ],
+      "waste": [
+        [
+          1,
+          0.0,
+          0.0
+        ],
+        [
+          2,
+          0.0,
+          0.0
+        ],
+        [
+          3,
+          0.0,
+          0.0
+        ],
+        [
+          4,
+          0.0,
+          0.0
+        ],
+        [
+          5,
+          0.0,
+          0.0
+        ],
+        [
+          6,
+          0.0,
+          0.0
+        ],
+        [
+          7,
+          0.0,
+          0.0
+        ],
+        [
+          8,
+          0.0,
+          0.0
+        ],
+        [
+          9,
+          0.0,
+          0.0
+        ],
+        [
+          10,
+          0.0,
+          0.0
+        ],
+        [
+          11,
+          0.0,
+          0.0
+        ],
+        [
+          12,
+          0.0,
+          0.0
+        ],
+        [
+          13,
+          0.0,
+          0.0
+        ],
+        [
+          14,
+          0.0,
+          0.0
+        ],
+        [
+          15,
+          0.0,
+          0.0
+        ],
+        [
+          16,
+          0.0,
+          0.0
+        ],
+        [
+          17,
+          0.0,
+          0.0
+        ],
+        [
+          18,
+          0.0,
+          0.0
+        ],
+        [
+          19,
+          0.0,
+          0.0
+        ],
+        [
+          20,
+          0.0,
+          0.0
+        ],
+        [
+          21,
+          0.0,
+          0.0
+        ],
+        [
+          22,
+          0.0,
+          0.0
+        ],
+        [
+          23,
+          0.0,
+          0.0
+        ],
+        [
+          24,
+          0.0,
+          0.0
+        ],
+        [
+          25,
+          0.0,
+          0.0
+        ],
+        [
+          26,
+          0.0,
+          0.0
+        ],
+        [
+          27,
+          0.0,
+          0.0
+        ],
+        [
+          28,
+          0.0,
+          0.0
+        ],
+        [
+          29,
+          0.0,
+          0.0
+        ],
+        [
+          30,
+          0.0,
+          0.0
+        ],
+        [
+          31,
+          0.0,
+          0.0
+        ],
+        [
+          32,
+          0.0654,
+          0.0
+        ],
+        [
+          33,
+          0.3237,
+          0.0
+        ],
+        [
+          34,
+          0.8685,
+          0.0
+        ],
+        [
+          35,
+          1.793,
+          0.0
+        ],
+        [
+          36,
+          3.1906,
+          0.0
+        ],
+        [
+          37,
+          5.1548,
+          0.0
+        ],
+        [
+          38,
+          7.7789,
+          0.0
+        ],
+        [
+          39,
+          11.1562,
+          0.0
+        ],
+        [
+          40,
+          15.3803,
+          0.0
+        ],
+        [
+          41,
+          20.5444,
+          0.0
+        ],
+        [
+          42,
+          26.742,
+          0.0
+        ],
+        [
+          43,
+          34.0664,
+          0.0
+        ],
+        [
+          44,
+          42.611,
+          0.0
+        ],
+        [
+          45,
+          52.4693,
+          0.0
+        ],
+        [
+          46,
+          63.7344,
+          0.0
+        ],
+        [
+          47,
+          76.5,
+          0.0
+        ],
+        [
+          48,
+          90.7828,
+          0.0
+        ],
+        [
+          49,
+          106.2934,
+          0.0
+        ],
+        [
+          50,
+          122.6659,
+          0.0
+        ],
+        [
+          51,
+          139.5344,
+          0.0
+        ],
+        [
+          52,
+          156.5331,
+          0.0
+        ],
+        [
+          53,
+          173.2959,
+          0.0
+        ],
+        [
+          54,
+          189.457,
+          0.0
+        ],
+        [
+          55,
+          204.6505,
+          0.0
+        ],
+        [
+          56,
+          218.5104,
+          0.0
+        ],
+        [
+          57,
+          230.6709,
+          0.0
+        ],
+        [
+          58,
+          240.766,
+          0.0
+        ],
+        [
+          59,
+          248.4298,
+          0.0
+        ],
+        [
+          60,
+          253.2965,
+          0.0
+        ],
+        [
+          61,
+          255.0,
+          0.0
+        ],
+        [
+          62,
+          255.0,
+          0.0
+        ],
+        [
+          63,
+          255.0,
+          0.0
+        ],
+        [
+          64,
+          255.0,
+          0.0
+        ],
+        [
+          65,
+          255.0,
+          -1.9797
+        ],
+        [
+          66,
+          255.0,
+          -7.408
+        ],
+        [
+          67,
+          255.0,
+          -15.5184
+        ],
+        [
+          68,
+          255.0,
+          -25.5447
+        ],
+        [
+          69,
+          255.0,
+          -36.7205
+        ],
+        [
+          70,
+          255.0,
+          -48.2795
+        ],
+        [
+          71,
+          255.0,
+          -59.4553
+        ],
+        [
+          72,
+          255.0,
+          -69.4816
+        ],
+        [
+          73,
+          255.0,
+          -77.592
+        ],
+        [
+          74,
+          255.0,
+          -83.0203
+        ],
+        [
+          75,
+          255.0,
+          -85.0
+        ],
+        [
+          76,
+          255.0,
+          -85.0
+        ],
+        [
+          77,
+          255.0,
+          -85.0
+        ],
+        [
+          78,
+          255.0,
+          -85.0
+        ],
+        [
+          79,
+          255.0,
+          -85.0
+        ],
+        [
+          80,
+          255.0,
+          -85.0
+        ],
+        [
+          81,
+          255.0,
+          -76.16
+        ],
+        [
+          82,
+          255.0,
+          -55.08
+        ],
+        [
+          83,
+          255.0,
+          -29.92
+        ],
+        [
+          84,
+          255.0,
+          -8.84
+        ],
+        [
+          85,
+          255.0,
+          0.0
+        ],
+        [
+          86,
+          255.0,
+          0.0
+        ],
+        [
+          87,
+          241.8799,
+          0.0
+        ],
+        [
+          88,
+          209.3156,
+          0.0
+        ],
+        [
+          89,
+          167.5015,
+          0.0
+        ],
+        [
+          90,
+          126.6316,
+          0.0
+        ],
+        [
+          91,
+          96.9,
+          0.0
+        ],
+        [
+          92,
+          77.5836,
+          0.0
+        ],
+        [
+          93,
+          61.0216,
+          0.0
+        ],
+        [
+          94,
+          47.0021,
+          0.0
+        ],
+        [
+          95,
+          35.3134,
+          0.0
+        ],
+        [
+          96,
+          25.7435,
+          0.0
+        ],
+        [
+          97,
+          18.0805,
+          0.0
+        ],
+        [
+          98,
+          12.1125,
+          0.0
+        ],
+        [
+          99,
+          7.6277,
+          0.0
+        ],
+        [
+          100,
+          4.4142,
+          0.0
+        ],
+        [
+          101,
+          2.2601,
+          0.0
+        ],
+        [
+          102,
+          0.9535,
+          0.0
+        ],
+        [
+          103,
+          0.2825,
+          0.0
+        ],
+        [
+          104,
+          0.0353,
+          0.0
+        ],
+        [
+          105,
+          0.0,
+          0.0
+        ],
+        [
+          106,
+          0.0,
+          0.0
+        ],
+        [
+          107,
+          0.0,
+          0.0
+        ],
+        [
+          108,
+          0.0,
+          0.0
+        ],
+        [
+          109,
+          0.0,
+          0.0
+        ],
+        [
+          110,
+          0.0,
+          0.0
+        ],
+        [
+          111,
+          0.0,
+          0.0
+        ],
+        [
+          112,
+          0.0,
+          0.0
+        ],
+        [
+          113,
+          0.0,
+          0.0
+        ],
+        [
+          114,
+          0.0,
+          0.0
+        ],
+        [
+          115,
+          0.0,
+          0.0
+        ],
+        [
+          116,
+          0.0,
+          0.0
+        ],
+        [
+          117,
+          0.0,
+          0.0
+        ],
+        [
+          118,
+          0.0,
+          0.0
+        ],
+        [
+          119,
+          0.0,
+          0.0
+        ],
+        [
+          120,
+          0.0,
+          0.0
+        ],
+        [
+          121,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "manual_clearance_guard_tests_mm_and_deg": {
+      "clean": [
+        [
+          0,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ],
+        [
+          200,
+          0.0
+        ],
+        [
+          210,
+          -13.2812
+        ],
+        [
+          220,
+          -42.5
+        ],
+        [
+          230,
+          -71.7187
+        ],
+        [
+          240,
+          -85.0
+        ],
+        [
+          255,
+          -85.0
+        ]
+      ],
+      "waste": [
+        [
+          0,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ],
+        [
+          200,
+          0.0
+        ],
+        [
+          210,
+          -13.2812
+        ],
+        [
+          220,
+          -42.5
+        ],
+        [
+          230,
+          -71.7187
+        ],
+        [
+          240,
+          -85.0
+        ],
+        [
+          255,
+          -85.0
+        ]
+      ]
+    }
+  },
+  "source_neutral_to_endpoint_delta_deg": 0.0,
+  "source_neutral_to_endpoint_delta_scale": 0.0,
+  "service_clearance_samples": {
+    "method": "BVH triangle surface intersection of selected shell pairs at each native frame. Seating contacts and hinge bearing fits are excluded.",
+    "pairs": [
+      [
+        "D2.detergent keyed case",
+        "D2.disinfectant keyed case"
+      ],
+      [
+        "D2.service glazing",
+        "D2.detergent keyed case"
+      ],
+      [
+        "D2.service glazing",
+        "D2.disinfectant keyed case"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.continuous front canopy"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.rear structural spine"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.inner column -1"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.inner column 1"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.satin side panel -1"
+      ],
+      [
+        "D2.waste tank hinge pin",
+        "D2.satin side panel 1"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.waste reservoir body"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.clean tank hinge pin",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.clean upper lid collar"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.clean compressed tank lid seal"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.clean shaped smoked tank lid"
+      ],
+      [
+        "D2.clean reservoir body",
+        "D2.clean tank hinge pin"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.clean compressed tank lid seal"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.clean shaped smoked tank lid"
+      ],
+      [
+        "D2.clean upper lid collar",
+        "D2.clean tank hinge pin"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.clean shaped smoked tank lid"
+      ],
+      [
+        "D2.clean compressed tank lid seal",
+        "D2.clean tank hinge pin"
+      ],
+      [
+        "D2.clean shaped smoked tank lid",
+        "D2.clean tank hinge pin"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.waste upper lid collar"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.waste reservoir body",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.waste compressed tank lid seal"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.waste upper lid collar",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.waste shaped smoked tank lid"
+      ],
+      [
+        "D2.waste compressed tank lid seal",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "D2.waste shaped smoked tank lid",
+        "D2.waste tank hinge pin"
+      ],
+      [
+        "RF_Snap-on mop backplate -1",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Snap-on mop backplate -1",
+        "RF_Lower chassis wrap"
+      ],
+      [
+        "RF_Snap-on mop backplate 1",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Snap-on mop backplate 1",
+        "RF_Lower chassis wrap"
+      ],
+      [
+        "RF_Tapered underside of mop arm",
+        "RF_Lower pan underside"
+      ],
+      [
+        "RF_Tapered underside of mop arm",
+        "RF_Lower chassis wrap"
+      ]
+    ],
+    "tested_pair_frames": 13794,
+    "intersecting_frames": {}
+  },
+  "revised_visible_parts": {
+    "count": 54,
+    "parts": [
+      "D2.clean D-profile lid seam",
+      "D2.clean compressed tank lid seal",
+      "D2.clean reservoir body",
+      "D2.clean shaped smoked tank lid",
+      "D2.clean tank hinge pin",
+      "D2.clean upper lid collar",
+      "D2.waste D-profile lid seam",
+      "D2.waste compressed tank lid seal",
+      "D2.waste reservoir body",
+      "D2.waste shaped smoked tank lid",
+      "D2.waste tank hinge pin",
+      "D2.waste upper lid collar",
+      "RF_Caster axle pin",
+      "RF_Caster fork",
+      "RF_Caster fork fairing",
+      "RF_Caster fork right cheek",
+      "RF_Caster swivel journal",
+      "RF_Caster yoke crown",
+      "RF_Floating roller hood",
+      "RF_Free front caster wheel",
+      "RF_Front service cover L joint",
+      "RF_Front service cover L lower release slot",
+      "RF_Front service cover L panel",
+      "RF_Front service cover L rim catch 0",
+      "RF_Front service cover L rim catch 1",
+      "RF_Front service cover L screw head 0",
+      "RF_Front service cover L screw head 1",
+      "RF_Front service cover L screw socket 0",
+      "RF_Front service cover L screw socket 1",
+      "RF_Front service cover R joint",
+      "RF_Front service cover R lower release slot",
+      "RF_Front service cover R panel",
+      "RF_Front service cover R rim catch 0",
+      "RF_Front service cover R rim catch 1",
+      "RF_Front service cover R screw head 0",
+      "RF_Front service cover R screw head 1",
+      "RF_Front service cover R screw socket 0",
+      "RF_Front service cover R screw socket 1",
+      "RF_Main roller core -1",
+      "RF_Main roller core 1",
+      "RF_Mop arm hinge heel",
+      "RF_Pad transmission cap screw 1",
+      "RF_Pad transmission cap screw 2",
+      "RF_Pad transmission cap screw 3",
+      "RF_Pad transmission cap screw 4",
+      "RF_Pad transmission cap screw 5",
+      "RF_Pad transmission cap screw 6",
+      "RF_Right mop actuator service cover",
+      "RF_Right mop moulded recess",
+      "RF_Side brush socket -1",
+      "RF_Side brush socket 1",
+      "RF_Underside screw (51, -57)",
+      "RF_Wheel well upper bridge -1",
+      "RF_Wheel well upper bridge 1"
+    ],
+    "max_bound_difference_mm": 2.99999999811007e-05,
+    "base_color_mismatches": [],
+    "triangle_count_mismatches": []
+  }
+}

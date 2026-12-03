@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外形对照 · ROMO P2 水箱版</title>
+<style>
+:root{font:16px/1.5 Inter,"Microsoft YaHei",sans-serif;color:#1e2827;background:#f6f7f5}
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:clamp(16px,4vw,52px)}a{color:#21564b;text-underline-offset:3px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #cad3ce;padding-bottom:14px}
+h1{margin:24px 0 15px;font-size:clamp(26px,4vw,42px);line-height:1.16;letter-spacing:-.035em}p{margin:10px 0}
+button,select{font:inherit;color:inherit;border:1px solid #aab9b2;border-radius:5px;background:white;padding:7px 12px;cursor:pointer}
+button[aria-pressed="true"]{background:#233832;color:white;border-color:#233832}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c77738;outline-offset:3px}
+.views{display:flex;gap:8px;margin:18px 0}.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.7fr);gap:clamp(20px,4vw,50px);align-items:start}
+figure{margin:0}.plate{aspect-ratio:1;position:relative;background:#dee3e2;border-radius:8px;overflow:hidden;border:1px solid #cbd4ce}
+.plate img,.plate svg{width:100%;height:100%;display:block;position:absolute;inset:0;object-fit:contain}svg{pointer-events:none}
+figcaption,.hint{font-size:14px;line-height:1.65;color:#495a54}.side h2{font-size:21px;margin:0 0 12px}.side label{display:block;margin:16px 0 5px}
+select{width:100%}fieldset{border:0;padding:0;margin:0}fieldset legend{font-weight:600}fieldset label{display:inline-flex!important;align-items:center;gap:5px;margin:6px 12px 0 0!important}
+.value{margin:16px 0 8px;font-size:clamp(25px,3.9vw,40px);font-variant-numeric:tabular-nums;font-weight:600}
+.method{border-top:1px solid #c7d2cd;margin-top:20px;padding-top:15px}.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:9px 0}
+.key:before{display:inline-block;content:"";width:10px;height:10px;margin-right:6px;background:var(--swatch);border:1px solid #0004}
+.actions{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}[hidden]{display:none!important}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:16px}.side{border-top:1px solid #cbd4ce;padding-top:15px}.side h2{margin:0}.value{margin:9px 0}.method{margin-top:14px}}
+</style></head>
+<body><header><strong>DJI ROMO P2 · 水箱版</strong><a href="index.html">返回模型与影片</a></header>
+<main><h1>外形对照</h1><p>将模型与大疆同款商品图按产品宽度等比对齐，检查轮廓及可见部件的位置。</p>
+<div class="views" aria-label="检查对象"><button type="button" data-view="robot-top" aria-pressed="true">主机俯视</button><button type="button" data-view="station-front" aria-pressed="false">基站正面</button></div>
+<div class="grid"><figure><div class="plate"><img id="plate" alt="主机俯视模型" src="../qa/revision/robot-top-neutral.png">
+<svg id="marks" viewBox="0 0 900 900" aria-hidden="true"><g id="cross" stroke="#006956" stroke-width="3"><path d="M-10 0H10M0 -10V10"/></g><circle id="circle" r="9" fill="none" stroke="#a73b16" stroke-width="3.5"/></svg></div>
+<figcaption><div class="legend" id="point-key"><span>绿色十字为官方图读点</span><span>橙色圆环为模型读点</span></div>
+<div class="legend" id="mask-key" hidden><span class="key" style="--swatch:#6e7884">两者重合</span><span class="key" style="--swatch:#d55434">仅官方图</span><span class="key" style="--swatch:#188bac">仅模型</span></div></figcaption></figure>
+<div class="side"><h2 id="heading">主机俯视</h2><fieldset><legend>比较内容</legend><label><input type="radio" name="mode" value="points" checked>部件位置</label><label><input type="radio" name="mode" value="mask">外轮廓</label></fieldset>
+<div id="controls"><label for="landmark">检查部件</label><select id="landmark"></select><div class="value" id="offset" aria-live="polite"></div><p class="hint">两处读点的投影距离，占该视角下产品宽度的比例。</p></div>
+<p id="outline-note" hidden class="hint">颜色标出配准后的轮廓差异。基站正面使用单独站体，底座延长板见组合图。</p>
+<div class="actions"><a id="original" target="_blank" rel="noopener">查看大疆原图 ↗</a><a href="../qa/revision/geometry-fit-with-landmarks.json">查看测量记录</a></div>
+<p class="hint method">部件坐标来自人工读图。主机俯视与基站正面的投影可分别检验外形；深度、隐藏结构及实物公差需要其他证据。</p>
+</div></div></main>
+<script>
+const views={"robot-top": {"original": "https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/c64c219de6023560c6ebd1844b4d839c@origin.png", "rows": [{"name": "双键中心", "render": [539.75, 266.91], "reference": [539.54, 269.03], "delta": 0.3}, {"name": "穿孔罩中心", "render": [411.71, 362.64], "reference": [411.02, 362.58], "delta": 0.1}, {"name": "集尘盒中心", "render": [450.0, 590.01], "reference": [451.66, 590.34], "delta": 0.24}, {"name": "滤芯中心", "render": [450.0, 611.55], "reference": [447.87, 613.02], "delta": 0.36}, {"name": "右侧条纹盖", "render": [586.42, 482.31], "reference": [590.57, 489.22], "delta": 1.12}, {"name": "右侧橙环", "render": [657.02, 579.24], "reference": [658.61, 577.1], "delta": 0.37}, {"name": "右后圆盖", "render": [630.7, 703.69], "reference": [632.16, 706.58], "delta": 0.45}, {"name": "左侧风道紧固点", "render": [300.42, 489.49], "reference": [299.51, 491.11], "delta": 0.26}, {"name": "保险杠左端", "render": [125.7, 470.34], "reference": [118.07, 467.48], "delta": 1.14}, {"name": "保险杠右端", "render": [776.69, 470.34], "reference": [778.63, 467.48], "delta": 0.48}]}, "station-front": {"original": "https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/37495063999245faad8563bd41765330@origin.png", "rows": [{"name": "上部圆盖", "render": [318.75, 207.61], "reference": [315.6, 207.4], "delta": 0.43}, {"name": "上部格栅", "render": [567.76, 246.87], "reference": [571.37, 247.53], "delta": 0.5}, {"name": "检修窗左上角", "render": [181.36, 291.03], "reference": [187.21, 293.69], "delta": 0.87}, {"name": "检修窗右下角", "render": [716.19, 516.73], "reference": [717.81, 515.45], "delta": 0.28}, {"name": "回仓拱口中心", "render": [450.0, 562.12], "reference": [450.0, 565.62], "delta": 0.48}, {"name": "左侧触片", "render": [313.84, 673.75], "reference": [305.57, 668.97], "delta": 1.3}, {"name": "右侧触片", "render": [587.39, 673.75], "reference": [578.39, 668.97], "delta": 1.38}, {"name": "下部中央接口", "render": [450.0, 746.12], "reference": [439.97, 749.25], "delta": 1.43}, {"name": "左侧光学片", "render": [295.44, 602.6], "reference": [289.52, 606.76], "delta": 0.98}, {"name": "中部光学片", "render": [450.0, 602.6], "reference": [439.97, 602.75], "delta": 1.36}, {"name": "右侧光学片", "render": [603.33, 603.83], "reference": [594.43, 605.76], "delta": 1.24}, {"name": "检修窗释放位", "render": [450.0, 515.51], "reference": [450.0, 513.45], "delta": 0.28}]}};
+const get=id=>document.getElementById(id);
+let current='robot-top';
+function show(){
+ const data=views[current], points=document.querySelector('input[name="mode"]:checked').value==='points';
+ const row=data.rows[Number(get('landmark').value)];
+ get('plate').src='../qa/revision/'+current+(points?'-neutral.png':'-uniform-fit.png');
+ get('plate').alt=get('heading').textContent+(points?'模型与选定部件位置':'官方与模型轮廓配准图');
+ get('marks').style.display=points?'block':'none';
+ get('point-key').hidden=!points;get('mask-key').hidden=points;
+ get('controls').hidden=!points;get('outline-note').hidden=points;
+ get('offset').textContent=row.delta.toFixed(2)+'%';
+ get('cross').setAttribute('transform','translate('+row.reference.join(' ')+')');
+ get('circle').setAttribute('cx',row.render[0]);get('circle').setAttribute('cy',row.render[1]);
+}
+function selectView(key){
+ current=key;const data=views[key], select=get('landmark');
+ for(const button of document.querySelectorAll('[data-view]')){
+   button.setAttribute('aria-pressed',String(button.dataset.view===key));
+   if(button.dataset.view===key)get('heading').textContent=button.textContent;
+ }
+ get('original').href=data.original;
+ select.replaceChildren(...data.rows.map((r,i)=>new Option(r.name,String(i))));
+ select.selectedIndex=data.rows.reduce((largest,r,i)=>r.delta>data.rows[largest].delta?i:largest,0);
+ show();
+}
+for(const b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>selectView(b.dataset.view));
+for(const el of document.querySelectorAll('input,select'))el.addEventListener('change',show);
+selectView(current);
+</script></body></html>

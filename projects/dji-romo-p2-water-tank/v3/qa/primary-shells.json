@@ -1,0 +1,424 @@
+{
+  "method": "Blender Asset QA render profile on selected installed components individually. Test for coplanar overlap within each component at ten micrometres. UV test omitted for these procedural surfaces. Ground height in these individual-component results reflects its installed height.",
+  "source": "ROMO-P2-V3.blend",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "skill_sha256": "25622654b48111a350a5b5461c064a7437175e1bde9d2b3c56dcbac8bfcfe1d3",
+  "passed": true,
+  "results": {
+    "RF_One-piece porcelain U bumper": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "hidden back-to-back faces: RF_One-piece porcelain U bumper (39 pairs) - delete to save tris",
+        "asset lowest point z=0.0177 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.0177,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [
+        {
+          "where": "RF_One-piece porcelain U bumper",
+          "tri_pairs": 39
+        }
+      ],
+      "enclosed": [],
+      "objects": {
+        "RF_One-piece porcelain U bumper": {
+          "verts": 4007,
+          "faces": 3690,
+          "tris": 8022,
+          "ngons": 110,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 2
+        }
+      }
+    },
+    "RF_Clear sculpted top cover": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.0932 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.0932,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "RF_Clear sculpted top cover": {
+          "verts": 2402,
+          "faces": 2640,
+          "tris": 4800,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "RF_Barrel chamfer -1": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.0512 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.0512,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "RF_Barrel chamfer -1": {
+          "verts": 208,
+          "faces": 208,
+          "tris": 416,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "RF_Main roller core 1": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.0101 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.0101,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "RF_Main roller core 1": {
+          "verts": 504,
+          "faces": 434,
+          "tris": 1004,
+          "ngons": 2,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "RF_Drive bearing sleeve 1": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.031 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.031,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "RF_Drive bearing sleeve 1": {
+          "verts": 320,
+          "faces": 320,
+          "tris": 640,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "RF_left pad guide sleeve": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.0408 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.0408,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "RF_left pad guide sleeve": {
+          "verts": 256,
+          "faces": 256,
+          "tris": 512,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "D2.continuous front canopy": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "D2.continuous front canopy: unused material slot(s) ['1'] (extra draw calls in some exporters)",
+        "D2.continuous front canopy: duplicate verts=2 loose verts=0",
+        "asset lowest point z=0.017 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.017,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "D2.continuous front canopy": {
+          "verts": 8690,
+          "faces": 8470,
+          "tris": 17380,
+          "ngons": 100,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 2,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 2
+        }
+      }
+    },
+    "D2.clean reservoir body": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.211 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.211,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "D2.clean reservoir body": {
+          "verts": 3952,
+          "faces": 3682,
+          "tris": 7908,
+          "ngons": 26,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "D2.waste reservoir body": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.211 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.211,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "D2.waste reservoir body": {
+          "verts": 3952,
+          "faces": 3682,
+          "tris": 7908,
+          "ngons": 26,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "D2.clean shaped smoked tank lid": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.3104 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.3104,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "D2.clean shaped smoked tank lid": {
+          "verts": 2150,
+          "faces": 2148,
+          "tris": 4296,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    },
+    "D2.service glazing": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "asset lowest point z=0.1814 (not resting on ground plane z=0)"
+      ],
+      "ground_z": 0.1814,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "D2.service glazing": {
+          "verts": 104,
+          "faces": 54,
+          "tris": 204,
+          "ngons": 2,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1
+        }
+      }
+    }
+  }
+}

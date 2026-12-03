@@ -1,0 +1,163 @@
+{
+  "layout": "vertical",
+  "units": "Mean absolute difference in 8-bit luma levels.",
+  "method": "Each 16x16 tile of the reduced middle frame is compared with the mean of the closest patches in the preceding and following frames. The search radius is four reduced pixels, sampled every two pixels. All three-frame windows within each shot are evaluated. The sheet shows native 144x144 crops at their original coordinates with no alignment applied.",
+  "interpretation": "A high value can reflect an edge revealing another surface, rotation, a reflection moving across curved glass, or a real discontinuity. These are locations to inspect, not artifact classifications. Camera cuts are excluded.",
+  "triplets": 418,
+  "shots": [
+    {
+      "shot": "Transparent crown",
+      "frames": [
+        1,
+        48
+      ],
+      "triplets": 46,
+      "strongest_local_change": {
+        "frame": 22,
+        "mean_luma_error_8bit": 16.992,
+        "native_box": [
+          249,
+          480,
+          332,
+          560
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 21,
+        "mean_luma_error_8bit": 1.555
+      }
+    },
+    {
+      "shot": "Stereo optics",
+      "frames": [
+        49,
+        84
+      ],
+      "triplets": 34,
+      "strongest_local_change": {
+        "frame": 69,
+        "mean_luma_error_8bit": 16.225,
+        "native_box": [
+          914,
+          640,
+          997,
+          720
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 68,
+        "mean_luma_error_8bit": 1.086
+      }
+    },
+    {
+      "shot": "Mop arm",
+      "frames": [
+        85,
+        120
+      ],
+      "triplets": 34,
+      "strongest_local_change": {
+        "frame": 91,
+        "mean_luma_error_8bit": 29.234,
+        "native_box": [
+          166,
+          1280,
+          249,
+          1360
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 108,
+        "mean_luma_error_8bit": 1.328
+      }
+    },
+    {
+      "shot": "Cleaning at the edge",
+      "frames": [
+        121,
+        192
+      ],
+      "triplets": 70,
+      "strongest_local_change": {
+        "frame": 164,
+        "mean_luma_error_8bit": 5.4,
+        "native_box": [
+          498,
+          0,
+          582,
+          80
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 155,
+        "mean_luma_error_8bit": 0.524
+      }
+    },
+    {
+      "shot": "Water tank station",
+      "frames": [
+        193,
+        270
+      ],
+      "triplets": 76,
+      "strongest_local_change": {
+        "frame": 221,
+        "mean_luma_error_8bit": 15.451,
+        "native_box": [
+          249,
+          1120,
+          332,
+          1200
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 233,
+        "mean_luma_error_8bit": 0.751
+      }
+    },
+    {
+      "shot": "Return to dock",
+      "frames": [
+        271,
+        350
+      ],
+      "triplets": 78,
+      "strongest_local_change": {
+        "frame": 306,
+        "mean_luma_error_8bit": 11.328,
+        "native_box": [
+          415,
+          1280,
+          498,
+          1360
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 309,
+        "mean_luma_error_8bit": 0.74
+      }
+    },
+    {
+      "shot": "Product and call to action",
+      "frames": [
+        351,
+        432
+      ],
+      "triplets": 80,
+      "strongest_local_change": {
+        "frame": 381,
+        "mean_luma_error_8bit": 1.455,
+        "native_box": [
+          166,
+          1280,
+          249,
+          1360
+        ]
+      },
+      "strongest_global_change": {
+        "frame": 375,
+        "mean_luma_error_8bit": 0.171
+      }
+    }
+  ]
+}

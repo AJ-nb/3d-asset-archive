@@ -1,0 +1,155 @@
+{
+  "blender": "5.2.2 LTS",
+  "factory_startup": true,
+  "build_command": "blender -b --factory-startup -t 3 --python-exit-code 8 -P build/studio.py -- build",
+  "initial_directory": "New, initially empty temporary directory populated with just the ten public source inputs below. No previous scene, geometry cache or reference image was copied.",
+  "build_sources_sha256": {
+    "build/studio.py": "25b399b76a92327c38f81479660b5d06da396265e3f770c68ab9eb8d2cb27bd1",
+    "build/robot.py": "70d4ec03c04f6374e21da0ba6cc3abf8e8cefddc6f9e16753e66e9f58f5212d1",
+    "build/dock.py": "663178fece79709909a9a79ba8453caeb4562db8f351ba9b40c3581daa04c075",
+    "build/mesh_revision.py": "7af16b457b9e53aff1e83584ac7e50b4d38bd703c4b770d3b612e0dc82ac63fe",
+    "build/surface_revision.py": "b5e0f9cdddb79fa444851e09992886b811348ca8b7164a1f9512f1eaab27c707",
+    "build/rig_revision.py": "5626baef2c5b4537b2d3bd5e557555b0f8286ff4a8ccefe60a79e1ff81dff021",
+    "build/tank_revision.py": "8156a416840cb3a52683febdc0eb88bbd631a30485db235c2edc4729417f986c",
+    "build/upper_castings.py": "a4564931ba4ad7d6d12df1e0a5100c99cec8b30008a620b9c109cb8792d636fd",
+    "build/docking_motion.py": "f3a0c9444b8134e2596f1e2594b660403be98271be615e2c5bb3ff327452b283",
+    "build/docking-trajectory.json": "88e2dd9635f73ea3d9592b48a973cd6236897d8efb68e0d069a0b61ad198e9fd"
+  },
+  "inputs_match_current_public_source": true,
+  "published_master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "independent_blend_sha256": "f25a8c3ff71294f648e1502cd1965526f3ccbbcdaf23c9fab305dfd68f33c38f",
+  "product_surfaces": 589,
+  "product_materials": 89,
+  "production_product_fingerprint": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+  "rebuilt_product_fingerprint": "b6b2c34c1317a96eecf32ce8a264a4b5bcc8dc057cc2d646b917dc1dfe976423",
+  "raw_surface_definition_differences": [
+    "D2.continuous front canopy",
+    "RF_Overlocked mop yarn outer edge -1",
+    "RF_Overlocked mop yarn outer edge 1"
+  ],
+  "material_definition_differences": [],
+  "geometry_comparison_for_raw_index_mismatches": "Exact local coordinates, directed polygon loops normalized for start corner, tessellated directed triangles, smoothing, face materials, slots, modifier types and UV/custom normal presence.",
+  "evaluated_geometry_or_shading_differences": {},
+  "surface_evidence_published": {
+    "D2.continuous front canopy": {
+      "oriented_polygons_and_face_materials": "5304bf0b3364af8aae0f6a0bd3e2ebc294a26d8630743fc0dd998ab5695e1881",
+      "oriented_triangles_and_face_materials": "4a0f1aae5fbcb50b7072e2e8fa39baedd53e2cc39339359f0948559d1bcc07f9",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "a2e9a67af5ac6ac1e9198a4692b722fa526282e3f7bf500de51c5ba2b7efabfa",
+      "polygon_sizes": "ff448d715f9cefb86274f5cb39b509559dce634c20c233e61fef4b02cb9e1df5",
+      "material_slots": [
+        "D2 | clear injection moulded PC",
+        null
+      ],
+      "object_modifiers": []
+    },
+    "RF_Overlocked mop yarn outer edge -1": {
+      "oriented_polygons_and_face_materials": "026e2b8e92e4a045e5723efca1ee43f7ac02cadafbd8d7dc587180bd45693722",
+      "oriented_triangles_and_face_materials": "19de630783039f253fb0e78dfe9809e0aa98d661f92f2cd52aa53e3c549f82d9",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "7aa246dffad7244af2aa2a7fe388236ce1e2980aed992837845a2830ed4931bb",
+      "polygon_sizes": "bcbbad808c285f4ba64c1c3ba38100384c349085012e5cba64ea36e2490f0d81",
+      "material_slots": [
+        "RF_Mop loop highlights"
+      ],
+      "object_modifiers": []
+    },
+    "RF_Overlocked mop yarn outer edge 1": {
+      "oriented_polygons_and_face_materials": "001f252c01ff3ceb52c44fc62e27493c8d84e733becd9a1fcb93b73da22218f6",
+      "oriented_triangles_and_face_materials": "08386b686485710a134b893ec4f8ad5865b08ddfc5e4e79f32fa69fbc2557ba8",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "425393a34efb21111d8d9301f1cdeca925e42b69be05bf9f2ec91c17d858071f",
+      "polygon_sizes": "bcbbad808c285f4ba64c1c3ba38100384c349085012e5cba64ea36e2490f0d81",
+      "material_slots": [
+        "RF_Mop loop highlights"
+      ],
+      "object_modifiers": []
+    }
+  },
+  "surface_evidence_rebuilt": {
+    "D2.continuous front canopy": {
+      "oriented_polygons_and_face_materials": "5304bf0b3364af8aae0f6a0bd3e2ebc294a26d8630743fc0dd998ab5695e1881",
+      "oriented_triangles_and_face_materials": "4a0f1aae5fbcb50b7072e2e8fa39baedd53e2cc39339359f0948559d1bcc07f9",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "a2e9a67af5ac6ac1e9198a4692b722fa526282e3f7bf500de51c5ba2b7efabfa",
+      "polygon_sizes": "ff448d715f9cefb86274f5cb39b509559dce634c20c233e61fef4b02cb9e1df5",
+      "material_slots": [
+        "D2 | clear injection moulded PC",
+        null
+      ],
+      "object_modifiers": []
+    },
+    "RF_Overlocked mop yarn outer edge -1": {
+      "oriented_polygons_and_face_materials": "026e2b8e92e4a045e5723efca1ee43f7ac02cadafbd8d7dc587180bd45693722",
+      "oriented_triangles_and_face_materials": "19de630783039f253fb0e78dfe9809e0aa98d661f92f2cd52aa53e3c549f82d9",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "7aa246dffad7244af2aa2a7fe388236ce1e2980aed992837845a2830ed4931bb",
+      "polygon_sizes": "bcbbad808c285f4ba64c1c3ba38100384c349085012e5cba64ea36e2490f0d81",
+      "material_slots": [
+        "RF_Mop loop highlights"
+      ],
+      "object_modifiers": []
+    },
+    "RF_Overlocked mop yarn outer edge 1": {
+      "oriented_polygons_and_face_materials": "001f252c01ff3ceb52c44fc62e27493c8d84e733becd9a1fcb93b73da22218f6",
+      "oriented_triangles_and_face_materials": "08386b686485710a134b893ec4f8ad5865b08ddfc5e4e79f32fa69fbc2557ba8",
+      "uv_layers": [],
+      "has_custom_normals": false,
+      "vertex_coordinates": "425393a34efb21111d8d9301f1cdeca925e42b69be05bf9f2ec91c17d858071f",
+      "polygon_sizes": "bcbbad808c285f4ba64c1c3ba38100384c349085012e5cba64ea36e2490f0d81",
+      "material_slots": [
+        "RF_Mop loop highlights"
+      ],
+      "object_modifiers": []
+    }
+  },
+  "all_product_nodes_and_parents": 633,
+  "different_parents_or_object_types": [],
+  "all_scene_objects": 652,
+  "whole_scene_object_names_match": true,
+  "source_timeline_and_units_match": true,
+  "frames_tested": 13,
+  "max_abs_product_transform_matrix_difference": 0.0,
+  "frames_with_any_product_matrix_change": [],
+  "frames_with_changed_matrices_visibility_or_camera_or_lights": [],
+  "parked_frame_4": {
+    "published": {
+      "robot_origin_m": [
+        0.0,
+        -0.07400000095367432,
+        0.012059539556503296
+      ],
+      "wheel_roll_rad": -8.972222328186035,
+      "mop_lift_m": 0.0,
+      "robot_pitch_rad": 0.06258656829595566,
+      "station_parked_origin_m": [
+        0.0,
+        -0.074,
+        0.01205954
+      ]
+    },
+    "rebuilt": {
+      "robot_origin_m": [
+        0.0,
+        -0.07400000095367432,
+        0.012059539556503296
+      ],
+      "wheel_roll_rad": -8.972222328186035,
+      "mop_lift_m": 0.0,
+      "robot_pitch_rad": 0.06258656829595566,
+      "station_parked_origin_m": [
+        0.0,
+        -0.074,
+        0.01205954
+      ]
+    },
+    "identical": true
+  },
+  "missing_external_dependencies": [],
+  "pass": true
+}

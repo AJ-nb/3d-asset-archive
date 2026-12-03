@@ -1,0 +1,9 @@
+{
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "frames": 864000,
+  "pcm_bits": 24,
+  "peak_absolute_sample_difference": 1,
+  "pcm_code_tolerance": 2,
+  "passed": true
+}

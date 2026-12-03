@@ -1,0 +1,504 @@
+{
+  "master": "ROMO-P2-V3.blend",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "method": "Official image alpha threshold 128. The isolated station excludes its separate toeplate. Normalize both projections to the same width, center the product boxes, retain aspect ratio. Observations were visually picked on the V3 beauty image against the feature definitions in official-landmarks.json, independently of geometry object pivots.",
+  "units": "Relative displacement is the Euclidean image-plane distance, as percent of the visible product width. No calibration to a physical distance.",
+  "timestamp_utc": "2026-12-03",
+  "views": {
+    "robot-top": {
+      "official_source": "https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/c64c219de6023560c6ebd1844b4d839c@origin.png",
+      "source_sha256": "9b95f457c264303c17c8936f3e1945462a75f31dcd62d7cc2470ecc7f913fdb2",
+      "matte_sha256": "55566d24630246364be7b72dd765dcbde99ba6962e72015f80108239df3264a7",
+      "neutral_sha256": "a5b3925e2fbd673fcb590e48618ac006af70f8d9bdcfb40c2a2acd0981e3ad43",
+      "reference_bbox_native": [
+        515,
+        518,
+        2045,
+        2041
+      ],
+      "render_bbox_native": [
+        91,
+        91,
+        809,
+        809
+      ],
+      "height_per_width_reference": 0.995425,
+      "height_per_width_render": 1.0,
+      "aspect_ratio_delta_pct": 0.46,
+      "final_vs_independent_inspection": {
+        "matte_bbox_identical": true,
+        "neutral_rgba_mean_abs_difference_8bit": 0.00294,
+        "inspection_neutral_sha256": "26e012b4f69a43feb2916b98144ac9404946bd8b6e206631e97df6f6e647f4c0",
+        "inspection_matte_sha256": "be400d9f2ed9003c9814fa0b17eb0318e24479bd4a0f17bba29a72a6319d2048"
+      },
+      "silhouette_iou": 0.97074,
+      "official_area_omitted_pct": 0.532,
+      "render_area_outside_pct": 2.419,
+      "visually_located_landmarks": {
+        "buttons_center": {
+          "observed_bbox_uv": [
+            0.625,
+            0.245
+          ],
+          "reference_bbox_uv": [
+            0.62471,
+            0.24679
+          ],
+          "offset_pct_of_product_width": 0.3,
+          "observed_neutral_pixel": [
+            539.75,
+            266.91
+          ],
+          "official_source_pixel": [
+            1470.8,
+            893.9
+          ]
+        },
+        "perforated_shield_center": {
+          "observed_bbox_uv": [
+            0.446667,
+            0.378333
+          ],
+          "reference_bbox_uv": [
+            0.44571,
+            0.37769
+          ],
+          "offset_pct_of_product_width": 0.1,
+          "observed_neutral_pixel": [
+            411.71,
+            362.64
+          ],
+          "official_source_pixel": [
+            1196.9,
+            1093.2
+          ]
+        },
+        "rear_dustbin_center": {
+          "observed_bbox_uv": [
+            0.5,
+            0.695
+          ],
+          "reference_bbox_uv": [
+            0.50231,
+            0.69636
+          ],
+          "offset_pct_of_product_width": 0.24,
+          "observed_neutral_pixel": [
+            450.0,
+            590.01
+          ],
+          "official_source_pixel": [
+            1283.5,
+            1578.5
+          ]
+        },
+        "ribbed_filter_insert_center": {
+          "observed_bbox_uv": [
+            0.5,
+            0.725
+          ],
+          "reference_bbox_uv": [
+            0.49704,
+            0.72809
+          ],
+          "offset_pct_of_product_width": 0.36,
+          "observed_neutral_pixel": [
+            450.0,
+            611.55
+          ],
+          "official_source_pixel": [
+            1275.5,
+            1626.9
+          ]
+        },
+        "right_striped_cover_center": {
+          "observed_bbox_uv": [
+            0.69,
+            0.545
+          ],
+          "reference_bbox_uv": [
+            0.69578,
+            0.55487
+          ],
+          "offset_pct_of_product_width": 1.12,
+          "observed_neutral_pixel": [
+            586.42,
+            482.31
+          ],
+          "official_source_pixel": [
+            1579.5,
+            1363.1
+          ]
+        },
+        "right_orange_ring_center": {
+          "observed_bbox_uv": [
+            0.788333,
+            0.68
+          ],
+          "reference_bbox_uv": [
+            0.79055,
+            0.67784
+          ],
+          "offset_pct_of_product_width": 0.37,
+          "observed_neutral_pixel": [
+            657.02,
+            579.24
+          ],
+          "official_source_pixel": [
+            1724.5,
+            1550.4
+          ]
+        },
+        "right_rear_disc_center": {
+          "observed_bbox_uv": [
+            0.751667,
+            0.853333
+          ],
+          "reference_bbox_uv": [
+            0.7537,
+            0.85899
+          ],
+          "offset_pct_of_product_width": 0.45,
+          "observed_neutral_pixel": [
+            630.7,
+            703.69
+          ],
+          "official_source_pixel": [
+            1668.2,
+            1826.2
+          ]
+        },
+        "left_duct_screw": {
+          "observed_bbox_uv": [
+            0.291667,
+            0.555
+          ],
+          "reference_bbox_uv": [
+            0.2904,
+            0.55752
+          ],
+          "offset_pct_of_product_width": 0.26,
+          "observed_neutral_pixel": [
+            300.42,
+            489.49
+          ],
+          "official_source_pixel": [
+            959.3,
+            1367.1
+          ]
+        },
+        "arc_left_end": {
+          "observed_bbox_uv": [
+            0.048333,
+            0.528333
+          ],
+          "reference_bbox_uv": [
+            0.0377,
+            0.52446
+          ],
+          "offset_pct_of_product_width": 1.14,
+          "observed_neutral_pixel": [
+            125.7,
+            470.34
+          ],
+          "official_source_pixel": [
+            572.7,
+            1316.8
+          ]
+        },
+        "arc_right_end": {
+          "observed_bbox_uv": [
+            0.955,
+            0.528333
+          ],
+          "reference_bbox_uv": [
+            0.9577,
+            0.52446
+          ],
+          "offset_pct_of_product_width": 0.48,
+          "observed_neutral_pixel": [
+            776.69,
+            470.34
+          ],
+          "official_source_pixel": [
+            1980.3,
+            1316.8
+          ]
+        }
+      },
+      "landmark_count": 10,
+      "median_offset_pct_of_product_width": 0.365,
+      "max_offset_pct_of_product_width": 1.14,
+      "max_offset_feature": "arc_left_end"
+    },
+    "station-front": {
+      "official_source": "https://se-cdn.djiits.com/tpc/uploads/in_the_box/cover/37495063999245faad8563bd41765330@origin.png",
+      "source_sha256": "ff4f73068b51f741080582c2d65fda10a64cb0e08360a4475350af0f93785093",
+      "matte_sha256": "2a492a0961541e150f00636874c0a2c01d0d6a0316b22604f886963f719c4440",
+      "neutral_sha256": "a77c38934217eb44dfd328b286295cebd881e4244b2e2b29b6ec6093292db992",
+      "reference_bbox_native": [
+        466,
+        440,
+        2087,
+        2127
+      ],
+      "render_bbox_native": [
+        82,
+        69,
+        818,
+        831
+      ],
+      "height_per_width_reference": 1.040716,
+      "height_per_width_render": 1.035326,
+      "aspect_ratio_delta_pct": -0.518,
+      "final_vs_independent_inspection": {
+        "matte_bbox_identical": true,
+        "neutral_rgba_mean_abs_difference_8bit": 0.00374,
+        "inspection_neutral_sha256": "e7a81f57c8a6d11cf8312d8c5405d845e8e4a484fb2c0997b1c47f45c7b6cb7e",
+        "inspection_matte_sha256": "72b5e60f90434fd67404b80929ba72336a8238c187f97584e0f0c03f54534910"
+      },
+      "silhouette_iou": 0.98627,
+      "official_area_omitted_pct": 0.537,
+      "render_area_outside_pct": 0.845,
+      "visually_located_landmarks": {
+        "upper_round_cap_center": {
+          "observed_bbox_uv": [
+            0.321667,
+            0.181907
+          ],
+          "reference_bbox_uv": [
+            0.31739,
+            0.18327
+          ],
+          "offset_pct_of_product_width": 0.43,
+          "observed_neutral_pixel": [
+            318.75,
+            207.61
+          ],
+          "official_source_pixel": [
+            980.5,
+            749.2
+          ]
+        },
+        "upper_striped_inset_center": {
+          "observed_bbox_uv": [
+            0.66,
+            0.233421
+          ],
+          "reference_bbox_uv": [
+            0.6649,
+            0.23567
+          ],
+          "offset_pct_of_product_width": 0.5,
+          "observed_neutral_pixel": [
+            567.76,
+            246.87
+          ],
+          "official_source_pixel": [
+            1543.8,
+            837.6
+          ]
+        },
+        "service_window_upper_left": {
+          "observed_bbox_uv": [
+            0.135,
+            0.291374
+          ],
+          "reference_bbox_uv": [
+            0.14295,
+            0.29593
+          ],
+          "offset_pct_of_product_width": 0.87,
+          "observed_neutral_pixel": [
+            181.36,
+            291.03
+          ],
+          "official_source_pixel": [
+            697.7,
+            939.2
+          ]
+        },
+        "service_window_lower_right": {
+          "observed_bbox_uv": [
+            0.861667,
+            0.587577
+          ],
+          "reference_bbox_uv": [
+            0.86387,
+            0.58545
+          ],
+          "offset_pct_of_product_width": 0.28,
+          "observed_neutral_pixel": [
+            716.19,
+            516.73
+          ],
+          "official_source_pixel": [
+            1866.3,
+            1427.7
+          ]
+        },
+        "bay_arch_center": {
+          "observed_bbox_uv": [
+            0.5,
+            0.647139
+          ],
+          "reference_bbox_uv": [
+            0.5,
+            0.65095
+          ],
+          "offset_pct_of_product_width": 0.48,
+          "observed_neutral_pixel": [
+            450.0,
+            562.12
+          ],
+          "official_source_pixel": [
+            1276.5,
+            1538.2
+          ]
+        },
+        "left_charging_pad": {
+          "observed_bbox_uv": [
+            0.315,
+            0.793631
+          ],
+          "reference_bbox_uv": [
+            0.30376,
+            0.78588
+          ],
+          "offset_pct_of_product_width": 1.3,
+          "observed_neutral_pixel": [
+            313.84,
+            673.75
+          ],
+          "official_source_pixel": [
+            958.4,
+            1765.8
+          ]
+        },
+        "right_charging_pad": {
+          "observed_bbox_uv": [
+            0.686667,
+            0.793631
+          ],
+          "reference_bbox_uv": [
+            0.67444,
+            0.78588
+          ],
+          "offset_pct_of_product_width": 1.38,
+          "observed_neutral_pixel": [
+            587.39,
+            673.75
+          ],
+          "official_source_pixel": [
+            1559.3,
+            1765.8
+          ]
+        },
+        "center_lower_port": {
+          "observed_bbox_uv": [
+            0.5,
+            0.888609
+          ],
+          "reference_bbox_uv": [
+            0.48637,
+            0.89068
+          ],
+          "offset_pct_of_product_width": 1.43,
+          "observed_neutral_pixel": [
+            450.0,
+            746.12
+          ],
+          "official_source_pixel": [
+            1254.4,
+            1942.6
+          ]
+        },
+        "left_optical_patch_center": {
+          "observed_bbox_uv": [
+            0.29,
+            0.700262
+          ],
+          "reference_bbox_uv": [
+            0.28195,
+            0.70466
+          ],
+          "offset_pct_of_product_width": 0.98,
+          "observed_neutral_pixel": [
+            295.44,
+            602.6
+          ],
+          "official_source_pixel": [
+            923.0,
+            1628.8
+          ]
+        },
+        "middle_optical_patch_center": {
+          "observed_bbox_uv": [
+            0.5,
+            0.700262
+          ],
+          "reference_bbox_uv": [
+            0.48637,
+            0.69942
+          ],
+          "offset_pct_of_product_width": 1.36,
+          "observed_neutral_pixel": [
+            450.0,
+            602.6
+          ],
+          "official_source_pixel": [
+            1254.4,
+            1619.9
+          ]
+        },
+        "right_optical_patch_center": {
+          "observed_bbox_uv": [
+            0.708333,
+            0.701872
+          ],
+          "reference_bbox_uv": [
+            0.69624,
+            0.70335
+          ],
+          "offset_pct_of_product_width": 1.24,
+          "observed_neutral_pixel": [
+            603.33,
+            603.83
+          ],
+          "official_source_pixel": [
+            1594.6,
+            1626.5
+          ]
+        },
+        "window_release_center": {
+          "observed_bbox_uv": [
+            0.5,
+            0.585967
+          ],
+          "reference_bbox_uv": [
+            0.5,
+            0.58283
+          ],
+          "offset_pct_of_product_width": 0.28,
+          "observed_neutral_pixel": [
+            450.0,
+            515.51
+          ],
+          "official_source_pixel": [
+            1276.5,
+            1423.2
+          ]
+        }
+      },
+      "landmark_count": 12,
+      "median_offset_pct_of_product_width": 0.925,
+      "max_offset_pct_of_product_width": 1.43,
+      "max_offset_feature": "center_lower_port"
+    }
+  },
+  "limitations": [
+    "Small fasteners and disc centers have sharper landmarks than release paddles, curved bumper ends, striped insets and the edges of transparent frames. Several pixels of picking ambiguity are plausible on a 600-pixel comparison. No confidence interval is inferred.",
+    "The photographs do not identify the precise camera intrinsics. These two projections do not validate hidden dimensions or the full 3D exterior.",
+    "The V3 robot still differs in the silhouettes of the projecting side-brush tips and in the optical depth and tonal separation of its under-lid components. The station reference shows stronger dark edges around the cap, black patches and transparent service bezel than this neutral render."
+  ]
+}

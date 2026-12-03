@@ -1,0 +1,63 @@
+{
+  "pass": true,
+  "method": "Compare editable local mesh positions, polygon layout, material assignments and shader inputs/links, curves, text, part parents and selected modifier parameters. Scene cameras, stage, object poses and control rigs differ by design. Independent motion tests cover evaluated transforms.",
+  "blender": "5.2.2 LTS",
+  "scenes": {
+    "model/ROMO-P2-V3.blend": {
+      "sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "film/ROMO-P2-V3-vertical.blend": {
+      "sha256": "7ca064e305d6b8532f50e362488d842f29963f2636bc166842d269a7a9814f3d",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "film/ROMO-P2-V3-wide.blend": {
+      "sha256": "b5419ebff4d2fce6bb53fc4f1fc196302514c7d908da995892e3b2a139e056ac",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "model/ROMO-P2-V3-Inspection.blend": {
+      "sha256": "7fbebda73d413cb604baf1c3c27d474affc17744917924b8e42abaea19683ab9",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "model/ROMO-P2-V3-Key-Visual.blend": {
+      "sha256": "95d9a9f469d6d1918202363337bc6f8c35684b126e41cbd20cd637fe941a866d",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "model/ROMO-P2-V3-Residential.blend": {
+      "sha256": "2222c2e38eba9451cbdacd1c370cd9c7287aeb93b9e857e3becdc11980f931fb",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    },
+    "model/ROMO-P2-V3-Service.blend": {
+      "sha256": "428778e02e02e7c0ab19c464ad08b30b51af7f6ad582288e6b99f7ae2cea206c",
+      "product_surfaces": 589,
+      "product_materials": 89,
+      "product_hash": "1f6fc9cd71a1101ef3df3595f9d7ea6d04c9f440a55a10cf2f6d2fcdfbb32291",
+      "differences": [],
+      "missing_external_assets": []
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "edit": "Workstation path removed from ancillary image metadata. All pixel payloads, colour profiles and channels are carried through without decoding or re-encoding.",
+  "files": {
+    "stills/01-Assembly.png": {
+      "original_render_sha256": "70383e03637f553fe7943830e8bf8a11f37ea141300f49f812bd6bb9bef897b3",
+      "public_file_sha256": "4f6cb7115fb06afbb147e9e5ae3594e7d15d75a414fcf21c273ff85a26880cab"
+    },
+    "stills/02-Robot-top.png": {
+      "original_render_sha256": "2d04883f4e1a884993781252fc2b2c9b54e2677c14a3aaf92acbfa4dc5602ea2",
+      "public_file_sha256": "3879b2f6fbfc28c8e09e946b4121ea6ec5c88b577e5e1b5c209cf5d1902fad84"
+    },
+    "stills/03-Station-front.png": {
+      "original_render_sha256": "44f0daeebef6dde3dd386c00985876a3635f6653a898e6d413172aac09bb1db3",
+      "public_file_sha256": "d2b0c4d248e3c613d99df7822d116e580827b5c4ae5b01635512e2bfe1ccea9e"
+    },
+    "stills/04-Docked.png": {
+      "original_render_sha256": "2ce28be9ad7959018a18ed67c30ffccb4f51824dcf3c29c55f621079c351a9e1",
+      "public_file_sha256": "92717f0249bb79fb2863dd28cb29cca642bea1ee80b4c2274a9dd440302e0d0d"
+    },
+    "stills/05-Robot-optics.png": {
+      "original_render_sha256": "d21d0e4c949d811bd88f6cb3d703957e4a3865e2f9fa51b1ca919f697bf36d6e",
+      "public_file_sha256": "ba67c679aaa027062b2ca4f7e2d937d823797ac2934519702048bf9e678cc74e"
+    },
+    "stills/06-Station-side.png": {
+      "original_render_sha256": "33d8738ce7065aba998e05cface8eea1468b40ded8285b9b9bce0a9ce0c79287",
+      "public_file_sha256": "cc6f66cecd083de1cced46f89f1058d3324a6ba7e347cf7a00c60aa9719d3488"
+    },
+    "stills/07-Underside.png": {
+      "original_render_sha256": "a546ce9fda6a2683fd9766ffefdb516ec97b8165dd00c6df84ebcdbcad2cc25e",
+      "public_file_sha256": "c4fe95fa328bb215ae6a482006e154278945003c5e65540f2d6ea2577d6749bc"
+    },
+    "stills/08-Robot-profile.png": {
+      "original_render_sha256": "c19ebe6a718cacaf31fd56ac995433059daf6ecaef6ff43d8febf82de27d87c5",
+      "public_file_sha256": "11e5afcd53a7c27b9e41647a8c33b9d1d70f77e086d38d33c823ddb82b3d354f"
+    },
+    "stills/09-Station-fascia.png": {
+      "original_render_sha256": "75fb08d63f38afc092dbe5d221a0a3488c13f0dfc23eeb70433a347595bea761",
+      "public_file_sha256": "5d1a34a3ac44ef80e6d5428b40661c3f92269f326d14299437a8d3af9a8ea941"
+    },
+    "stills/10-Cutout.png": {
+      "original_render_sha256": "e488f6c86e8622578f46bddd7d7af03a8237c1f9b958e8b623a0cfb01dc1ef4f",
+      "public_file_sha256": "2bd9760b640b9e27ebd8afed02551dbca964c32d3ebb1dc0ae5702adb698010d"
+    },
+    "stills/11-Campaign.png": {
+      "original_render_sha256": "b3ca6c150204ad3a5c18c50999094b632b7155567b0fd102e33c8d6b1e5cc707",
+      "public_file_sha256": "41fa01757b054447b245c815970bb8ec39dfbe689229863f4eed6dfd33c745a1"
+    },
+    "stills/12-Window-macro.png": {
+      "original_render_sha256": "4ba1e9d9e95a915d02b7b970e058d3faed7b9a2de97092faf7b83363e653e9b1",
+      "public_file_sha256": "2a8e121948f8a9923b001d9c15066c6cd930b40a7329c9be7e7a280a9b37cf22"
+    },
+    "stills/13-Station-grille.png": {
+      "original_render_sha256": "79358b95fd7e3304eb7dab25bacb246535969bd604177a80b448db9755c777c6",
+      "public_file_sha256": "298dc77eedfc1b4f07abd70287a59d3c7360107c15b4891220db7aa200493df1"
+    },
+    "stills/14-Rolling-assembly.png": {
+      "original_render_sha256": "5e970b9e3133a61d4d58fd669318d565809444d185312b72b6be7dc4ff79f498",
+      "public_file_sha256": "2e5e3f634eb5d5e117b64505b4fd558c2fac813b9db7b91b4c710394d6997e78"
+    },
+    "stills/15-Service-access.png": {
+      "original_render_sha256": "0633dd7e495b28a95f181a758fa016622ea4a7f46fe10c7ae980b64dfdd29008",
+      "public_file_sha256": "231ac102b7bfd6fefb691adff49a0adda5b1e4e4d37af55e0399a3b697874a76"
+    },
+    "stills/16-Tank-hinge.png": {
+      "original_render_sha256": "703c10264493cbf493c738080889eff9c5284cbd293f237d78ede72485413753",
+      "public_file_sha256": "1161020292127421888333ade2124a1f16b2f2650707e34bf5108ae4c5ce71e2"
+    },
+    "stills/17-Window-light.png": {
+      "original_render_sha256": "e5eaf20ad4facd3765e6efb1996f49f8dfdeca4d91ac5fd60c7f7ebec36921e8",
+      "public_file_sha256": "1db3387546c33fa48ad7b4b8ca0deb73e11efb57bc29e4f75356fca6af9360c2"
+    },
+    "passes/11-Campaign.exr": {
+      "original_render_sha256": "c4c8710a54cb5fb410a497309c5b477f23d621b96e397799388e489af503ab7d",
+      "public_file_sha256": "c5460bad94b8fa246c3b6ee3268a8f235b233ac9939fbeb26e956ef4f94bfba5"
+    },
+    "previs/02-Robot-top.png": {
+      "original_render_sha256": "b1fa053b756babd4d6b6d22900ae010da6b5b59f94ba12455eb84cbd624a0cf1",
+      "public_file_sha256": "40a504f6c18fceb70b315d9c460aa4e1febf5537576b86f6ce2f921bd92c50e7"
+    },
+    "previs/12-Window-macro.png": {
+      "original_render_sha256": "fa23335ff75c089537747dc34a67d1a7c02ee0507a5e9a5b65ddcf62e6d66188",
+      "public_file_sha256": "d17e6995c6b4f1b77a190a5d1b6417af082309520098e4e4eef839b82e270055"
+    },
+    "previs/13-Station-grille.png": {
+      "original_render_sha256": "e0a17ee4d42fc287e9e6802341d2e49119408117040df6373c2f63e47e020ee6",
+      "public_file_sha256": "98626f54344bc86d856b483b9efb6c3caa2b2ba4d49be2f9826b232b71c1317d"
+    },
+    "previs/14-Rolling-assembly.png": {
+      "original_render_sha256": "b1344fb90001238f773ca0a7529588aee5da1d0482a9aae2844a08764c05f3ee",
+      "public_file_sha256": "29b143b373598ce98a3e61df527069ba9e0570f95e5a547c42516c8dcdd9f45e"
+    },
+    "qa/cmf-raking.png": {
+      "original_render_sha256": "ba1ea8901c0fb107eca078ec9e3b19d057d013c9b5add71a4ccce2b2825b6011",
+      "public_file_sha256": "9076da954d5feedd4defa30584bfd1c3339e5b2635b048d98f48a812a4344783"
+    },
+    "qa/open-tanks-both.png": {
+      "original_render_sha256": "7e42b130aadf9c404a2cc07be342d1a46289e612a7ed09521c51a4a85731fdcf",
+      "public_file_sha256": "0d7f350c105579074c6798e61fa788a41a9b13fb51248702bdb07ed95c4e5919"
+    },
+    "qa/surface-plates/clean-tank-closed.png": {
+      "original_render_sha256": "a080cda8f2eb44aa31183e99c39263c29c393dc77f053b4afe7018c6cf65a33f",
+      "public_file_sha256": "95fdff04fa88452dcd1db7387afd60ed8c5d83462190215a25227be633f26787"
+    },
+    "qa/surface-plates/clean-tank-open.png": {
+      "original_render_sha256": "b89065314eed40c289a9c848329388cc48e845e2f863da46417c6cc42038efde",
+      "public_file_sha256": "a94811331cfa0c63515f3a1bb8fe3db9a894635967f44544c41d1fde766e11b3"
+    },
+    "qa/surface-plates/optics-cool-softbox.png": {
+      "original_render_sha256": "fda40dc81dfca00ef62aec19bc400957b32422de937fef23ca99bb82cb79c2ee",
+      "public_file_sha256": "1f53e33050fe49af42be747bf768b29b51c67509ecdb001579d27661a637ec2c"
+    },
+    "qa/surface-plates/optics-warm-strip.png": {
+      "original_render_sha256": "978b4e29af490c246786db7d6cbba21921c33ea5d4668505cba6fbfa70a9ba8c",
+      "public_file_sha256": "2651e053c5f8f3f19371c8d054769591a72a3d80a17851947f70a2fe9fe49cd3"
+    },
+    "qa/surface-plates/roller-pair.png": {
+      "original_render_sha256": "fbed2ce6791bd995968d5544b66c3b0792b9de04d051389a44c16322c7cad3f3",
+      "public_file_sha256": "8ca7a58009548f868304718b543ca26111ee14088669a5c0f24e5853caf3d23d"
+    },
+    "qa/surface-plates/waste-tank-closed.png": {
+      "original_render_sha256": "3a27582ee5451f18348e6390c577adc81ae0f408710eb5be04db2f9437468d1b",
+      "public_file_sha256": "bba7299be62480c26486070a0e54f9f62780f4822dafb27e47710675b368ac0e"
+    },
+    "qa/surface-plates/waste-tank-open.png": {
+      "original_render_sha256": "efd7ebd14773754a0d0a72c775184a2447157c54e512f5425df0481159bf4f6e",
+      "public_file_sha256": "d6f5d2a00b8166f50c6b12a9842aaf87283a5b8be1d37f2e16e355280a52b4d1"
+    },
+    "qa/revision/robot-top-neutral.png": {
+      "original_render_sha256": "bfb22ce334188a279fc5d9991623e6b0b7520a2fceda2211ecf7590219ff1982",
+      "public_file_sha256": "a5b3925e2fbd673fcb590e48618ac006af70f8d9bdcfb40c2a2acd0981e3ad43"
+    },
+    "qa/revision/station-front-neutral.png": {
+      "original_render_sha256": "de704f771005b58eb5d4f63ad6b1ba25be307c07f8913a565c2f6d1992c5870f",
+      "public_file_sha256": "a77c38934217eb44dfd328b286295cebd881e4244b2e2b29b6ec6093292db992"
+    },
+    "qa/revision/robot-top-matte.png": {
+      "original_render_sha256": "db73a2f583df66d2766cd387eba7c1f155a1b5e0118f9b7124469eb40ecc7d6f",
+      "public_file_sha256": "55566d24630246364be7b72dd765dcbde99ba6962e72015f80108239df3264a7"
+    },
+    "qa/revision/station-front-matte.png": {
+      "original_render_sha256": "3062fdb24b7a4c90a446d18db7c705dd52b91f491cfb9b75deba24cdbc9a8551",
+      "public_file_sha256": "2a492a0961541e150f00636874c0a2c01d0d6a0316b22604f886963f719c4440"
+    }
+  }
+}

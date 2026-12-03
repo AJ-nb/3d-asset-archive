@@ -1,0 +1,17 @@
+{
+  "layout": "vertical",
+  "frames": [
+    85,
+    120
+  ],
+  "method": "48 points around each conservative 66.8 mm pad radius, for both pads, on every frame. Bottom-left UV origin. Includes the extended endpoint.",
+  "min_uv": [
+    0.049999963492155075,
+    0.4208533465862274
+  ],
+  "max_uv": [
+    0.949999988079071,
+    0.6991466283798218
+  ],
+  "lens_mm": 63.02254867553711
+}

@@ -1,0 +1,44 @@
+{
+  "film/ROMO-P2-V3-vertical.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 650
+  },
+  "film/ROMO-P2-V3-wide.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 650
+  },
+  "model/ROMO-P2-V3-Inspection.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 641
+  },
+  "model/ROMO-P2-V3-Key-Visual.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 654
+  },
+  "model/ROMO-P2-V3-Residential.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 703
+  },
+  "model/ROMO-P2-V3-Service.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 634
+  },
+  "model/ROMO-P2-V3.blend": {
+    "blender": "5.2.2 LTS",
+    "project_relative_dependencies": [],
+    "scenes": 1,
+    "objects": 652
+  }
+}

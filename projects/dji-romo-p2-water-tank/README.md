@@ -1,6 +1,6 @@
 # DJI ROMO P2 水箱版 · 净，自有章法
 
-> 推荐查看 [V2 外观重建](v2/)，包含修订后的机身、传感器窗、基站、对比图及对应广告。本页存档 V1，原工程与 [V1 发行版](https://github.com/AJ-nb/3d-asset-archive/releases/tag/dji-romo-p2-water-tank-v1) 可继续下载。
+> [V3 工程与广告](v3/) · [V2 外观重建](v2/) · [V1 发行版](https://github.com/AJ-nb/3d-asset-archive/releases/tag/dji-romo-p2-water-tank-v1)。本页存档 V1。
 
 ![透明机身与水箱基站的主视觉](files/stills/01-Hero.png)
 

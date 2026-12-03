@@ -1,0 +1,366 @@
+{
+  "source": "ROMO-P2-V3.blend",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "surface_script_sha256": "b5e0f9cdddb79fa444851e09992886b811348ca8b7164a1f9512f1eaab27c707",
+  "blender": "5.2.2 LTS",
+  "shader": "Cycles / AgX",
+  "evaluated_mesh_checks": {
+    "RF_Barrel chamfer -1": {
+      "vertices": 208,
+      "faces": 208,
+      "volume_mm3": 12.428,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Barrel chamfer 1": {
+      "vertices": 208,
+      "faces": 208,
+      "volume_mm3": 12.428,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Brush ferrule (-42.5, -1)": {
+      "vertices": 576,
+      "faces": 576,
+      "volume_mm3": 870.293,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Brush ferrule (-42.5, 1)": {
+      "vertices": 432,
+      "faces": 432,
+      "volume_mm3": 69.858,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Brush ferrule (42.5, -1)": {
+      "vertices": 432,
+      "faces": 432,
+      "volume_mm3": 69.858,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Brush ferrule (42.5, 1)": {
+      "vertices": 576,
+      "faces": 576,
+      "volume_mm3": 870.293,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Centre lidar saddle": {
+      "vertices": 292,
+      "faces": 186,
+      "volume_mm3": 3184.506,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Fisheye coated glass -1": {
+      "vertices": 640,
+      "faces": 562,
+      "volume_mm3": 64.65,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Fisheye coated glass 1": {
+      "vertices": 640,
+      "faces": 562,
+      "volume_mm3": 64.65,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Fisheye recess -1": {
+      "vertices": 800,
+      "faces": 800,
+      "volume_mm3": 220.856,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Fisheye recess 1": {
+      "vertices": 800,
+      "faces": 800,
+      "volume_mm3": 220.856,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Helical sweeper fins -1": {
+      "vertices": 7840,
+      "faces": 7840,
+      "volume_mm3": 13193.181,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Helical sweeper fins 1": {
+      "vertices": 7840,
+      "faces": 7840,
+      "volume_mm3": 13364.21,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Iris -1": {
+      "vertices": 288,
+      "faces": 218,
+      "volume_mm3": 6.49,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Iris 1": {
+      "vertices": 288,
+      "faces": 218,
+      "volume_mm3": 6.49,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Lens retaining threads -1": {
+      "vertices": 224,
+      "faces": 224,
+      "volume_mm3": 44.603,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Lens retaining threads 1": {
+      "vertices": 224,
+      "faces": 224,
+      "volume_mm3": 44.603,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Main roller core -1": {
+      "vertices": 504,
+      "faces": 434,
+      "volume_mm3": 16306.735,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Main roller core 1": {
+      "vertices": 504,
+      "faces": 434,
+      "volume_mm3": 16306.735,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Optical diaphragm seat -1": {
+      "vertices": 1200,
+      "faces": 1200,
+      "volume_mm3": 72.57,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Optical diaphragm seat 1": {
+      "vertices": 1200,
+      "faces": 1200,
+      "volume_mm3": 72.57,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Optical hardcoat window": {
+      "vertices": 704,
+      "faces": 450,
+      "volume_mm3": 1266.347,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Optics black window gasket": {
+      "vertices": 1296,
+      "faces": 1296,
+      "volume_mm3": 543.082,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Projector glass -6.4": {
+      "vertices": 144,
+      "faces": 110,
+      "volume_mm3": 17.223,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Projector glass 6.1": {
+      "vertices": 144,
+      "faces": 110,
+      "volume_mm3": 17.223,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Projector lens well -6.4": {
+      "vertices": 216,
+      "faces": 182,
+      "volume_mm3": 354.166,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Projector lens well 6.1": {
+      "vertices": 216,
+      "faces": 182,
+      "volume_mm3": 354.166,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Recessed dark optical cavity": {
+      "vertices": 212,
+      "faces": 210,
+      "volume_mm3": 1321.973,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Sculpted optical window reveal": {
+      "vertices": 1944,
+      "faces": 1944,
+      "volume_mm3": 6908.037,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Stationary roller bearing -1": {
+      "vertices": 432,
+      "faces": 432,
+      "volume_mm3": 108.717,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Stationary roller bearing 1": {
+      "vertices": 432,
+      "faces": 432,
+      "volume_mm3": 108.717,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Stationary roller end-yoke -1": {
+      "vertices": 462,
+      "faces": 458,
+      "volume_mm3": 53.711,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    },
+    "RF_Stationary roller end-yoke 1": {
+      "vertices": 462,
+      "faces": 458,
+      "volume_mm3": 53.711,
+      "boundary_or_overconnected_edges": 0,
+      "inconsistent_winding": 0,
+      "nonadjacent_face_crossings": 0,
+      "zero_area": 0
+    }
+  },
+  "all_renderable_product_neighbours": {
+    "renderable_robot_components": 398,
+    "neutral_revised_components": 33,
+    "neutral_pairs": 12573,
+    "sweeps": [
+      {
+        "axis": "RF_Roller_L",
+        "rotating": [
+          "RF_Brush ferrule (-42.5, -1)",
+          "RF_Brush ferrule (42.5, -1)",
+          "RF_Helical sweeper fins -1",
+          "RF_Main roller core -1"
+        ],
+        "targets": 394,
+        "sampled_angles": 72,
+        "degree_increment": 5
+      },
+      {
+        "axis": "RF_Roller_R",
+        "rotating": [
+          "RF_Brush ferrule (-42.5, 1)",
+          "RF_Brush ferrule (42.5, 1)",
+          "RF_Helical sweeper fins 1",
+          "RF_Main roller core 1"
+        ],
+        "targets": 394,
+        "sampled_angles": 72,
+        "degree_increment": 5
+      }
+    ],
+    "detected_crossings": 0,
+    "limits": "Broad-phase axis-aligned bounds followed by triangle BVH. Finite samples detect observed surface crossings. They do not prove mechanical tolerance or continuous collision clearance."
+  },
+  "reapplied_idempotently": true,
+  "roller_rotating_part_crossings": {
+    "RF_Helical sweeper fins -1 / RF_Main roller core -1": 0,
+    "RF_Helical sweeper fins -1 / RF_Brush ferrule (-42.5, -1)": 0,
+    "RF_Helical sweeper fins -1 / RF_Brush ferrule (42.5, -1)": 0,
+    "RF_Main roller core -1 / RF_Brush ferrule (-42.5, -1)": 0,
+    "RF_Main roller core -1 / RF_Brush ferrule (42.5, -1)": 0,
+    "RF_Brush ferrule (-42.5, -1) / RF_Brush ferrule (42.5, -1)": 0,
+    "RF_Helical sweeper fins 1 / RF_Main roller core 1": 0,
+    "RF_Helical sweeper fins 1 / RF_Brush ferrule (-42.5, 1)": 0,
+    "RF_Helical sweeper fins 1 / RF_Brush ferrule (42.5, 1)": 0,
+    "RF_Main roller core 1 / RF_Brush ferrule (-42.5, 1)": 0,
+    "RF_Main roller core 1 / RF_Brush ferrule (42.5, 1)": 0,
+    "RF_Brush ferrule (-42.5, 1) / RF_Brush ferrule (42.5, 1)": 0
+  },
+  "comparison": "The updated underside includes the companion rig_revision pocket and open keeper.",
+  "scenes_rendered": [
+    "front neutral softbox",
+    "front grazing strip",
+    "roller underside"
+  ],
+  "official_sources": [
+    "https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit",
+    "https://store.dji.com/si/product/romo-rubber-roller-brush",
+    "https://www.mynewsdesk.com/uk/dji/images/romo-p2-anti-tangle-performance-dot-png-3531519"
+  ],
+  "limits": "Photo-derived fascia tooling, lens cross-section, diaphragm and rubber wing thickness are estimates. Accessory dimensions refer to the pair with mounts, not to one rotor. Rig clearance is checked by the separate assembly audit."
+}

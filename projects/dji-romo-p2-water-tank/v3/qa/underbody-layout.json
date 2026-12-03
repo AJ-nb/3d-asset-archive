@@ -1,0 +1,132 @@
+{
+  "source_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "reference": "https://manuals.romo.tech/b837a7b0f0e74b71a2a5d2b994507c0e/romo-2/UM/ROMO_P2_A2_UM_zh-cn.pdf#page=7",
+  "manual_pdf_sha256": "d5a19d8e331ccb1495c74e386bc11877a3bc3c6003c15273bcc5453737406892",
+  "reference_crop": "pdftoppm -f 7 -l 7 -singlefile -r 640 -x 860 -y 1050 -W 1220 -H 1000 -png p2.pdf bottom",
+  "basis": "P7 circle centre (507.0,500.6) px and diameter 923.1 px, scaled to 351 mm. Coordinates are right and forward in the drawing. The product is read at full mop deployment, neutral brush extension and zero lift. The cleanable soft disk is measured excluding individual outer yarn loops.",
+  "interpretation": "Read-back checks fidelity to the drawing used in construction. Diagram anchor-reading allowance approximately 3 pixels (1.14 mm). Actual dimensional and pose error is unknown.",
+  "anchors": {
+    "wheel left": {
+      "object": "RF_Wheel_L",
+      "manual_uv": [
+        205,
+        500
+      ],
+      "manual_xy_mm": [
+        -114.833,
+        -0.228
+      ],
+      "blender_xy_mm": [
+        -115.0,
+        -0.0
+      ],
+      "distance_mm": 0.283
+    },
+    "wheel right": {
+      "object": "RF_Wheel_R",
+      "manual_uv": [
+        809,
+        499
+      ],
+      "manual_xy_mm": [
+        114.833,
+        -0.608
+      ],
+      "blender_xy_mm": [
+        115.0,
+        -0.0
+      ],
+      "distance_mm": 0.631
+    },
+    "caster swivel": {
+      "object": "RF_Caster_Yaw",
+      "manual_uv": [
+        506.8,
+        849.6
+      ],
+      "manual_xy_mm": [
+        -0.076,
+        132.704
+      ],
+      "blender_xy_mm": [
+        -0.0,
+        133.0
+      ],
+      "distance_mm": 0.306
+    },
+    "side brush left": {
+      "object": "RF_SideBrushRotor_L",
+      "manual_uv": [
+        220.7,
+        764.2
+      ],
+      "manual_xy_mm": [
+        -108.863,
+        100.231
+      ],
+      "blender_xy_mm": [
+        -109.0,
+        100.0
+      ],
+      "distance_mm": 0.269
+    },
+    "side brush right": {
+      "object": "RF_SideBrushRotor_R",
+      "manual_uv": [
+        793.6,
+        765.3
+      ],
+      "manual_xy_mm": [
+        108.977,
+        100.65
+      ],
+      "blender_xy_mm": [
+        109.0,
+        100.0
+      ],
+      "distance_mm": 0.65
+    },
+    "mop left": {
+      "object": "RF_Mop_L",
+      "manual_uv": [
+        336.3,
+        249.6
+      ],
+      "manual_xy_mm": [
+        -64.907,
+        -95.44
+      ],
+      "blender_xy_mm": [
+        -65.0,
+        -95.0
+      ],
+      "distance_mm": 0.45
+    },
+    "mop right extended": {
+      "object": "RF_Mop_R",
+      "manual_uv": [
+        1004.1,
+        270.5
+      ],
+      "manual_xy_mm": [
+        189.018,
+        -87.493
+      ],
+      "blender_xy_mm": [
+        189.0,
+        -87.0
+      ],
+      "distance_mm": 0.494
+    }
+  },
+  "max_anchor_delta_mm": 0.65,
+  "modeled_fabric_diameters_mm": {
+    "mop left": 133.0,
+    "mop right extended": 133.0
+  },
+  "manual_scaled_pad_diameter_mm": [
+    133.464,
+    133.502
+  ],
+  "accessory_reference": "https://store.dji.com/cn/product/romo-2-series-cleaning-accessory-kit?set_region=CN"
+}

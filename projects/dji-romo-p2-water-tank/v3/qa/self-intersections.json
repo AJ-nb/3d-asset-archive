@@ -1,0 +1,8 @@
+{
+  "sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "objects_checked": 589,
+  "method": "Evaluated Blender BVH polygon overlaps excluding face pairs sharing vertices. Separate-shell crosses in a compound object are reported separately. Does not test between different objects or coplanar contact.",
+  "parts_within_shell_hits": 0,
+  "parts_between_shell_hits": 0,
+  "details": {}
+}

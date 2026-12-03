@@ -1,0 +1,205 @@
+{
+  "pass": true,
+  "scene": "ROMO-P2-V3-wide.blend",
+  "film_sha256": "b5419ebff4d2fce6bb53fc4f1fc196302514c7d908da995892e3b2a139e056ac",
+  "camera": "03 | Mop arm deployment",
+  "frame": 118,
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "source_reference": "https://se-cdn.djiits.com/tpc/uploads/carousel/image/bbc2059b342c5f39c9e5b66bffd93d1b@ultra.jpg",
+  "basis": "The visible cover, bowl and arm follow the official extended-arm product image. Wall depths, screw seats and travel clearances are fitted to the CG assembly.",
+  "rays": [
+    {
+      "target_mm": [
+        16.85,
+        -120.87,
+        35.05
+      ],
+      "camera_xy_px": [
+        783.25,
+        395.19
+      ],
+      "expected": "RF_Right mop moulded recess",
+      "first_hit": "RF_Right mop moulded recess",
+      "first_hit_local_mm": [
+        16.85,
+        -120.87,
+        35.05
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        34.52,
+        -106.73,
+        33.24
+      ],
+      "camera_xy_px": [
+        835.9,
+        447.87
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        34.52,
+        -106.73,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        51.61,
+        -122.17,
+        33.24
+      ],
+      "camera_xy_px": [
+        914.93,
+        416.27
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        51.61,
+        -122.17,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        66.22,
+        -92.54,
+        33.24
+      ],
+      "camera_xy_px": [
+        943.91,
+        518.99
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        66.22,
+        -92.54,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        55.95,
+        -78.7,
+        33.24
+      ],
+      "camera_xy_px": [
+        891.21,
+        553.25
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        55.95,
+        -78.7,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        92.51,
+        -115.42,
+        33.24
+      ],
+      "camera_xy_px": [
+        1065.05,
+        471.6
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        92.51,
+        -115.42,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        67.34,
+        -62.68,
+        35.05
+      ],
+      "camera_xy_px": [
+        920.19,
+        619.11
+      ],
+      "expected": "RF_Right mop moulded recess",
+      "first_hit": "RF_Right mop moulded recess",
+      "first_hit_local_mm": [
+        67.34,
+        -62.68,
+        35.05
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        24.34,
+        -87.4,
+        33.24
+      ],
+      "camera_xy_px": [
+        777.98,
+        497.94
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        24.34,
+        -87.4,
+        33.24
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        48.02,
+        -69.81,
+        33.24
+      ],
+      "camera_xy_px": [
+        851.71,
+        574.32
+      ],
+      "expected": "RF_Right mop actuator service cover",
+      "first_hit": "RF_Right mop actuator service cover",
+      "first_hit_local_mm": [
+        48.02,
+        -69.812,
+        33.243
+      ],
+      "match": true
+    },
+    {
+      "target_mm": [
+        6.22,
+        -110.35,
+        32.4
+      ],
+      "camera_xy_px": [
+        733.19,
+        410.98
+      ],
+      "expected": "RF_Right mop moulded recess",
+      "first_hit": "RF_Right mop moulded recess",
+      "first_hit_local_mm": [
+        6.22,
+        -110.349,
+        32.399
+      ],
+      "match": true
+    }
+  ]
+}

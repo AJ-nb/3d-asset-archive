@@ -1,0 +1,292 @@
+{
+  "coordinates": "ground-centered, forward -Y; neutral solid casing and eight structural meshes",
+  "envelope_of_named_shells_mm": [
+    [
+      -175.4997,
+      175.4997
+    ],
+    [
+      -175.5,
+      175.25
+    ],
+    [
+      14.8,
+      98.0
+    ]
+  ],
+  "shells": {
+    "One-piece porcelain U bumper": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -175.4997,
+          175.4997
+        ],
+        [
+          -175.5,
+          10.0668
+        ],
+        [
+          17.7,
+          96.0
+        ]
+      ]
+    },
+    "Clear sculpted top cover": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -171.867,
+          171.867
+        ],
+        [
+          -145.4,
+          173.35
+        ],
+        [
+          93.25,
+          98.0
+        ]
+      ]
+    },
+    "Clear aft continuous wrap": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -174.7098,
+          174.7098
+        ],
+        [
+          13.44,
+          175.25
+        ],
+        [
+          23.8,
+          94.1
+        ]
+      ]
+    },
+    "Lower chassis wrap": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -173.0,
+          173.0
+        ],
+        [
+          -173.0,
+          173.0
+        ],
+        [
+          20.0,
+          72.0
+        ]
+      ]
+    },
+    "Lower pan underside": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -171.0,
+          171.0
+        ],
+        [
+          -171.0,
+          171.0
+        ],
+        [
+          14.8,
+          39.0
+        ]
+      ]
+    },
+    "Sculpted optical window reveal": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -71.4,
+          71.4
+        ],
+        [
+          -175.46,
+          -152.2873
+        ],
+        [
+          32.3,
+          77.3
+        ]
+      ]
+    },
+    "Optical hardcoat window": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -53.58,
+          53.58
+        ],
+        [
+          -165.6,
+          -156.0583
+        ],
+        [
+          41.0,
+          71.2
+        ]
+      ]
+    },
+    "Underglass mounting tub": {
+      "open_or_nonmanifold_edges": 0,
+      "bounds_mm": [
+        [
+          -169.3,
+          169.3
+        ],
+        [
+          -153.2024,
+          169.3
+        ],
+        [
+          36.0,
+          76.5
+        ]
+      ]
+    }
+  },
+  "front_aperture_rays": [
+    {
+      "x_mm": -65,
+      "z_mm": 55,
+      "nearest_part": "RF_Sculpted optical window reveal",
+      "nearest_y_mm": -155.997
+    },
+    {
+      "x_mm": -43,
+      "z_mm": 55,
+      "nearest_part": "RF_Optical hardcoat window",
+      "nearest_y_mm": -159.918
+    },
+    {
+      "x_mm": -25,
+      "z_mm": 55,
+      "nearest_part": "RF_Fisheye coated glass 1",
+      "nearest_y_mm": -164.703
+    },
+    {
+      "x_mm": 0,
+      "z_mm": 55,
+      "nearest_part": "RF_Centre lidar saddle",
+      "nearest_y_mm": -168.4
+    },
+    {
+      "x_mm": 25,
+      "z_mm": 55,
+      "nearest_part": "RF_Fisheye coated glass -1",
+      "nearest_y_mm": -164.703
+    },
+    {
+      "x_mm": 43,
+      "z_mm": 55,
+      "nearest_part": "RF_Optical hardcoat window",
+      "nearest_y_mm": -159.918
+    },
+    {
+      "x_mm": 65,
+      "z_mm": 55,
+      "nearest_part": "RF_Sculpted optical window reveal",
+      "nearest_y_mm": -155.997
+    }
+  ],
+  "exposed_pocket": true,
+  "rays_to_lens_centres": [
+    {
+      "x_mm": 28.425,
+      "z_mm": 57.5,
+      "nearest_part": "RF_Fisheye coated glass -1",
+      "nearest_y_mm": -164.573
+    },
+    {
+      "x_mm": -28.425,
+      "z_mm": 57.5,
+      "nearest_part": "RF_Fisheye coated glass 1",
+      "nearest_y_mm": -164.573
+    },
+    {
+      "x_mm": 10.24,
+      "z_mm": 51.8,
+      "nearest_part": "RF_Projector glass -6.4",
+      "nearest_y_mm": -168.05
+    },
+    {
+      "x_mm": -9.76,
+      "z_mm": 51.8,
+      "nearest_part": "RF_Projector glass 6.1",
+      "nearest_y_mm": -168.05
+    }
+  ],
+  "rig": [
+    {
+      "control": 0.0,
+      "pivot_mm": [
+        -126.828,
+        58.423,
+        0.0
+      ],
+      "pad_mm": [
+        -69.0,
+        95.0,
+        0.0
+      ],
+      "hinge_to_pad_mm": 68.4251,
+      "local_swing_degrees": 0.0,
+      "wheel_rotation_radians": 0.0
+    },
+    {
+      "control": 0.5,
+      "pivot_mm": [
+        -126.828,
+        58.423,
+        0.0
+      ],
+      "pad_mm": [
+        -131.38,
+        126.696,
+        0.0
+      ],
+      "hinge_to_pad_mm": 68.4251,
+      "local_swing_degrees": 61.5,
+      "wheel_rotation_radians": -1.5
+    },
+    {
+      "control": 1.0,
+      "pivot_mm": [
+        -126.828,
+        58.423,
+        0.0
+      ],
+      "pad_mm": [
+        -189.0,
+        87.0,
+        0.0
+      ],
+      "hinge_to_pad_mm": 68.4251,
+      "local_swing_degrees": 123.0,
+      "wheel_rotation_radians": -3.0
+    }
+  ],
+  "drive_frames_tested": 31,
+  "max_link_length_drift_mm": 1.8e-05,
+  "screen_openings": 1171,
+  "mesh_objects": 469,
+  "underside_service_details": {
+    "closed_parts": 19,
+    "nonmanifold_edges": 0,
+    "caster_tyre_fairing_surface_intersections": 0,
+    "side_brush_clearance_poses": 37,
+    "side_brush_members_tested_per_pose": 56,
+    "fixed_to_side_brush_mesh_intersections": 0,
+    "angular_sampling_degrees": 10
+  },
+  "attention": "Photo-reconstructed hidden supports, control positions and dimensional tolerances are inferred. No physical unit measured.",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "reproduction": "blender -b -P build/robot_geometry_check.py"
+}

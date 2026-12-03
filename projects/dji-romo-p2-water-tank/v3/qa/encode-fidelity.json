@@ -1,0 +1,361 @@
+{
+  "method": "Every decoded clean H.264 frame is compared, in YUV420 8-bit limited range, with its same-index source JPEG converted by the production filter. FFmpeg SSIM All is sample-count weighted across three planes. Per-shot means are arithmetic means across frames.",
+  "source_video_conversion": "scale=iw:ih:in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,setsar=1,format=yuv420p",
+  "frames_per_second": 24,
+  "ffmpeg_version": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "ordered_source_digest": "SHA256 of consecutive ASCII filename, NUL and binary file SHA256, one record per frame in timeline order.",
+  "comparison_sheets": "Full-frame source and decoder thumbnails, corresponding 1:1 crops at the 144-pixel grid tile of largest mean absolute RGB error, and the RGB difference magnified x4. Ref and decoded views both use the same limited BT.709 to full RGB conversion.",
+  "scope": "Measures still-image encoding similarity from the produced JPEG source and the clean edit. Motion/design defects already present in JPEGs, functional truth, audio, captions, palette calibration and subsequent platform transcodes are outside this metric.",
+  "calibration": {
+    "exact_control_frames": 8,
+    "exact_control_ssim": 1.0,
+    "damaged_frame_expected": 5,
+    "damaged_frame_detected": 5,
+    "damaged_frame_ssim": 0.709502,
+    "incorrect_frame_count_rejected": true
+  },
+  "layouts": {
+    "wide": {
+      "file": "ROMO-P2-wide-clean.mp4",
+      "file_sha256": "9f6533a8ab41776c7b18fd1b54fb9267362443aa14e9904415395e5cd7e9b566",
+      "sequence_sha256": "3e2c3a18f87e4bc088ea6ac293bfa59de5f79e56d9874df3fbc53da1a272ecf2",
+      "width": 1920,
+      "height": 1080,
+      "max_pts_deviation_s": 3e-07,
+      "all_frames": {
+        "first_frame": 1,
+        "last_frame": 432,
+        "count": 432,
+        "mean": {
+          "Y": 0.995999,
+          "U": 0.998336,
+          "V": 0.998576,
+          "All": 0.996818
+        },
+        "minimum": {
+          "Y": 0.992342,
+          "U": 0.996217,
+          "V": 0.996478,
+          "All": 0.994497
+        },
+        "worst_all_frame": 216,
+        "worst_all_time_s": 8.958333
+      },
+      "shots": [
+        {
+          "shot": "Transparent crown",
+          "first_frame": 1,
+          "last_frame": 48,
+          "count": 48,
+          "mean": {
+            "Y": 0.99474,
+            "U": 0.997112,
+            "V": 0.997527,
+            "All": 0.9956
+          },
+          "minimum": {
+            "Y": 0.993533,
+            "U": 0.99693,
+            "V": 0.997326,
+            "All": 0.99475
+          },
+          "worst_all_frame": 20,
+          "worst_all_time_s": 0.791667
+        },
+        {
+          "shot": "Stereo optics",
+          "first_frame": 49,
+          "last_frame": 84,
+          "count": 36,
+          "mean": {
+            "Y": 0.996897,
+            "U": 0.99849,
+            "V": 0.99866,
+            "All": 0.997456
+          },
+          "minimum": {
+            "Y": 0.996231,
+            "U": 0.998237,
+            "V": 0.998405,
+            "All": 0.996939
+          },
+          "worst_all_frame": 83,
+          "worst_all_time_s": 3.416667
+        },
+        {
+          "shot": "Mop arm",
+          "first_frame": 85,
+          "last_frame": 120,
+          "count": 36,
+          "mean": {
+            "Y": 0.995782,
+            "U": 0.997047,
+            "V": 0.997212,
+            "All": 0.996231
+          },
+          "minimum": {
+            "Y": 0.993739,
+            "U": 0.996217,
+            "V": 0.996478,
+            "All": 0.994619
+          },
+          "worst_all_frame": 120,
+          "worst_all_time_s": 4.958333
+        },
+        {
+          "shot": "Cleaning at the edge",
+          "first_frame": 121,
+          "last_frame": 192,
+          "count": 72,
+          "mean": {
+            "Y": 0.995172,
+            "U": 0.997797,
+            "V": 0.998254,
+            "All": 0.996123
+          },
+          "minimum": {
+            "Y": 0.993683,
+            "U": 0.997636,
+            "V": 0.99813,
+            "All": 0.99511
+          },
+          "worst_all_frame": 126,
+          "worst_all_time_s": 5.208333
+        },
+        {
+          "shot": "Water tank station",
+          "first_frame": 193,
+          "last_frame": 270,
+          "count": 78,
+          "mean": {
+            "Y": 0.994414,
+            "U": 0.998953,
+            "V": 0.999041,
+            "All": 0.995942
+          },
+          "minimum": {
+            "Y": 0.992342,
+            "U": 0.998735,
+            "V": 0.998876,
+            "All": 0.994497
+          },
+          "worst_all_frame": 216,
+          "worst_all_time_s": 8.958333
+        },
+        {
+          "shot": "Return to dock",
+          "first_frame": 271,
+          "last_frame": 350,
+          "count": 80,
+          "mean": {
+            "Y": 0.997033,
+            "U": 0.998722,
+            "V": 0.998892,
+            "All": 0.997624
+          },
+          "minimum": {
+            "Y": 0.996367,
+            "U": 0.998501,
+            "V": 0.998657,
+            "All": 0.997151
+          },
+          "worst_all_frame": 296,
+          "worst_all_time_s": 12.291667
+        },
+        {
+          "shot": "Product and call to action",
+          "first_frame": 351,
+          "last_frame": 432,
+          "count": 82,
+          "mean": {
+            "Y": 0.997663,
+            "U": 0.999058,
+            "V": 0.999282,
+            "All": 0.998165
+          },
+          "minimum": {
+            "Y": 0.997128,
+            "U": 0.998789,
+            "V": 0.999087,
+            "All": 0.997754
+          },
+          "worst_all_frame": 380,
+          "worst_all_time_s": 15.791667
+        }
+      ],
+      "comparison": "encode-fidelity-wide.png",
+      "comparison_sha256": "aae23055f28dd77c4354f6e3c1e607367eb4bba38d859c90d37cd30c0e2e69ea"
+    },
+    "vertical": {
+      "file": "ROMO-P2-vertical-clean.mp4",
+      "file_sha256": "11c1821eb47b582d84ad6da0cd52ac41e22ed0fd77de82b89eb0595733544a0d",
+      "sequence_sha256": "59bfca7e4c62a90736f6b44341c35bd7b11bf756707df5f7979824f170ece85e",
+      "width": 1080,
+      "height": 1920,
+      "max_pts_deviation_s": 3e-07,
+      "all_frames": {
+        "first_frame": 1,
+        "last_frame": 432,
+        "count": 432,
+        "mean": {
+          "Y": 0.997262,
+          "U": 0.998808,
+          "V": 0.999017,
+          "All": 0.997812
+        },
+        "minimum": {
+          "Y": 0.995724,
+          "U": 0.997519,
+          "V": 0.998123,
+          "All": 0.996424
+        },
+        "worst_all_frame": 20,
+        "worst_all_time_s": 0.791667
+      },
+      "shots": [
+        {
+          "shot": "Transparent crown",
+          "first_frame": 1,
+          "last_frame": 48,
+          "count": 48,
+          "mean": {
+            "Y": 0.99633,
+            "U": 0.997775,
+            "V": 0.998309,
+            "All": 0.996901
+          },
+          "minimum": {
+            "Y": 0.995724,
+            "U": 0.997519,
+            "V": 0.998123,
+            "All": 0.996424
+          },
+          "worst_all_frame": 20,
+          "worst_all_time_s": 0.791667
+        },
+        {
+          "shot": "Stereo optics",
+          "first_frame": 49,
+          "last_frame": 84,
+          "count": 36,
+          "mean": {
+            "Y": 0.997797,
+            "U": 0.999036,
+            "V": 0.999226,
+            "All": 0.998242
+          },
+          "minimum": {
+            "Y": 0.997474,
+            "U": 0.998855,
+            "V": 0.99907,
+            "All": 0.997976
+          },
+          "worst_all_frame": 84,
+          "worst_all_time_s": 3.458333
+        },
+        {
+          "shot": "Mop arm",
+          "first_frame": 85,
+          "last_frame": 120,
+          "count": 36,
+          "mean": {
+            "Y": 0.997492,
+            "U": 0.998747,
+            "V": 0.998698,
+            "All": 0.997902
+          },
+          "minimum": {
+            "Y": 0.996768,
+            "U": 0.998385,
+            "V": 0.998411,
+            "All": 0.997312
+          },
+          "worst_all_frame": 120,
+          "worst_all_time_s": 4.958333
+        },
+        {
+          "shot": "Cleaning at the edge",
+          "first_frame": 121,
+          "last_frame": 192,
+          "count": 72,
+          "mean": {
+            "Y": 0.996871,
+            "U": 0.998457,
+            "V": 0.998788,
+            "All": 0.997455
+          },
+          "minimum": {
+            "Y": 0.996397,
+            "U": 0.998245,
+            "V": 0.998617,
+            "All": 0.997138
+          },
+          "worst_all_frame": 143,
+          "worst_all_time_s": 5.916667
+        },
+        {
+          "shot": "Water tank station",
+          "first_frame": 193,
+          "last_frame": 270,
+          "count": 78,
+          "mean": {
+            "Y": 0.996927,
+            "U": 0.999059,
+            "V": 0.999222,
+            "All": 0.997665
+          },
+          "minimum": {
+            "Y": 0.996344,
+            "U": 0.998856,
+            "V": 0.999047,
+            "All": 0.997223
+          },
+          "worst_all_frame": 223,
+          "worst_all_time_s": 9.25
+        },
+        {
+          "shot": "Return to dock",
+          "first_frame": 271,
+          "last_frame": 350,
+          "count": 80,
+          "mean": {
+            "Y": 0.99723,
+            "U": 0.998967,
+            "V": 0.999115,
+            "All": 0.997833
+          },
+          "minimum": {
+            "Y": 0.996747,
+            "U": 0.998827,
+            "V": 0.998938,
+            "All": 0.997492
+          },
+          "worst_all_frame": 289,
+          "worst_all_time_s": 12.0
+        },
+        {
+          "shot": "Product and call to action",
+          "first_frame": 351,
+          "last_frame": 432,
+          "count": 82,
+          "mean": {
+            "Y": 0.998165,
+            "U": 0.999255,
+            "V": 0.999392,
+            "All": 0.998552
+          },
+          "minimum": {
+            "Y": 0.997727,
+            "U": 0.999089,
+            "V": 0.999246,
+            "All": 0.998217
+          },
+          "worst_all_frame": 378,
+          "worst_all_time_s": 15.708333
+        }
+      ],
+      "comparison": "encode-fidelity-vertical.png",
+      "comparison_sha256": "277773b898c672cc998c1e96f83edf47540f318190bee40dea4b51a21223a794"
+    }
+  }
+}

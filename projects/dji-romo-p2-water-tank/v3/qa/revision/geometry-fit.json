@@ -1,0 +1,51 @@
+{
+  "method": "Opaque Blender geometry, official source alpha >=128. Uniform width normalization, bounding-box center registration, no aspect warp. Camera framing is intentionally factored out. Scores concern only the outer shape. Manually picked feature coordinates are assessed separately.",
+  "views": {
+    "robot-top": {
+      "reference_source": "part-c64c219.png",
+      "reference_sha256": "9b95f457c264303c17c8936f3e1945462a75f31dcd62d7cc2470ecc7f913fdb2",
+      "render_sha256": "55566d24630246364be7b72dd765dcbde99ba6962e72015f80108239df3264a7",
+      "reference_bbox_native": [
+        515,
+        518,
+        2045,
+        2041
+      ],
+      "render_bbox_native": [
+        91,
+        91,
+        809,
+        809
+      ],
+      "height_per_width_reference": 0.995425,
+      "height_per_width_render": 1.0,
+      "aspect_ratio_delta_pct": 0.46,
+      "silhouette_iou": 0.97074,
+      "official_area_omitted_pct": 0.532,
+      "render_area_outside_pct": 2.419
+    },
+    "station-front": {
+      "reference_source": "part-3749506.png",
+      "reference_sha256": "ff4f73068b51f741080582c2d65fda10a64cb0e08360a4475350af0f93785093",
+      "render_sha256": "2a492a0961541e150f00636874c0a2c01d0d6a0316b22604f886963f719c4440",
+      "reference_bbox_native": [
+        466,
+        440,
+        2087,
+        2127
+      ],
+      "render_bbox_native": [
+        82,
+        69,
+        818,
+        831
+      ],
+      "height_per_width_reference": 1.040716,
+      "height_per_width_render": 1.035326,
+      "aspect_ratio_delta_pct": -0.518,
+      "silhouette_iou": 0.98627,
+      "official_area_omitted_pct": 0.537,
+      "render_area_outside_pct": 0.845
+    }
+  }
+}

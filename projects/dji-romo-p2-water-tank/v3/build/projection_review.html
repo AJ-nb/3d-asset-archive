@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外形对照 · ROMO P2 水箱版</title>
+<style>
+:root{font:16px/1.5 Inter,"Microsoft YaHei",sans-serif;color:#1e2827;background:#f6f7f5}
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:clamp(16px,4vw,52px)}a{color:#21564b;text-underline-offset:3px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #cad3ce;padding-bottom:14px}
+h1{margin:24px 0 15px;font-size:clamp(26px,4vw,42px);line-height:1.16;letter-spacing:-.035em}p{margin:10px 0}
+button,select{font:inherit;color:inherit;border:1px solid #aab9b2;border-radius:5px;background:white;padding:7px 12px;cursor:pointer}
+button[aria-pressed="true"]{background:#233832;color:white;border-color:#233832}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c77738;outline-offset:3px}
+.views{display:flex;gap:8px;margin:18px 0}.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.7fr);gap:clamp(20px,4vw,50px);align-items:start}
+figure{margin:0}.plate{aspect-ratio:1;position:relative;background:#dee3e2;border-radius:8px;overflow:hidden;border:1px solid #cbd4ce}
+.plate img,.plate svg{width:100%;height:100%;display:block;position:absolute;inset:0;object-fit:contain}svg{pointer-events:none}
+figcaption,.hint{font-size:14px;line-height:1.65;color:#495a54}.side h2{font-size:21px;margin:0 0 12px}.side label{display:block;margin:16px 0 5px}
+select{width:100%}fieldset{border:0;padding:0;margin:0}fieldset legend{font-weight:600}fieldset label{display:inline-flex!important;align-items:center;gap:5px;margin:6px 12px 0 0!important}
+.value{margin:16px 0 8px;font-size:clamp(25px,3.9vw,40px);font-variant-numeric:tabular-nums;font-weight:600}
+.method{border-top:1px solid #c7d2cd;margin-top:20px;padding-top:15px}.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:9px 0}
+.key:before{display:inline-block;content:"";width:10px;height:10px;margin-right:6px;background:var(--swatch);border:1px solid #0004}
+.actions{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}[hidden]{display:none!important}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:16px}.side{border-top:1px solid #cbd4ce;padding-top:15px}.side h2{margin:0}.value{margin:9px 0}.method{margin-top:14px}}
+</style></head>
+<body><header><strong>DJI ROMO P2 · 水箱版</strong><a href="index.html">返回模型与影片</a></header>
+<main><h1>外形对照</h1><p>将模型与大疆同款商品图按产品宽度等比对齐，检查轮廓及可见部件的位置。</p>
+<div class="views" aria-label="检查对象"><button type="button" data-view="robot-top" aria-pressed="true">主机俯视</button><button type="button" data-view="station-front" aria-pressed="false">基站正面</button></div>
+<div class="grid"><figure><div class="plate"><img id="plate" alt="主机俯视模型" src="../qa/revision/robot-top-neutral.png">
+<svg id="marks" viewBox="0 0 900 900" aria-hidden="true"><g id="cross" stroke="#006956" stroke-width="3"><path d="M-10 0H10M0 -10V10"/></g><circle id="circle" r="9" fill="none" stroke="#a73b16" stroke-width="3.5"/></svg></div>
+<figcaption><div class="legend" id="point-key"><span>绿色十字为官方图读点</span><span>橙色圆环为模型读点</span></div>
+<div class="legend" id="mask-key" hidden><span class="key" style="--swatch:#6e7884">两者重合</span><span class="key" style="--swatch:#d55434">仅官方图</span><span class="key" style="--swatch:#188bac">仅模型</span></div></figcaption></figure>
+<div class="side"><h2 id="heading">主机俯视</h2><fieldset><legend>比较内容</legend><label><input type="radio" name="mode" value="points" checked>部件位置</label><label><input type="radio" name="mode" value="mask">外轮廓</label></fieldset>
+<div id="controls"><label for="landmark">检查部件</label><select id="landmark"></select><div class="value" id="offset" aria-live="polite"></div><p class="hint">两处读点的投影距离，占该视角下产品宽度的比例。</p></div>
+<p id="outline-note" hidden class="hint">颜色标出配准后的轮廓差异。基站正面使用单独站体，底座延长板见组合图。</p>
+<div class="actions"><a id="original" target="_blank" rel="noopener">查看大疆原图 ↗</a><a href="../qa/revision/geometry-fit-with-landmarks.json">查看测量记录</a></div>
+<p class="hint method">部件坐标来自人工读图。主机俯视与基站正面的投影可分别检验外形；深度、隐藏结构及实物公差需要其他证据。</p>
+</div></div></main>
+<script>
+const views=/*PROJECTION_DATA*/null;
+const get=id=>document.getElementById(id);
+let current='robot-top';
+function show(){
+ const data=views[current], points=document.querySelector('input[name="mode"]:checked').value==='points';
+ const row=data.rows[Number(get('landmark').value)];
+ get('plate').src='../qa/revision/'+current+(points?'-neutral.png':'-uniform-fit.png');
+ get('plate').alt=get('heading').textContent+(points?'模型与选定部件位置':'官方与模型轮廓配准图');
+ get('marks').style.display=points?'block':'none';
+ get('point-key').hidden=!points;get('mask-key').hidden=points;
+ get('controls').hidden=!points;get('outline-note').hidden=points;
+ get('offset').textContent=row.delta.toFixed(2)+'%';
+ get('cross').setAttribute('transform','translate('+row.reference.join(' ')+')');
+ get('circle').setAttribute('cx',row.render[0]);get('circle').setAttribute('cy',row.render[1]);
+}
+function selectView(key){
+ current=key;const data=views[key], select=get('landmark');
+ for(const button of document.querySelectorAll('[data-view]')){
+   button.setAttribute('aria-pressed',String(button.dataset.view===key));
+   if(button.dataset.view===key)get('heading').textContent=button.textContent;
+ }
+ get('original').href=data.original;
+ select.replaceChildren(...data.rows.map((r,i)=>new Option(r.name,String(i))));
+ select.selectedIndex=data.rows.reduce((largest,r,i)=>r.delta>data.rows[largest].delta?i:largest,0);
+ show();
+}
+for(const b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>selectView(b.dataset.view));
+for(const el of document.querySelectorAll('input,select'))el.addEventListener('change',show);
+selectView(current);
+</script></body></html>

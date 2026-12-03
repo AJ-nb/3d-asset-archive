@@ -1,0 +1,193 @@
+{
+  "master": "ROMO-P2-V3.blend",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "script_sha256": "8156a416840cb3a52683febdc0eb88bbd631a30485db235c2edc4729417f986c",
+  "blender": "5.2.2 LTS",
+  "source": "DJI ROMO P2/A2 user manual v1.0, p.9, opened water-tank drawings",
+  "service_reference": "https://repair.dji.com/help/content?customId=01700043697&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+  "estimated_sections": "The mouth, crown collar, seal, physical wall thickness and intervals are fitted presentation geometry.",
+  "method": "6 fixed dock targets at 52 vertical positions across 0-255 mm. Moving lid/collar/gasket vs integrated body knuckles and pin at 1-degree intervals through 85 degrees. Also swept against dock targets when extracted 200 and 255 mm. Per-part self-tests omit shared-vertex faces. Both seal interfaces have 224 measured sectors.",
+  "limitations": "The user manual depicts the opening motion. Rear hinge details, mechanical stop and closed seal section are presentation estimates. Internal dip-tube, float and hoses are not reconstructed.",
+  "fixed_targets": [
+    "continuous front canopy",
+    "rear structural spine",
+    "satin side panel -1",
+    "satin side panel 1",
+    "inner column -1",
+    "inner column 1"
+  ],
+  "checked_roof_vertices_per_tank": 448,
+  "clean_waste_pairs": {
+    "reservoir body / reservoir body": 0,
+    "reservoir body / upper lid collar": 0,
+    "reservoir body / compressed tank lid seal": 0,
+    "reservoir body / shaped smoked tank lid": 0,
+    "reservoir body / tank hinge pin": 0,
+    "upper lid collar / reservoir body": 0,
+    "upper lid collar / upper lid collar": 0,
+    "upper lid collar / compressed tank lid seal": 0,
+    "upper lid collar / shaped smoked tank lid": 0,
+    "upper lid collar / tank hinge pin": 0,
+    "compressed tank lid seal / reservoir body": 0,
+    "compressed tank lid seal / upper lid collar": 0,
+    "compressed tank lid seal / compressed tank lid seal": 0,
+    "compressed tank lid seal / shaped smoked tank lid": 0,
+    "compressed tank lid seal / tank hinge pin": 0,
+    "shaped smoked tank lid / reservoir body": 0,
+    "shaped smoked tank lid / upper lid collar": 0,
+    "shaped smoked tank lid / compressed tank lid seal": 0,
+    "shaped smoked tank lid / shaped smoked tank lid": 0,
+    "shaped smoked tank lid / tank hinge pin": 0,
+    "tank hinge pin / reservoir body": 0,
+    "tank hinge pin / upper lid collar": 0,
+    "tank hinge pin / compressed tank lid seal": 0,
+    "tank hinge pin / shaped smoked tank lid": 0,
+    "tank hinge pin / tank hinge pin": 0
+  },
+  "reservoirs": {
+    "waste": {
+      "topology": {
+        "reservoir body": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 207548.869,
+          "nonadjacent_face_crossings": 0
+        },
+        "upper lid collar": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 78431.814,
+          "nonadjacent_face_crossings": 0
+        },
+        "compressed tank lid seal": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 863.076,
+          "nonadjacent_face_crossings": 0
+        },
+        "shaped smoked tank lid": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 104084.683,
+          "nonadjacent_face_crossings": 0
+        },
+        "tank hinge pin": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 333.448,
+          "nonadjacent_face_crossings": 0
+        }
+      },
+      "neutral_part_pairs": {
+        "reservoir body + upper lid collar": 0,
+        "reservoir body + compressed tank lid seal": 0,
+        "reservoir body + shaped smoked tank lid": 0,
+        "reservoir body + tank hinge pin": 0,
+        "upper lid collar + compressed tank lid seal": 0,
+        "upper lid collar + shaped smoked tank lid": 0,
+        "upper lid collar + tank hinge pin": 0,
+        "compressed tank lid seal + shaped smoked tank lid": 0,
+        "compressed tank lid seal + tank hinge pin": 0,
+        "shaped smoked tank lid + tank hinge pin": 0
+      },
+      "rigid_transform_parent": "Dock_waste_tank_lid_hinge",
+      "local_x_open_degrees": -85,
+      "pin_shank_diameter_mm": 2.78,
+      "knuckle_bore_diameter_mm": 3.04,
+      "roof_front_to_back_intervals_mm": [
+        0.18,
+        0.94
+      ],
+      "maximum_seat_registration_error_mm": 4e-05,
+      "seal_seat_min_max_mm": [
+        [
+          0.03999,
+          0.03999
+        ],
+        [
+          0.03999,
+          0.03999
+        ]
+      ],
+      "travel_intersections": {}
+    },
+    "clean": {
+      "topology": {
+        "reservoir body": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 207548.869,
+          "nonadjacent_face_crossings": 0
+        },
+        "upper lid collar": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 78430.469,
+          "nonadjacent_face_crossings": 0
+        },
+        "compressed tank lid seal": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 863.076,
+          "nonadjacent_face_crossings": 0
+        },
+        "shaped smoked tank lid": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 104091.532,
+          "nonadjacent_face_crossings": 0
+        },
+        "tank hinge pin": {
+          "open_or_multiface": 0,
+          "inconsistent_winding": 0,
+          "zero_area": 0,
+          "volume_mm3": 333.448,
+          "nonadjacent_face_crossings": 0
+        }
+      },
+      "neutral_part_pairs": {
+        "reservoir body + upper lid collar": 0,
+        "reservoir body + compressed tank lid seal": 0,
+        "reservoir body + shaped smoked tank lid": 0,
+        "reservoir body + tank hinge pin": 0,
+        "upper lid collar + compressed tank lid seal": 0,
+        "upper lid collar + shaped smoked tank lid": 0,
+        "upper lid collar + tank hinge pin": 0,
+        "compressed tank lid seal + shaped smoked tank lid": 0,
+        "compressed tank lid seal + tank hinge pin": 0,
+        "shaped smoked tank lid + tank hinge pin": 0
+      },
+      "rigid_transform_parent": "Dock_clean_tank_lid_hinge",
+      "local_x_open_degrees": -85,
+      "pin_shank_diameter_mm": 2.78,
+      "knuckle_bore_diameter_mm": 3.04,
+      "roof_front_to_back_intervals_mm": [
+        0.18,
+        0.94
+      ],
+      "maximum_seat_registration_error_mm": 4e-05,
+      "seal_seat_min_max_mm": [
+        [
+          0.03999,
+          0.03999
+        ],
+        [
+          0.03999,
+          0.03999
+        ]
+      ],
+      "travel_intersections": {}
+    }
+  },
+  "issues": [],
+  "status": "PASS"
+}

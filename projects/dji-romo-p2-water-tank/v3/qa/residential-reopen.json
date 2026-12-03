@@ -1,0 +1,11 @@
+{
+  "scene_sha256": "2222c2e38eba9451cbdacd1c370cd9c7287aeb93b9e857e3becdc11980f931fb",
+  "published_image": "stills/17-Window-light.png",
+  "native_pixels": [
+    2560,
+    1720
+  ],
+  "source_build_vs_reopened_native_rgb_8bit_mean_absolute_difference": 0.003191391109496124,
+  "p99_absolute_channel_error": 0.0,
+  "maximum_absolute_channel_error": 1
+}

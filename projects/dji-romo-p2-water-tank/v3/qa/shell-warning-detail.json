@@ -1,0 +1,442 @@
+{
+  "master": "ROMO-P2-V3.blend",
+  "sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "blender": "5.2.2 LTS",
+  "source_report": "primary-shells.json",
+  "method": "Reproduce 10 micrometre BMesh BEAUTY back-to-back notices with original evaluated polygon IDs. For the identified polygons enumerate their native Mesh.calc_loop_triangles pairs. Test normal dot < -0.999 and clip projected triangles in double-precision millimetres at area > 1e-7 mm2. Check canopy near-neighbour distance and actual evaluated edge connectivity.",
+  "scope": "Two numerical warning types in the primary-shell report. Additional notices in that report remain as recorded. The result is specific to this Blender scene and its native render tessellation.",
+  "bumper": {
+    "object": "RF_One-piece porcelain U bumper",
+    "qa_tri_pair_count": 39,
+    "original_polygon_count": 7,
+    "original_polygon_indices": [
+      250,
+      386,
+      1251,
+      2954,
+      3090,
+      3107,
+      3648
+    ],
+    "within_same_original_polygon": 39,
+    "native_tessellation": {
+      "triangle_pairs_tested": 1238,
+      "opposing_pairs": 0,
+      "positive_overlap_pairs": 0,
+      "overlap_details": []
+    },
+    "qa_pairs": [
+      {
+        "qa_triangles": [
+          2954,
+          6903
+        ],
+        "evaluated_polygons": [
+          2954,
+          2954
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7158
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7159
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7160
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7161
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7162
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7163
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7164
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7165
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7166
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7170
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3107,
+          7172
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          3648,
+          7949
+        ],
+        "evaluated_polygons": [
+          3648,
+          3648
+        ]
+      },
+      {
+        "qa_triangles": [
+          3648,
+          7951
+        ],
+        "evaluated_polygons": [
+          3648,
+          3648
+        ]
+      },
+      {
+        "qa_triangles": [
+          3966,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3967,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3970,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3971,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3972,
+          3982
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3972,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3973,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3977,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          3981,
+          3984
+        ],
+        "evaluated_polygons": [
+          250,
+          250
+        ]
+      },
+      {
+        "qa_triangles": [
+          4194,
+          4204
+        ],
+        "evaluated_polygons": [
+          386,
+          386
+        ]
+      },
+      {
+        "qa_triangles": [
+          4196,
+          4204
+        ],
+        "evaluated_polygons": [
+          386,
+          386
+        ]
+      },
+      {
+        "qa_triangles": [
+          5071,
+          5075
+        ],
+        "evaluated_polygons": [
+          1251,
+          1251
+        ]
+      },
+      {
+        "qa_triangles": [
+          7119,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7120,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7121,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7122,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7123,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7124,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7125,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7126,
+          7140
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7127,
+          7139
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7128,
+          7139
+        ],
+        "evaluated_polygons": [
+          3090,
+          3090
+        ]
+      },
+      {
+        "qa_triangles": [
+          7167,
+          7177
+        ],
+        "evaluated_polygons": [
+          3107,
+          3107
+        ]
+      },
+      {
+        "qa_triangles": [
+          7949,
+          7963
+        ],
+        "evaluated_polygons": [
+          3648,
+          3648
+        ]
+      },
+      {
+        "qa_triangles": [
+          7951,
+          7962
+        ],
+        "evaluated_polygons": [
+          3648,
+          3648
+        ]
+      }
+    ]
+  },
+  "canopy": {
+    "object": "D2.continuous front canopy",
+    "pairs_within_10um": [
+      {
+        "vertex_indices": [
+          5708,
+          8598
+        ],
+        "distance_um": 3.8342122934409417,
+        "connected_by_edge": true
+      },
+      {
+        "vertex_indices": [
+          5750,
+          8642
+        ],
+        "distance_um": 3.8342122934409417,
+        "connected_by_edge": true
+      }
+    ]
+  }
+}

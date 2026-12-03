@@ -1,0 +1,230 @@
+{
+  "robot-top": {
+    "official_landmarks": {
+      "buttons_center": {
+        "pixel": [
+          1470.8,
+          893.9
+        ],
+        "bbox_uv": [
+          0.62471,
+          0.24679
+        ]
+      },
+      "perforated_shield_center": {
+        "pixel": [
+          1196.9,
+          1093.2
+        ],
+        "bbox_uv": [
+          0.44571,
+          0.37769
+        ]
+      },
+      "rear_dustbin_center": {
+        "pixel": [
+          1283.5,
+          1578.5
+        ],
+        "bbox_uv": [
+          0.50231,
+          0.69636
+        ]
+      },
+      "ribbed_filter_insert_center": {
+        "pixel": [
+          1275.5,
+          1626.9
+        ],
+        "bbox_uv": [
+          0.49704,
+          0.72809
+        ]
+      },
+      "right_striped_cover_center": {
+        "pixel": [
+          1579.5,
+          1363.1
+        ],
+        "bbox_uv": [
+          0.69578,
+          0.55487
+        ]
+      },
+      "right_orange_ring_center": {
+        "pixel": [
+          1724.5,
+          1550.4
+        ],
+        "bbox_uv": [
+          0.79055,
+          0.67784
+        ]
+      },
+      "right_rear_disc_center": {
+        "pixel": [
+          1668.2,
+          1826.2
+        ],
+        "bbox_uv": [
+          0.7537,
+          0.85899
+        ]
+      },
+      "left_duct_screw": {
+        "pixel": [
+          959.3,
+          1367.1
+        ],
+        "bbox_uv": [
+          0.2904,
+          0.55752
+        ]
+      },
+      "arc_left_end": {
+        "pixel": [
+          572.7,
+          1316.8
+        ],
+        "bbox_uv": [
+          0.0377,
+          0.52446
+        ]
+      },
+      "arc_right_end": {
+        "pixel": [
+          1980.3,
+          1316.8
+        ],
+        "bbox_uv": [
+          0.9577,
+          0.52446
+        ]
+      }
+    }
+  },
+  "station-front": {
+    "official_landmarks": {
+      "upper_round_cap_center": {
+        "pixel": [
+          980.5,
+          749.2
+        ],
+        "bbox_uv": [
+          0.31739,
+          0.18327
+        ]
+      },
+      "upper_striped_inset_center": {
+        "pixel": [
+          1543.8,
+          837.6
+        ],
+        "bbox_uv": [
+          0.6649,
+          0.23567
+        ]
+      },
+      "service_window_upper_left": {
+        "pixel": [
+          697.7,
+          939.2
+        ],
+        "bbox_uv": [
+          0.14295,
+          0.29593
+        ]
+      },
+      "service_window_lower_right": {
+        "pixel": [
+          1866.3,
+          1427.7
+        ],
+        "bbox_uv": [
+          0.86387,
+          0.58545
+        ]
+      },
+      "bay_arch_center": {
+        "pixel": [
+          1276.5,
+          1538.2
+        ],
+        "bbox_uv": [
+          0.5,
+          0.65095
+        ]
+      },
+      "left_charging_pad": {
+        "pixel": [
+          958.4,
+          1765.8
+        ],
+        "bbox_uv": [
+          0.30376,
+          0.78588
+        ]
+      },
+      "right_charging_pad": {
+        "pixel": [
+          1559.3,
+          1765.8
+        ],
+        "bbox_uv": [
+          0.67444,
+          0.78588
+        ]
+      },
+      "center_lower_port": {
+        "pixel": [
+          1254.4,
+          1942.6
+        ],
+        "bbox_uv": [
+          0.48637,
+          0.89068
+        ]
+      },
+      "left_optical_patch_center": {
+        "pixel": [
+          923.0,
+          1628.8
+        ],
+        "bbox_uv": [
+          0.28195,
+          0.70466
+        ]
+      },
+      "middle_optical_patch_center": {
+        "pixel": [
+          1254.4,
+          1619.9
+        ],
+        "bbox_uv": [
+          0.48637,
+          0.69942
+        ]
+      },
+      "right_optical_patch_center": {
+        "pixel": [
+          1594.6,
+          1626.5
+        ],
+        "bbox_uv": [
+          0.69624,
+          0.70335
+        ]
+      },
+      "window_release_center": {
+        "pixel": [
+          1276.5,
+          1423.2
+        ],
+        "bbox_uv": [
+          0.5,
+          0.58283
+        ]
+      }
+    }
+  }
+}

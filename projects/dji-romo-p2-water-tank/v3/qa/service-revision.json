@@ -1,0 +1,39 @@
+{
+  "method": "At each integer service frame compare the evaluated world transforms of every object and the armature-space transforms of every pose bone. Read the saved scene-level source checksum attributes of all six native files.",
+  "previous_native_sha256": "b1d4955b4f442d060b9577b64f62c7a89f20f64b325395957b7d930d23a932ee",
+  "native_sha256": "428778e02e02e7c0ab19c464ad08b30b51af7f6ad582288e6b99f7ae2cea206c",
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "objects": 634,
+  "bones": [
+    "Clean tank \u00b7 lid hinge",
+    "Clean tank \u00b7 lift",
+    "Detergent \u00b7 extract",
+    "Disinfectant \u00b7 extract",
+    "Hatch \u00b7 lower hinge",
+    "Waste tank \u00b7 lid hinge",
+    "Waste tank \u00b7 lift"
+  ],
+  "frames": 121,
+  "frames_with_changed_matrices": 0,
+  "max_matrix_absolute_difference": 0.0,
+  "source_metadata": {
+    "model/ROMO-P2-V3-Inspection.blend": {
+      "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58"
+    },
+    "model/ROMO-P2-V3-Key-Visual.blend": {},
+    "model/ROMO-P2-V3-Service.blend": {
+      "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58"
+    },
+    "model/ROMO-P2-V3.blend": {},
+    "film/ROMO-P2-V3-vertical.blend": {},
+    "film/ROMO-P2-V3-wide.blend": {}
+  },
+  "inspection_scene": {
+    "previous_sha256": "f6ea89eac9c6b217030df65ff17969b3a8dabbc57f9a7c54a06b35958275c507",
+    "current_sha256": "7fbebda73d413cb604baf1c3c27d474affc17744917924b8e42abaea19683ab9",
+    "scene_objects": 641,
+    "frames": 121,
+    "unchanged_render_visibility_transforms_camera_and_lighting": true
+  },
+  "pass": true
+}

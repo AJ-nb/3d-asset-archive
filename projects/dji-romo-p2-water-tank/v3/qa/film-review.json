@@ -1,0 +1,904 @@
+{
+  "mode": "final",
+  "technical_checks_pass": true,
+  "streams": {
+    "wide": {
+      "file": "ROMO-P2-wide.mp4",
+      "sha256": "9321d8bb8f1f8c8edede766fe6715931012300227b6b03c2f69cd2bae8a03ab8",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "sample_size": [
+        640,
+        360
+      ],
+      "decoded_frames": 432,
+      "expected_frames": 432,
+      "video_duration": "18.000000",
+      "audio_duration": "18.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.7,
+        "max_true_peak_dBTP": -2.03,
+        "loudness_range_LU": 2.3
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          400,
+          432
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          8.69,
+          18
+        ],
+        [
+          8.63,
+          15
+        ],
+        [
+          8.62,
+          16
+        ],
+        [
+          8.54,
+          19
+        ],
+        [
+          8.52,
+          14
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          65.21,
+          49
+        ],
+        [
+          64.59,
+          85
+        ],
+        [
+          59.46,
+          193
+        ],
+        [
+          52.62,
+          271
+        ],
+        [
+          43.24,
+          351
+        ],
+        [
+          40.16,
+          121
+        ]
+      ],
+      "decode_and_format_pass": true
+    },
+    "vertical": {
+      "file": "ROMO-P2-vertical.mp4",
+      "sha256": "29984210e11748e4f680f6f209a62d0f6a4d2105b0e7474f79fa2c6b42002721",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "sample_size": [
+        360,
+        640
+      ],
+      "decoded_frames": 432,
+      "expected_frames": 432,
+      "video_duration": "18.000000",
+      "audio_duration": "18.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.7,
+        "max_true_peak_dBTP": -2.03,
+        "loudness_range_LU": 2.3
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          400,
+          432
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          4.87,
+          15
+        ],
+        [
+          4.85,
+          14
+        ],
+        [
+          4.63,
+          17
+        ],
+        [
+          4.63,
+          13
+        ],
+        [
+          4.56,
+          12
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          64.0,
+          49
+        ],
+        [
+          59.0,
+          85
+        ],
+        [
+          56.28,
+          193
+        ],
+        [
+          34.95,
+          271
+        ],
+        [
+          34.81,
+          121
+        ],
+        [
+          27.93,
+          351
+        ]
+      ],
+      "decode_and_format_pass": true
+    },
+    "feature": {
+      "file": "ROMO-P2-feature-6s.mp4",
+      "sha256": "dd57d5ace6b5de181e6e86c9c9a240bb891111e70acff09e75dcb5474fe84c5f",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "sample_size": [
+        640,
+        360
+      ],
+      "decoded_frames": 144,
+      "expected_frames": 144,
+      "video_duration": "6.000000",
+      "audio_duration": "6.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.51,
+        "max_true_peak_dBTP": -2.0,
+        "loudness_range_LU": 2.1
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          120,
+          129
+        ],
+        [
+          130,
+          144
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          6.94,
+          24
+        ],
+        [
+          6.81,
+          25
+        ],
+        [
+          6.56,
+          21
+        ],
+        [
+          6.55,
+          18
+        ],
+        [
+          6.54,
+          23
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          79.56,
+          109
+        ],
+        [
+          40.19,
+          37
+        ],
+        [
+          6.94,
+          24
+        ],
+        [
+          6.81,
+          25
+        ],
+        [
+          6.56,
+          21
+        ],
+        [
+          6.55,
+          18
+        ]
+      ],
+      "decode_and_format_pass": true
+    },
+    "wide-clean": {
+      "file": "ROMO-P2-wide-clean.mp4",
+      "sha256": "9f6533a8ab41776c7b18fd1b54fb9267362443aa14e9904415395e5cd7e9b566",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "sample_size": [
+        640,
+        360
+      ],
+      "decoded_frames": 432,
+      "expected_frames": 432,
+      "video_duration": "18.000000",
+      "audio_duration": "18.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.7,
+        "max_true_peak_dBTP": -2.03,
+        "loudness_range_LU": 2.3
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          400,
+          432
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          8.69,
+          18
+        ],
+        [
+          8.61,
+          16
+        ],
+        [
+          8.54,
+          19
+        ],
+        [
+          8.5,
+          17
+        ],
+        [
+          8.5,
+          15
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          65.2,
+          49
+        ],
+        [
+          64.57,
+          85
+        ],
+        [
+          59.48,
+          193
+        ],
+        [
+          52.62,
+          271
+        ],
+        [
+          43.24,
+          351
+        ],
+        [
+          40.37,
+          121
+        ]
+      ],
+      "decode_and_format_pass": true
+    },
+    "vertical-clean": {
+      "file": "ROMO-P2-vertical-clean.mp4",
+      "sha256": "11c1821eb47b582d84ad6da0cd52ac41e22ed0fd77de82b89eb0595733544a0d",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "sample_size": [
+        360,
+        640
+      ],
+      "decoded_frames": 432,
+      "expected_frames": 432,
+      "video_duration": "18.000000",
+      "audio_duration": "18.000000",
+      "video_audio_decoded_to_eof": true,
+      "master_metadata_match": true,
+      "fully_black_frames": [],
+      "decoded_audio_levels": {
+        "integrated_LUFS": -16.7,
+        "max_true_peak_dBTP": -2.03,
+        "loudness_range_LU": 2.3
+      },
+      "visually_still_runs_at_least_eight_frames": [
+        [
+          400,
+          432
+        ]
+      ],
+      "largest_within_shot_adjacent_changes_out_of_255": [
+        [
+          4.65,
+          17
+        ],
+        [
+          4.57,
+          18
+        ],
+        [
+          4.54,
+          19
+        ],
+        [
+          4.52,
+          15
+        ],
+        [
+          4.51,
+          16
+        ]
+      ],
+      "largest_adjacent_sampled_rgb_mean_changes_out_of_255": [
+        [
+          64.0,
+          49
+        ],
+        [
+          59.0,
+          85
+        ],
+        [
+          56.28,
+          193
+        ],
+        [
+          34.95,
+          271
+        ],
+        [
+          34.89,
+          121
+        ],
+        [
+          27.95,
+          351
+        ]
+      ],
+      "decode_and_format_pass": true
+    }
+  },
+  "subtitles": {
+    "wide": {
+      "layout_pixel_check": "all frames, libass template on black at native raster, area-downsampled for bounds",
+      "bounds_evaluation_size": [
+        640,
+        360
+      ],
+      "minimum_ink_threshold_of_255": 24,
+      "real_burn_in_check": "per cue vs corresponding independently encoded clean frames",
+      "all_planned_cues_have_pixels": true,
+      "sampled_real_burn_ins_pass": true,
+      "overlapping_settled_end_card_text_boxes": [],
+      "active_frames": 354,
+      "frames_touching_canvas": [],
+      "frames_inside_canvas_but_crossing_five_percent_guide": 0,
+      "visible_union_border_clearance_percent_left_top_right_bottom": [
+        6.88,
+        12.22,
+        61.56,
+        13.06
+      ],
+      "five_percent_guide_is_advisory": true,
+      "per_cue": [
+        {
+          "text": "净，自有章法",
+          "style": "Main",
+          "frame": 32,
+          "glyph_bbox_review_px": [
+            46,
+            295,
+            137,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.94,
+            78.59,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9568,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "双目感知",
+          "style": "Main",
+          "frame": 69,
+          "glyph_bbox_review_px": [
+            46,
+            295,
+            106,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.94,
+            83.44,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9656,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "123° 拖布外摆，贴近柜边",
+          "style": "Main",
+          "frame": 148,
+          "glyph_bbox_review_px": [
+            47,
+            295,
+            223,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.34,
+            81.94,
+            65.16,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9475,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "水箱版透明基站",
+          "style": "Main",
+          "frame": 238,
+          "glyph_bbox_review_px": [
+            46,
+            295,
+            153,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.94,
+            76.09,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9706,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "沿坡道驶回基站",
+          "style": "Main",
+          "frame": 318,
+          "glyph_bbox_review_px": [
+            46,
+            295,
+            153,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.19,
+            81.94,
+            76.09,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9523,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "DJI ROMO P2",
+          "style": "Model",
+          "frame": 405,
+          "glyph_bbox_review_px": [
+            45,
+            44,
+            246,
+            68
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            12.22,
+            61.56,
+            81.11
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "让边角也干净",
+          "style": "Benefit",
+          "frame": 407,
+          "glyph_bbox_review_px": [
+            44,
+            86,
+            127,
+            100
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            6.88,
+            23.89,
+            80.16,
+            72.22
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "探索水箱版  →",
+          "style": "Action",
+          "frame": 408,
+          "glyph_bbox_review_px": [
+            44,
+            119,
+            131,
+            132
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            6.88,
+            33.06,
+            79.53,
+            63.33
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        }
+      ]
+    },
+    "vertical": {
+      "layout_pixel_check": "all frames, libass template on black at native raster, area-downsampled for bounds",
+      "bounds_evaluation_size": [
+        360,
+        640
+      ],
+      "minimum_ink_threshold_of_255": 24,
+      "real_burn_in_check": "per cue vs corresponding independently encoded clean frames",
+      "all_planned_cues_have_pixels": true,
+      "sampled_real_burn_ins_pass": true,
+      "overlapping_settled_end_card_text_boxes": [],
+      "active_frames": 354,
+      "frames_touching_canvas": [],
+      "frames_inside_canvas_but_crossing_five_percent_guide": 0,
+      "visible_union_border_clearance_percent_left_top_right_bottom": [
+        8.33,
+        5.62,
+        16.94,
+        17.81
+      ],
+      "five_percent_guide_is_advisory": true,
+      "per_cue": [
+        {
+          "text": "净，自有章法",
+          "style": "Main",
+          "frame": 32,
+          "glyph_bbox_review_px": [
+            30,
+            506,
+            124,
+            522
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.33,
+            79.06,
+            65.56,
+            18.44
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9506,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "双目感知",
+          "style": "Main",
+          "frame": 69,
+          "glyph_bbox_review_px": [
+            31,
+            506,
+            92,
+            522
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.61,
+            79.06,
+            74.44,
+            18.44
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9587,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "123° 拖布外摆，贴近柜边",
+          "style": "Main",
+          "frame": 148,
+          "glyph_bbox_review_px": [
+            32,
+            506,
+            210,
+            522
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.89,
+            79.06,
+            41.67,
+            18.44
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9762,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "水箱版透明基站",
+          "style": "Main",
+          "frame": 238,
+          "glyph_bbox_review_px": [
+            30,
+            506,
+            139,
+            522
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.33,
+            79.06,
+            61.39,
+            18.44
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.97,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "沿坡道驶回基站",
+          "style": "Main",
+          "frame": 318,
+          "glyph_bbox_review_px": [
+            31,
+            506,
+            139,
+            522
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.61,
+            79.06,
+            61.39,
+            18.44
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9403,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "DJI ROMO P2",
+          "style": "Model",
+          "frame": 405,
+          "glyph_bbox_review_px": [
+            30,
+            36,
+            224,
+            60
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.33,
+            5.62,
+            37.78,
+            90.62
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "让边角也干净",
+          "style": "Benefit",
+          "frame": 407,
+          "glyph_bbox_review_px": [
+            30,
+            72,
+            107,
+            85
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            8.33,
+            11.25,
+            70.28,
+            86.72
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "探索水箱版  →",
+          "style": "Action",
+          "frame": 408,
+          "glyph_bbox_review_px": [
+            206,
+            72,
+            299,
+            86
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            57.22,
+            11.25,
+            16.94,
+            86.56
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        }
+      ]
+    },
+    "feature": {
+      "layout_pixel_check": "all frames, libass template on black at native raster, area-downsampled for bounds",
+      "bounds_evaluation_size": [
+        640,
+        360
+      ],
+      "minimum_ink_threshold_of_255": 24,
+      "real_burn_in_check": "per cue vs corresponding independently encoded clean frames",
+      "all_planned_cues_have_pixels": true,
+      "sampled_real_burn_ins_pass": true,
+      "overlapping_settled_end_card_text_boxes": [],
+      "active_frames": 134,
+      "frames_touching_canvas": [],
+      "frames_inside_canvas_but_crossing_five_percent_guide": 0,
+      "visible_union_border_clearance_percent_left_top_right_bottom": [
+        6.88,
+        12.22,
+        61.56,
+        13.06
+      ],
+      "five_percent_guide_is_advisory": true,
+      "per_cue": [
+        {
+          "text": "123° 外摆，贴边而行",
+          "style": "Main",
+          "frame": 63,
+          "glyph_bbox_review_px": [
+            47,
+            295,
+            192,
+            310
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.34,
+            81.94,
+            70.0,
+            13.89
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 0.9623,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "DJI ROMO P2",
+          "style": "Model",
+          "frame": 130,
+          "glyph_bbox_review_px": [
+            45,
+            44,
+            246,
+            68
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            7.03,
+            12.22,
+            61.56,
+            81.11
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "让边角也干净",
+          "style": "Benefit",
+          "frame": 132,
+          "glyph_bbox_review_px": [
+            44,
+            86,
+            127,
+            100
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            6.88,
+            23.89,
+            80.16,
+            72.22
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        },
+        {
+          "text": "探索水箱版  →",
+          "style": "Action",
+          "frame": 133,
+          "glyph_bbox_review_px": [
+            44,
+            119,
+            131,
+            132
+          ],
+          "visible_clearance_percent_left_top_right_bottom": [
+            6.88,
+            33.06,
+            79.53,
+            63.33
+          ],
+          "clean_comparison_fraction_visible_glyph_pixels_changed_at_least_6_of_255": 1.0,
+          "real_burn_in_detected": true
+        }
+      ]
+    }
+  },
+  "shot_ranges_1_based": [
+    [
+      1,
+      48,
+      27,
+      "Transparent crown"
+    ],
+    [
+      49,
+      84,
+      66,
+      "Stereo optics"
+    ],
+    [
+      85,
+      120,
+      104,
+      "Mop arm"
+    ],
+    [
+      121,
+      192,
+      169,
+      "Cleaning at the edge"
+    ],
+    [
+      193,
+      270,
+      237,
+      "Water tank station"
+    ],
+    [
+      271,
+      350,
+      321,
+      "Return to dock"
+    ],
+    [
+      351,
+      432,
+      406,
+      "Product and call to action"
+    ]
+  ],
+  "review_limit": "Decoded continuity and sampled text/shot checks do not certify every frame for visual or artistic defects. A 5% graphic guide is advisory and does not simulate platform UI."
+}

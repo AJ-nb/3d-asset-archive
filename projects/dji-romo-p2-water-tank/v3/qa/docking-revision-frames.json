@@ -1,0 +1,44 @@
+{
+  "method": "For every integer frame compare the world matrices of every evaluated scene object, render visibility, active camera, camera optical values and light colour/power. Product geometry and surface definitions are independently compared in model-provenance.json.",
+  "scenes": {
+    "model/ROMO-P2-V3.blend": {
+      "before_sha256": "e7f60f5c8ac11e8c803bb36f7d4487aea0e06cd62253cfe4a5c51b92250c13c2",
+      "after_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+      "scene_objects": 652,
+      "tested_frames": 13,
+      "changed_frame_ranges": [
+        [
+          4,
+          4
+        ]
+      ],
+      "unchanged_frames": 12
+    },
+    "film/ROMO-P2-V3-wide.blend": {
+      "before_sha256": "52e08a7309878f8db4dd10a6598de22b853c4d4358a2282769e174a38fd11b15",
+      "after_sha256": "b5419ebff4d2fce6bb53fc4f1fc196302514c7d908da995892e3b2a139e056ac",
+      "scene_objects": 650,
+      "tested_frames": 432,
+      "changed_frame_ranges": [
+        [
+          329,
+          350
+        ]
+      ],
+      "unchanged_frames": 410
+    },
+    "film/ROMO-P2-V3-vertical.blend": {
+      "before_sha256": "308a607392b3ea50835f9559c536a0f4553666244c0c7dde7e512190710ebd66",
+      "after_sha256": "7ca064e305d6b8532f50e362488d842f29963f2636bc166842d269a7a9814f3d",
+      "scene_objects": 650,
+      "tested_frames": 432,
+      "changed_frame_ranges": [
+        [
+          329,
+          350
+        ]
+      ],
+      "unchanged_frames": 410
+    }
+  }
+}

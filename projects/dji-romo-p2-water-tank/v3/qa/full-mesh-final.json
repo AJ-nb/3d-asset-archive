@@ -1,0 +1,3897 @@
+{
+  "source": "ROMO-P2-V3.blend",
+  "sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "method": "Unwelded evaluated topology for all product descendants at the assembly pose, including curves and font geometry. Exact coordinate-loop duplicates independent of winding. Inconsistent winding at two-face edges. Volume sign is net per closed object. Area epsilon 1e-16 square metres in object coordinates. Excludes the photographic stage. Intersections between different parts require separate motion and clearance checks.",
+  "objects": 589,
+  "evaluated_polygons": 427050,
+  "issue_totals": {
+    "open_edges": 41
+  },
+  "details": {
+    "RF_Aft circular maintenance plug": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Aft service inlet 0": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service inlet 1": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service inlet 2": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service seal 0": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service seal 1": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service seal 2": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Aft service window 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Aft service window 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Air duct weld line": {
+      "object_type": "CURVE",
+      "vertices": 360,
+      "faces": 364,
+      "issues": {},
+      "tube_m": 0.00023,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Air-cooling casting flange": {
+      "object_type": "MESH",
+      "vertices": 450,
+      "faces": 362,
+      "issues": {}
+    },
+    "RF_Arm cover screw 0": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Arm cover screw 1": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Arm cover screw 2": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Arm motor cap 00": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Arm motor cap 01": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Arm motor cap 02": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Arm motor cap 03": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Barrel chamfer -1": {
+      "object_type": "MESH",
+      "vertices": 208,
+      "faces": 208,
+      "issues": {}
+    },
+    "RF_Barrel chamfer 1": {
+      "object_type": "MESH",
+      "vertices": 208,
+      "faces": 208,
+      "issues": {}
+    },
+    "RF_Bin label": {
+      "object_type": "FONT",
+      "vertices": 1034,
+      "faces": 1531,
+      "issues": {}
+    },
+    "RF_Black acoustic screen backing": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Broken-chevron wheel tread -1": {
+      "object_type": "MESH",
+      "vertices": 512,
+      "faces": 384,
+      "issues": {}
+    },
+    "RF_Broken-chevron wheel tread 1": {
+      "object_type": "MESH",
+      "vertices": 512,
+      "faces": 384,
+      "issues": {}
+    },
+    "RF_Brush chamber shadow": {
+      "object_type": "MESH",
+      "vertices": 324,
+      "faces": 322,
+      "issues": {}
+    },
+    "RF_Brush ferrule (-42.5, -1)": {
+      "object_type": "MESH",
+      "vertices": 576,
+      "faces": 576,
+      "issues": {}
+    },
+    "RF_Brush ferrule (-42.5, 1)": {
+      "object_type": "MESH",
+      "vertices": 432,
+      "faces": 432,
+      "issues": {}
+    },
+    "RF_Brush ferrule (42.5, -1)": {
+      "object_type": "MESH",
+      "vertices": 432,
+      "faces": 432,
+      "issues": {}
+    },
+    "RF_Brush ferrule (42.5, 1)": {
+      "object_type": "MESH",
+      "vertices": 576,
+      "faces": 576,
+      "issues": {}
+    },
+    "RF_Brush-carrier release detent -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Brush-carrier release detent 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Brush-carrier release plinth -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Brush-carrier release plinth 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cassette cavity visible around retainer": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cassette visible side flange 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cassette visible side flange 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cast optical cover edge": {
+      "object_type": "MESH",
+      "vertices": 960,
+      "faces": 960,
+      "issues": {}
+    },
+    "RF_Caster axle pin": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Caster cup": {
+      "object_type": "MESH",
+      "vertices": 720,
+      "faces": 720,
+      "issues": {}
+    },
+    "RF_Caster fork": {
+      "object_type": "MESH",
+      "vertices": 18,
+      "faces": 11,
+      "issues": {}
+    },
+    "RF_Caster fork fairing": {
+      "object_type": "MESH",
+      "vertices": 1248,
+      "faces": 1248,
+      "issues": {}
+    },
+    "RF_Caster fork right cheek": {
+      "object_type": "MESH",
+      "vertices": 18,
+      "faces": 11,
+      "issues": {}
+    },
+    "RF_Caster socket dark trim": {
+      "object_type": "MESH",
+      "vertices": 400,
+      "faces": 400,
+      "issues": {}
+    },
+    "RF_Caster swivel journal": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Caster yoke crown": {
+      "object_type": "MESH",
+      "vertices": 12,
+      "faces": 8,
+      "issues": {}
+    },
+    "RF_Centre lidar saddle": {
+      "object_type": "MESH",
+      "vertices": 292,
+      "faces": 186,
+      "issues": {}
+    },
+    "RF_Charging electrode recess -82": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Charging electrode recess 82": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Clear aft continuous wrap": {
+      "object_type": "MESH",
+      "vertices": 1963,
+      "faces": 1952,
+      "issues": {}
+    },
+    "RF_Clear sculpted top cover": {
+      "object_type": "MESH",
+      "vertices": 2402,
+      "faces": 2640,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 4": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection bezel 5": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 4": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Cliff detection lens 5": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Climbing foot tread -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Climbing foot tread 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Closely spaced filter pleats": {
+      "object_type": "MESH",
+      "vertices": 312,
+      "faces": 234,
+      "issues": {}
+    },
+    "RF_Cooler elbow channel 00": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 01": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 02": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 03": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 04": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 05": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 06": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler elbow channel 07": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.00043,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler straight cut 00": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00052,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler straight cut 01": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00052,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler straight cut 02": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00052,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler straight cut 03": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00052,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooler straight cut 04": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00052,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Cooling label": {
+      "object_type": "FONT",
+      "vertices": 2610,
+      "faces": 3867,
+      "issues": {}
+    },
+    "RF_Cut pile chenille yarn bundles -1": {
+      "object_type": "MESH",
+      "vertices": 57900,
+      "faces": 50180,
+      "issues": {}
+    },
+    "RF_Cut pile chenille yarn bundles 1": {
+      "object_type": "MESH",
+      "vertices": 57900,
+      "faces": 50180,
+      "issues": {}
+    },
+    "RF_Diagonal filter brace 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Diagonal filter brace 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Diagonal filter brace 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Diagonal filter brace 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Drive axle housing -1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 320,
+      "issues": {}
+    },
+    "RF_Drive axle housing 1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 320,
+      "issues": {}
+    },
+    "RF_Drive axle journal -1": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Drive axle journal 1": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Drive bearing sleeve -1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 320,
+      "issues": {}
+    },
+    "RF_Drive bearing sleeve 1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 320,
+      "issues": {}
+    },
+    "RF_Dust bin aft mount": {
+      "object_type": "MESH",
+      "vertices": 881,
+      "faces": 1431,
+      "issues": {}
+    },
+    "RF_Dust cassette extraction mouth": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Dust cassette rear closure": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter frame back plate": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter leading lip": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter retainer rail 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter retainer rail 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter transverse border 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Filter transverse border 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Fisheye coated glass -1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 562,
+      "issues": {}
+    },
+    "RF_Fisheye coated glass 1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 562,
+      "issues": {}
+    },
+    "RF_Fisheye recess -1": {
+      "object_type": "MESH",
+      "vertices": 800,
+      "faces": 800,
+      "issues": {}
+    },
+    "RF_Fisheye recess 1": {
+      "object_type": "MESH",
+      "vertices": 800,
+      "faces": 800,
+      "issues": {}
+    },
+    "RF_Flank dark aperture -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Flank dark aperture 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Flank moulded bevel -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Flank moulded bevel 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Floating roller hood": {
+      "object_type": "MESH",
+      "vertices": 324,
+      "faces": 322,
+      "issues": {}
+    },
+    "RF_Foot collar drive (-1, -1)": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Foot collar drive (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Foot collar drive (1, -1)": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Foot collar drive (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Foot housing runner -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Foot housing runner 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Foot pivot bushing -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Foot pivot bushing 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Foot pivot pin -1": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Foot pivot pin 1": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Foot support collar (-1, -1)": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Foot support collar (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Foot support collar (1, -1)": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Foot support collar (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Free front caster wheel": {
+      "object_type": "MESH",
+      "vertices": 800,
+      "faces": 800,
+      "issues": {}
+    },
+    "RF_Front cover black hairline": {
+      "object_type": "MESH",
+      "vertices": 384,
+      "faces": 382,
+      "issues": {}
+    },
+    "RF_Front electronics shroud": {
+      "object_type": "MESH",
+      "vertices": 1809,
+      "faces": 3197,
+      "issues": {}
+    },
+    "RF_Front sensor bed inset": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Front service cover L joint": {
+      "object_type": "MESH",
+      "vertices": 1600,
+      "faces": 1596,
+      "issues": {}
+    },
+    "RF_Front service cover L lower release slot": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover L panel": {
+      "object_type": "MESH",
+      "vertices": 1594,
+      "faces": 1592,
+      "issues": {}
+    },
+    "RF_Front service cover L rim catch 0": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover L rim catch 1": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover L screw head 0": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover L screw head 1": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover L screw socket 0": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover L screw socket 1": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover R joint": {
+      "object_type": "MESH",
+      "vertices": 1742,
+      "faces": 1590,
+      "issues": {}
+    },
+    "RF_Front service cover R lower release slot": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover R panel": {
+      "object_type": "MESH",
+      "vertices": 1730,
+      "faces": 1582,
+      "issues": {}
+    },
+    "RF_Front service cover R rim catch 0": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover R rim catch 1": {
+      "object_type": "MESH",
+      "vertices": 262,
+      "faces": 286,
+      "issues": {}
+    },
+    "RF_Front service cover R screw head 0": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover R screw head 1": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover R screw socket 0": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Front service cover R screw socket 1": {
+      "object_type": "MESH",
+      "vertices": 242,
+      "faces": 264,
+      "issues": {}
+    },
+    "RF_Helical sweeper fins -1": {
+      "object_type": "MESH",
+      "vertices": 7840,
+      "faces": 7840,
+      "issues": {}
+    },
+    "RF_Helical sweeper fins 1": {
+      "object_type": "MESH",
+      "vertices": 7840,
+      "faces": 7840,
+      "issues": {}
+    },
+    "RF_Inboard wheel well -1": {
+      "object_type": "MESH",
+      "vertices": 140,
+      "faces": 114,
+      "issues": {}
+    },
+    "RF_Inboard wheel well 1": {
+      "object_type": "MESH",
+      "vertices": 116,
+      "faces": 94,
+      "issues": {}
+    },
+    "RF_Iris -1": {
+      "object_type": "MESH",
+      "vertices": 288,
+      "faces": 218,
+      "issues": {}
+    },
+    "RF_Iris 1": {
+      "object_type": "MESH",
+      "vertices": 288,
+      "faces": 218,
+      "issues": {}
+    },
+    "RF_Key well gasket": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Left flared return elbow": {
+      "object_type": "MESH",
+      "vertices": 1440,
+      "faces": 1410,
+      "issues": {}
+    },
+    "RF_Left wall underlid": {
+      "object_type": "MESH",
+      "vertices": 739,
+      "faces": 1177,
+      "issues": {}
+    },
+    "RF_Lens retaining threads -1": {
+      "object_type": "MESH",
+      "vertices": 224,
+      "faces": 224,
+      "issues": {}
+    },
+    "RF_Lens retaining threads 1": {
+      "object_type": "MESH",
+      "vertices": 224,
+      "faces": 224,
+      "issues": {}
+    },
+    "RF_Lower chassis wrap": {
+      "object_type": "MESH",
+      "vertices": 3656,
+      "faces": 2436,
+      "issues": {}
+    },
+    "RF_Lower pan underside": {
+      "object_type": "MESH",
+      "vertices": 2619,
+      "faces": 1719,
+      "issues": {}
+    },
+    "RF_Machined cooling manifold": {
+      "object_type": "MESH",
+      "vertices": 420,
+      "faces": 338,
+      "issues": {}
+    },
+    "RF_Main roller core -1": {
+      "object_type": "MESH",
+      "vertices": 504,
+      "faces": 434,
+      "issues": {}
+    },
+    "RF_Main roller core 1": {
+      "object_type": "MESH",
+      "vertices": 504,
+      "faces": 434,
+      "issues": {}
+    },
+    "RF_Microfiber disk -1": {
+      "object_type": "MESH",
+      "vertices": 960,
+      "faces": 842,
+      "issues": {}
+    },
+    "RF_Microfiber disk 1": {
+      "object_type": "MESH",
+      "vertices": 960,
+      "faces": 842,
+      "issues": {}
+    },
+    "RF_Microphone aperture 0": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Microphone aperture 1": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Microphone aperture 2": {
+      "object_type": "MESH",
+      "vertices": 80,
+      "faces": 62,
+      "issues": {}
+    },
+    "RF_Mop arm hinge heel": {
+      "object_type": "MESH",
+      "vertices": 300,
+      "faces": 242,
+      "issues": {}
+    },
+    "RF_Mop arm pivot bearing": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Mop centre textile patch -1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 242,
+      "issues": {}
+    },
+    "RF_Mop centre textile patch 1": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 242,
+      "issues": {}
+    },
+    "RF_Motor label": {
+      "object_type": "FONT",
+      "vertices": 986,
+      "faces": 1459,
+      "issues": {}
+    },
+    "RF_Nickel charging electrode -82": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Nickel charging electrode 82": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_One-piece porcelain U bumper": {
+      "object_type": "MESH",
+      "vertices": 4007,
+      "faces": 3690,
+      "issues": {}
+    },
+    "RF_Optical diaphragm seat -1": {
+      "object_type": "MESH",
+      "vertices": 1200,
+      "faces": 1200,
+      "issues": {}
+    },
+    "RF_Optical diaphragm seat 1": {
+      "object_type": "MESH",
+      "vertices": 1200,
+      "faces": 1200,
+      "issues": {}
+    },
+    "RF_Optical hardcoat window": {
+      "object_type": "MESH",
+      "vertices": 704,
+      "faces": 450,
+      "issues": {}
+    },
+    "RF_Optics black window gasket": {
+      "object_type": "MESH",
+      "vertices": 1296,
+      "faces": 1296,
+      "issues": {}
+    },
+    "RF_Orange indexing arc 0": {
+      "object_type": "MESH",
+      "vertices": 68,
+      "faces": 66,
+      "issues": {}
+    },
+    "RF_Orange indexing arc 1": {
+      "object_type": "MESH",
+      "vertices": 68,
+      "faces": 66,
+      "issues": {}
+    },
+    "RF_Orange indexing arc 2": {
+      "object_type": "MESH",
+      "vertices": 68,
+      "faces": 66,
+      "issues": {}
+    },
+    "RF_Overlocked mop yarn outer edge -1": {
+      "object_type": "MESH",
+      "vertices": 4240,
+      "faces": 3816,
+      "issues": {}
+    },
+    "RF_Overlocked mop yarn outer edge 1": {
+      "object_type": "MESH",
+      "vertices": 4240,
+      "faces": 3816,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 1": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 2": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 3": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 4": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 5": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Pad transmission cap screw 6": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Perforated module housing": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Pleated paper recessed face": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug central punch mark": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Plug grey central insert": {
+      "object_type": "MESH",
+      "vertices": 240,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Plug lock graduation 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug lock graduation 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug lock graduation 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug lock graduation 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug lock graduation 4": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Plug polished index ring": {
+      "object_type": "MESH",
+      "vertices": 224,
+      "faces": 224,
+      "issues": {}
+    },
+    "RF_Projector glass -6.4": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Projector glass 6.1": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Projector lens well -6.4": {
+      "object_type": "MESH",
+      "vertices": 216,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Projector lens well 6.1": {
+      "object_type": "MESH",
+      "vertices": 216,
+      "faces": 182,
+      "issues": {}
+    },
+    "RF_Punched aluminium screen - 1171 real holes": {
+      "object_type": "MESH",
+      "vertices": 18816,
+      "faces": 32904,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 4": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 5": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear air outlet louvre 6": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear docking service carrier": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear left cast manifold": {
+      "object_type": "MESH",
+      "vertices": 1247,
+      "faces": 1983,
+      "issues": {}
+    },
+    "RF_Rear pan parting seam": {
+      "object_type": "MESH",
+      "vertices": 404,
+      "faces": 402,
+      "issues": {}
+    },
+    "RF_Rear right motor housing": {
+      "object_type": "MESH",
+      "vertices": 1416,
+      "faces": 2351,
+      "issues": {}
+    },
+    "RF_Rear underside vent 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rear underside vent 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Recessed dark optical cavity": {
+      "object_type": "MESH",
+      "vertices": 212,
+      "faces": 210,
+      "issues": {}
+    },
+    "RF_Release grip rib (-1, 0)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Release grip rib (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Release grip rib (-1, 2)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Release grip rib (1, 0)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Release grip rib (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Release grip rib (1, 2)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Removable smoke dust cassette": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Return dock engraved icon": {
+      "object_type": "CURVE",
+      "vertices": 392,
+      "faces": 396,
+      "issues": {},
+      "tube_m": 0.00028,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Return soft silver key": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Right mop actuator service cover": {
+      "object_type": "MESH",
+      "vertices": 1663,
+      "faces": 1026,
+      "issues": {}
+    },
+    "RF_Right mop arm underside insert": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Right mop moulded recess": {
+      "object_type": "MESH",
+      "vertices": 2309,
+      "faces": 2041,
+      "issues": {}
+    },
+    "RF_Right wall underlid": {
+      "object_type": "MESH",
+      "vertices": 741,
+      "faces": 1181,
+      "issues": {}
+    },
+    "RF_Rigid climbing foot casting -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rigid climbing foot casting 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Rigid right mop sweep link": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Roller cage transverse rail 18": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Roller cage transverse rail 60": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Roller hood side latch -92": {
+      "object_type": "MESH",
+      "vertices": 296,
+      "faces": 214,
+      "issues": {}
+    },
+    "RF_Roller hood side latch 92": {
+      "object_type": "MESH",
+      "vertices": 296,
+      "faces": 214,
+      "issues": {}
+    },
+    "RF_Screen captive bezel 0": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Screen captive bezel 1": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Screen captive bezel 2": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Screen captive bezel 3": {
+      "object_type": "MESH",
+      "vertices": 144,
+      "faces": 110,
+      "issues": {}
+    },
+    "RF_Screen raised rolled rim": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Screen screw 0": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Screen screw 1": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Screen screw 2": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Screen screw 3": {
+      "object_type": "MESH",
+      "vertices": 128,
+      "faces": 98,
+      "issues": {}
+    },
+    "RF_Screen screw cross 0": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Screen screw cross 1": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Screen screw cross 2": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Screen screw cross 3": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Sculpted optical window reveal": {
+      "object_type": "MESH",
+      "vertices": 1944,
+      "faces": 1944,
+      "issues": {}
+    },
+    "RF_Shield diagonal inlay": {
+      "object_type": "MESH",
+      "vertices": 35,
+      "faces": 9,
+      "issues": {
+        "open_edges": 35
+      }
+    },
+    "RF_Side brush curved neck (-1, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00215,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush curved neck (-1, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00215,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush curved neck (1, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00215,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush curved neck (1, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00215,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 10)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 11)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 2)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 3)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 4)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 5)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 6)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 7)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 8)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 0, 9)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 10)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 11)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 2)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 3)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 4)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 5)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 6)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 7)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 8)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (-1, 1, 9)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 10)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 11)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 2)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 3)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 4)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 5)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 6)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 7)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 8)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 0, 9)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 0)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 1)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 10)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 11)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 2)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 3)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 4)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 5)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 6)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 7)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 8)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush filament (1, 1, 9)": {
+      "object_type": "CURVE",
+      "vertices": 136,
+      "faces": 140,
+      "issues": {},
+      "tube_m": 0.00042,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_Side brush screw -1": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Side brush screw 1": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Side brush socket -1": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 122,
+      "issues": {}
+    },
+    "RF_Side brush socket 1": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 122,
+      "issues": {}
+    },
+    "RF_Snap-on mop backplate -1": {
+      "object_type": "MESH",
+      "vertices": 384,
+      "faces": 290,
+      "issues": {}
+    },
+    "RF_Snap-on mop backplate 1": {
+      "object_type": "MESH",
+      "vertices": 384,
+      "faces": 290,
+      "issues": {}
+    },
+    "RF_Soft-smoke key trough": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Speaker vent 0": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Speaker vent 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Speaker vent 2": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Speaker vent 3": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Start indicator slit": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Start soft silver key": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Stationary roller bearing -1": {
+      "object_type": "MESH",
+      "vertices": 432,
+      "faces": 432,
+      "issues": {}
+    },
+    "RF_Stationary roller bearing 1": {
+      "object_type": "MESH",
+      "vertices": 432,
+      "faces": 432,
+      "issues": {}
+    },
+    "RF_Stationary roller end-yoke -1": {
+      "object_type": "MESH",
+      "vertices": 462,
+      "faces": 458,
+      "issues": {}
+    },
+    "RF_Stationary roller end-yoke 1": {
+      "object_type": "MESH",
+      "vertices": 462,
+      "faces": 458,
+      "issues": {}
+    },
+    "RF_Striped motor shield": {
+      "object_type": "MESH",
+      "vertices": 390,
+      "faces": 314,
+      "issues": {}
+    },
+    "RF_Suspension bearing cheek (-1, -1)": {
+      "object_type": "MESH",
+      "vertices": 142,
+      "faces": 115,
+      "issues": {}
+    },
+    "RF_Suspension bearing cheek (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Suspension bearing cheek (1, -1)": {
+      "object_type": "MESH",
+      "vertices": 134,
+      "faces": 97,
+      "issues": {}
+    },
+    "RF_Suspension bearing cheek (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Suspension tire -1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 562,
+      "issues": {}
+    },
+    "RF_Suspension tire 1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 562,
+      "issues": {}
+    },
+    "RF_Tapered underside of mop arm": {
+      "object_type": "MESH",
+      "vertices": 65,
+      "faces": 54,
+      "issues": {}
+    },
+    "RF_Triangular plug index 0": {
+      "object_type": "MESH",
+      "vertices": 3,
+      "faces": 1,
+      "issues": {
+        "open_edges": 3
+      }
+    },
+    "RF_Triangular plug index 1": {
+      "object_type": "MESH",
+      "vertices": 3,
+      "faces": 1,
+      "issues": {
+        "open_edges": 3
+      }
+    },
+    "RF_Ultrasonic carpet sensor": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Ultrasonic polished face": {
+      "object_type": "MESH",
+      "vertices": 160,
+      "faces": 122,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 00 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 00 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 00 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 01 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 01 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 01 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 02 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 02 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 02 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 03 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 03 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 03 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 04 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 04 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 04 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 05 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 05 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 05 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 06 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 06 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 06 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 07 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 07 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 07 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 08 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 08 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 08 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 09 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 09 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 09 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 10 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 10 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 10 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 11 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 11 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 11 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 12 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 12 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 12 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 13 fastener": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 13 sunk radius": {
+      "object_type": "MESH",
+      "vertices": 112,
+      "faces": 86,
+      "issues": {}
+    },
+    "RF_Under-lid captive screw 13 tool impression": {
+      "object_type": "MESH",
+      "vertices": 24,
+      "faces": 14,
+      "issues": {}
+    },
+    "RF_Underbody fill light": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 162,
+      "issues": {}
+    },
+    "RF_Underglass mounting tub": {
+      "object_type": "MESH",
+      "vertices": 2686,
+      "faces": 1735,
+      "issues": {}
+    },
+    "RF_Underside screw (-142, 7)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (-73, -28)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (-87, 64)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (139, -3)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (17, 88)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (51, -57)": {
+      "object_type": "MESH",
+      "vertices": 120,
+      "faces": 82,
+      "issues": {}
+    },
+    "RF_Underside screw (78, 22)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Underside screw (86, 61)": {
+      "object_type": "MESH",
+      "vertices": 96,
+      "faces": 74,
+      "issues": {}
+    },
+    "RF_Wheel axle cap -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Wheel axle cap 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Wheel hub -1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Wheel hub 1": {
+      "object_type": "MESH",
+      "vertices": 192,
+      "faces": 146,
+      "issues": {}
+    },
+    "RF_Wheel well upper bridge -1": {
+      "object_type": "MESH",
+      "vertices": 324,
+      "faces": 322,
+      "issues": {}
+    },
+    "RF_Wheel well upper bridge 1": {
+      "object_type": "MESH",
+      "vertices": 324,
+      "faces": 322,
+      "issues": {}
+    },
+    "RF_White fabric hose | inlet": {
+      "object_type": "CURVE",
+      "vertices": 392,
+      "faces": 396,
+      "issues": {},
+      "tube_m": 0.00835,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_White fabric hose | return": {
+      "object_type": "CURVE",
+      "vertices": 200,
+      "faces": 204,
+      "issues": {},
+      "tube_m": 0.0079,
+      "capped": true,
+      "cyclic": false
+    },
+    "RF_left pad carriage post": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 242,
+      "issues": {}
+    },
+    "RF_left pad guide sleeve": {
+      "object_type": "MESH",
+      "vertices": 256,
+      "faces": 256,
+      "issues": {}
+    },
+    "RF_right pad carriage post": {
+      "object_type": "MESH",
+      "vertices": 320,
+      "faces": 242,
+      "issues": {}
+    },
+    "RF_right pad guide sleeve": {
+      "object_type": "MESH",
+      "vertices": 256,
+      "faces": 256,
+      "issues": {}
+    },
+    "D2.ROMO marque": {
+      "object_type": "FONT",
+      "vertices": 602,
+      "faces": 899,
+      "issues": {}
+    },
+    "D2.alignment pins -1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.alignment pins 1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.bag seam -1": {
+      "object_type": "CURVE",
+      "vertices": 450,
+      "faces": 456,
+      "issues": {},
+      "tube_m": 0.00031,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.bag seam 1": {
+      "object_type": "CURVE",
+      "vertices": 450,
+      "faces": 456,
+      "issues": {},
+      "tube_m": 0.00031,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.black docking window 0": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.black docking window 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.black docking window 2": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.bulkhead behind contacts": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.carrier clinch -135": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.carrier clinch -38": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.carrier clinch 115": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.carrier clinch 143": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.carrier clinch 4": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.carry handhold": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.clean D-profile lid seam": {
+      "object_type": "MESH",
+      "vertices": 896,
+      "faces": 896,
+      "issues": {}
+    },
+    "D2.clean compressed tank lid seal": {
+      "object_type": "MESH",
+      "vertices": 1792,
+      "faces": 1792,
+      "issues": {}
+    },
+    "D2.clean inset release outline": {
+      "object_type": "CURVE",
+      "vertices": 440,
+      "faces": 440,
+      "issues": {},
+      "tube_m": 0.00062,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.clean latch thumb rib 0": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.clean latch thumb rib 1": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.clean latch thumb rib 2": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.clean moulded lid edge": {
+      "object_type": "CURVE",
+      "vertices": 1320,
+      "faces": 1320,
+      "issues": {},
+      "tube_m": 0.00085,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.clean reservoir body": {
+      "object_type": "MESH",
+      "vertices": 3952,
+      "faces": 3682,
+      "issues": {}
+    },
+    "D2.clean shaped smoked tank lid": {
+      "object_type": "MESH",
+      "vertices": 2150,
+      "faces": 2148,
+      "issues": {}
+    },
+    "D2.clean tank hinge pin": {
+      "object_type": "MESH",
+      "vertices": 512,
+      "faces": 450,
+      "issues": {}
+    },
+    "D2.clean upper lid collar": {
+      "object_type": "MESH",
+      "vertices": 2661,
+      "faces": 2585,
+      "issues": {}
+    },
+    "D2.contact emboss (-1, -1)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact emboss (-1, 0)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact emboss (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact emboss (1, -1)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact emboss (1, 0)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact emboss (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact recess -1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.contact recess 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.continuous front canopy": {
+      "object_type": "MESH",
+      "vertices": 8690,
+      "faces": 8470,
+      "issues": {}
+    },
+    "D2.crossmember mount -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.crossmember mount 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.crown break at front of tanks": {
+      "object_type": "CURVE",
+      "vertices": 1130,
+      "faces": 1136,
+      "issues": {},
+      "tube_m": 0.00095,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.curved intake elbow neck": {
+      "object_type": "MESH",
+      "vertices": 15045,
+      "faces": 12138,
+      "issues": {}
+    },
+    "D2.detergent cartridge print": {
+      "object_type": "FONT",
+      "vertices": 2676,
+      "faces": 3966,
+      "issues": {}
+    },
+    "D2.detergent inside lip -88.19999999999999": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.detergent keyed case": {
+      "object_type": "MESH",
+      "vertices": 390,
+      "faces": 381,
+      "issues": {}
+    },
+    "D2.detergent locating recess -103.3": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.detergent locating recess -115.5": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.detergent low socket 2.15": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.detergent low socket 4.8": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.detergent low socket 6.25": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.detergent orange code": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.detergent oval coupler recess -88.19999999999999": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.detergent silver diagonal graphics": {
+      "object_type": "CURVE",
+      "vertices": 100,
+      "faces": 130,
+      "issues": {},
+      "tube_m": 0.00095,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.detergent socket backplate": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.diagonal grille ribs": {
+      "object_type": "CURVE",
+      "vertices": 220,
+      "faces": 286,
+      "issues": {},
+      "tube_m": 0.00168,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.disinfectant cartridge print": {
+      "object_type": "FONT",
+      "vertices": 1906,
+      "faces": 2815,
+      "issues": {}
+    },
+    "D2.disinfectant inside lip -53.8": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.disinfectant inside lip -68.0": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.disinfectant keyed case": {
+      "object_type": "MESH",
+      "vertices": 362,
+      "faces": 353,
+      "issues": {}
+    },
+    "D2.disinfectant locating recess -54.3": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.disinfectant locating recess -66.5": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.disinfectant low socket 2.15": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.disinfectant low socket 4.8": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.disinfectant low socket 6.25": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.disinfectant orange code": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.disinfectant oval coupler recess -53.8": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.disinfectant oval coupler recess -68.0": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.disinfectant silver diagonal graphics": {
+      "object_type": "CURVE",
+      "vertices": 100,
+      "faces": 130,
+      "issues": {},
+      "tube_m": 0.00095,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.disinfectant socket backplate": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.door inside polished bead": {
+      "object_type": "CURVE",
+      "vertices": 600,
+      "faces": 600,
+      "issues": {},
+      "tube_m": 0.0014,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.door moulding behind handle": {
+      "object_type": "CURVE",
+      "vertices": 600,
+      "faces": 600,
+      "issues": {},
+      "tube_m": 0.0012,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.door outer clear bead": {
+      "object_type": "CURVE",
+      "vertices": 600,
+      "faces": 600,
+      "issues": {},
+      "tube_m": 0.00315,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.drain channel edge": {
+      "object_type": "CURVE",
+      "vertices": 50,
+      "faces": 56,
+      "issues": {},
+      "tube_m": 0.0015,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.dust duct surround": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.dust port recessed mouth": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.elliptic cap in face": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.fixed service seal": {
+      "object_type": "CURVE",
+      "vertices": 600,
+      "faces": 600,
+      "issues": {},
+      "tube_m": 0.0021,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.flame polished docking arch": {
+      "object_type": "CURVE",
+      "vertices": 1130,
+      "faces": 1136,
+      "issues": {},
+      "tube_m": 0.00098,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.floating contact seat -1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.floating contact seat 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.fluid coupler plate -1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.fluid coupler plate 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.front canopy locating foot -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.front canopy locating foot 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.gold spring contact -1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.gold spring contact 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.grille silver face": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.handhold recess": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.hatch landing -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.hatch landing 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.hatch landing front insert -1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.hatch landing front insert 1": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 0": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 2": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 3": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 4": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 5": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 6": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hatch segmented centre knuckle 7": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hinge knuckle -1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.hinge knuckle 1": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.housing screw -14": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.housing screw 134": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.housing side stub": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.inner column -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.inner column 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.inset grille coaming": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.inside side tooling rib -1 0": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib -1 1": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib -1 2": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib -1 3": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib -1 4": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib -1 5": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 0": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 1": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 2": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 3": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 4": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.inside side tooling rib 1 5": {
+      "object_type": "CURVE",
+      "vertices": 40,
+      "faces": 46,
+      "issues": {},
+      "tube_m": 0.00165,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.latch paddle": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.left chamber raised circumference": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.left scroll barrel": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.lower hinge bracket -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.lower hinge bracket 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.lower hinge pin": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.lower support rail -1": {
+      "object_type": "MESH",
+      "vertices": 164,
+      "faces": 162,
+      "issues": {}
+    },
+    "D2.lower support rail 1": {
+      "object_type": "MESH",
+      "vertices": 164,
+      "faces": 162,
+      "issues": {}
+    },
+    "D2.mating socket (-1, -6)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.mating socket (-1, 6)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.mating socket (1, -6)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.mating socket (1, 6)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.mop wash ribs -1": {
+      "object_type": "CURVE",
+      "vertices": 3450,
+      "faces": 3480,
+      "issues": {},
+      "tube_m": 0.00128,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.mop wash ribs 1": {
+      "object_type": "CURVE",
+      "vertices": 3450,
+      "faces": 3480,
+      "issues": {},
+      "tube_m": 0.00128,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.nested chamber facing": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.nonwoven dust bag": {
+      "object_type": "MESH",
+      "vertices": 8600,
+      "faces": 8402,
+      "issues": {}
+    },
+    "D2.polished aperture flange": {
+      "object_type": "CURVE",
+      "vertices": 600,
+      "faces": 600,
+      "issues": {},
+      "tube_m": 0.0026,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.power lead recess": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.power lead socket": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.raised shoulder": {
+      "object_type": "MESH",
+      "vertices": 528,
+      "faces": 486,
+      "issues": {}
+    },
+    "D2.rear electrical bay": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.rear lower bumper": {
+      "object_type": "MESH",
+      "vertices": 176,
+      "faces": 134,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (-1, 107)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (-1, 206)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (-1, 286)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (1, 107)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (1, 206)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear moulded shelf (1, 286)": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.rear securing screw -142": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.rear securing screw 0": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.rear securing screw 145": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.rear structural spine": {
+      "object_type": "MESH",
+      "vertices": 4870,
+      "faces": 3981,
+      "issues": {}
+    },
+    "D2.removable toeplate": {
+      "object_type": "MESH",
+      "vertices": 1520,
+      "faces": 1398,
+      "issues": {}
+    },
+    "D2.satin side panel -1": {
+      "object_type": "MESH",
+      "vertices": 3102,
+      "faces": 3100,
+      "issues": {}
+    },
+    "D2.satin side panel 1": {
+      "object_type": "MESH",
+      "vertices": 3102,
+      "faces": 3100,
+      "issues": {}
+    },
+    "D2.scroll edge retaining bead": {
+      "object_type": "CURVE",
+      "vertices": 1440,
+      "faces": 1440,
+      "issues": {},
+      "tube_m": 0.0006,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.scroll registration arc 16": {
+      "object_type": "CURVE",
+      "vertices": 250,
+      "faces": 256,
+      "issues": {},
+      "tube_m": 0.00055,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.scroll registration arc 165": {
+      "object_type": "CURVE",
+      "vertices": 250,
+      "faces": 256,
+      "issues": {},
+      "tube_m": 0.00055,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.service back wall": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.service compartment side -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.service compartment side 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.service glazing": {
+      "object_type": "MESH",
+      "vertices": 104,
+      "faces": 54,
+      "issues": {}
+    },
+    "D2.service tray lower shelf": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.side vertical canopy seal -1": {
+      "object_type": "CURVE",
+      "vertices": 470,
+      "faces": 476,
+      "issues": {},
+      "tube_m": 0.00096,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.side vertical canopy seal 1": {
+      "object_type": "CURVE",
+      "vertices": 470,
+      "faces": 476,
+      "issues": {},
+      "tube_m": 0.00096,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.smoked lower edge of canopy": {
+      "object_type": "CURVE",
+      "vertices": 1130,
+      "faces": 1136,
+      "issues": {},
+      "tube_m": 0.00134,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.status lens under crown": {
+      "object_type": "MESH",
+      "vertices": 440,
+      "faces": 398,
+      "issues": {}
+    },
+    "D2.stepped upper service housing": {
+      "object_type": "MESH",
+      "vertices": 286,
+      "faces": 279,
+      "issues": {}
+    },
+    "D2.toeplate wheel tread -1": {
+      "object_type": "CURVE",
+      "vertices": 480,
+      "faces": 624,
+      "issues": {},
+      "tube_m": 0.00054,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.toeplate wheel tread 1": {
+      "object_type": "CURVE",
+      "vertices": 480,
+      "faces": 624,
+      "issues": {},
+      "tube_m": 0.00054,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.top release pull": {
+      "object_type": "CURVE",
+      "vertices": 100,
+      "faces": 106,
+      "issues": {},
+      "tube_m": 0.00215,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.upper mounting end -1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.upper mounting end 1": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.upper mounting plate": {
+      "object_type": "MESH",
+      "vertices": 152,
+      "faces": 150,
+      "issues": {}
+    },
+    "D2.vent output grille": {
+      "object_type": "MESH",
+      "vertices": 15528,
+      "faces": 12621,
+      "issues": {}
+    },
+    "D2.wash foundation": {
+      "object_type": "MESH",
+      "vertices": 132,
+      "faces": 90,
+      "issues": {}
+    },
+    "D2.wash nozzle (-1, 0)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.wash nozzle (-1, 1)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.wash nozzle (1, 0)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.wash nozzle (1, 1)": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.wash plate": {
+      "object_type": "MESH",
+      "vertices": 88,
+      "faces": 46,
+      "issues": {}
+    },
+    "D2.wash tub drain": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.waste D-profile lid seam": {
+      "object_type": "MESH",
+      "vertices": 896,
+      "faces": 896,
+      "issues": {}
+    },
+    "D2.waste compressed tank lid seal": {
+      "object_type": "MESH",
+      "vertices": 1792,
+      "faces": 1792,
+      "issues": {}
+    },
+    "D2.waste coupling": {
+      "object_type": "MESH",
+      "vertices": 640,
+      "faces": 578,
+      "issues": {}
+    },
+    "D2.waste inset release outline": {
+      "object_type": "CURVE",
+      "vertices": 440,
+      "faces": 440,
+      "issues": {},
+      "tube_m": 0.00062,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.waste latch thumb rib 0": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.waste latch thumb rib 1": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.waste latch thumb rib 2": {
+      "object_type": "CURVE",
+      "vertices": 20,
+      "faces": 26,
+      "issues": {},
+      "tube_m": 0.00032,
+      "capped": true,
+      "cyclic": false
+    },
+    "D2.waste moulded lid edge": {
+      "object_type": "CURVE",
+      "vertices": 1320,
+      "faces": 1320,
+      "issues": {},
+      "tube_m": 0.00085,
+      "capped": true,
+      "cyclic": true
+    },
+    "D2.waste reservoir body": {
+      "object_type": "MESH",
+      "vertices": 3952,
+      "faces": 3682,
+      "issues": {}
+    },
+    "D2.waste shaped smoked tank lid": {
+      "object_type": "MESH",
+      "vertices": 2150,
+      "faces": 2148,
+      "issues": {}
+    },
+    "D2.waste tank hinge pin": {
+      "object_type": "MESH",
+      "vertices": 512,
+      "faces": 450,
+      "issues": {}
+    },
+    "D2.waste upper lid collar": {
+      "object_type": "MESH",
+      "vertices": 2661,
+      "faces": 2585,
+      "issues": {}
+    }
+  }
+}

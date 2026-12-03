@@ -1,0 +1,27 @@
+{
+  "layout": "wide",
+  "frames": [
+    121,
+    192
+  ],
+  "sampled_pad_centre_start_m": [
+    -0.1889999955892563,
+    0.2569999694824219,
+    0.0
+  ],
+  "sampled_pad_centre_end_m": [
+    -0.1889999955892563,
+    -0.06600001454353333,
+    -2.180427600251278e-06
+  ],
+  "conservative_outer_radius_mm": 66.8,
+  "toe_face_x_m": -0.25739999558925625,
+  "minimum_toe_gap_mm": 1.5999999999999903,
+  "stain_vertices": 2598,
+  "stain_to_toe_min_mm": 16.526402593291884,
+  "stain_contact_first_last_frames": [
+    129.78473765093037,
+    171.14159560420748
+  ],
+  "interpretation": "Illustration of a single film path. Alpha removal is driven by pad contact. No stain removal performance measured."
+}

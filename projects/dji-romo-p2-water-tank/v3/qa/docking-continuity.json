@@ -1,0 +1,56 @@
+{
+  "master_sha256": "1cba7ab8de856d13762a2b5281a50913aac04af3568edd06df182c0e2a213b58",
+  "inspected_product_nodes": 633,
+  "layouts": {
+    "wide": {
+      "film_sha256": "b5419ebff4d2fce6bb53fc4f1fc196302514c7d908da995892e3b2a139e056ac",
+      "frames_visited": 432,
+      "named_cuts": {
+        "1": "01 | Under the clear crown",
+        "49": "02 | Front optical assembly",
+        "85": "03 | Mop arm deployment",
+        "121": "04 | Clean to the edge",
+        "193": "05 | Water tank station",
+        "271": "06 | Return to the station",
+        "351": "07 | Product pair"
+      },
+      "pass": true,
+      "held_product_world_matrix_max_abs_difference_frames_351_432": 3.7550926208496094e-06,
+      "master_parked_drive_and_carrier_matrix_max_abs_difference": 0.0,
+      "two_layouts_root_relative_product_matrix_max_abs_difference": 0.0,
+      "full_parked_mesh_difference_including_free_brush_phase": 1.7480576038360596
+    },
+    "vertical": {
+      "film_sha256": "7ca064e305d6b8532f50e362488d842f29963f2636bc166842d269a7a9814f3d",
+      "frames_visited": 432,
+      "named_cuts": {
+        "1": "01 | Under the clear crown",
+        "49": "02 | Front optical assembly",
+        "85": "03 | Mop arm deployment",
+        "121": "04 | Clean to the edge",
+        "193": "05 | Water tank station",
+        "271": "06 | Return to the station",
+        "351": "07 | Product pair"
+      },
+      "pass": true,
+      "held_product_world_matrix_max_abs_difference_frames_351_432": 3.7550926208496094e-06,
+      "master_parked_drive_and_carrier_matrix_max_abs_difference": 0.0,
+      "two_layouts_root_relative_product_matrix_max_abs_difference": 0.0,
+      "full_parked_mesh_difference_including_free_brush_phase": 1.7480576038360596
+    }
+  },
+  "comparison_anchors": [
+    "RobotRoot",
+    "Dock_Root",
+    "RF_Wheel_L",
+    "RF_Wheel_R",
+    "RF_Caster_Yaw",
+    "RF_Caster_Axle",
+    "RF_MopSwingPivot",
+    "RF_SideBrushMount_R",
+    "RF_MechanicalFoot_L",
+    "RF_MechanicalFoot_R"
+  ],
+  "method": "Read actual, saved scenes. Compare the complete two-layout timeline frame by frame in each product's root space. Compare the complete last shot to its first frame in world space, and frame 350 to the parked component poses in the master. Cinematography/lighting may differ between layouts.",
+  "pass": true
+}
