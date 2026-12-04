@@ -1,0 +1,2356 @@
+{
+  "outputs": {
+    "Axis-Protocol.mp4": {
+      "sha256": "36b9d9f5395b403e4566466e7163107837d8eb1a3b1bd5251c80b10fad6bf003",
+      "bytes": 76271833,
+      "decodedVideoFrames": 864,
+      "fps": 24,
+      "size": [
+        1920,
+        1080
+      ],
+      "videoDuration": 36.0,
+      "audioDuration": 36.0,
+      "color": "BT.709",
+      "audio": "AAC 48000 Hz stereo",
+      "identicalAdjacentFramesAt64x36": [],
+      "overallLumaBelow5": [
+        0,
+        1,
+        863
+      ]
+    },
+    "Axis-Protocol-clean.mp4": {
+      "sha256": "2372ad8de1d65209377f61527023118069983ae0fb16e0da17dd46ca9a9f4675",
+      "bytes": 76345274,
+      "decodedVideoFrames": 864,
+      "fps": 24,
+      "size": [
+        1920,
+        1080
+      ],
+      "videoDuration": 36.0,
+      "audioDuration": 36.0,
+      "color": "BT.709",
+      "audio": "AAC 48000 Hz stereo",
+      "identicalAdjacentFramesAt64x36": [],
+      "overallLumaBelow5": [
+        0,
+        1,
+        862,
+        863
+      ]
+    },
+    "Axis-Protocol-15s-vertical.mp4": {
+      "sha256": "ba638553896353f9dc96e8103a72bd0f7933450f3162b1f0a1b71d99e5eaf8cc",
+      "bytes": 33109416,
+      "decodedVideoFrames": 360,
+      "fps": 24,
+      "size": [
+        1080,
+        1920
+      ],
+      "videoDuration": 15.0,
+      "audioDuration": 15.0,
+      "color": "BT.709",
+      "audio": "AAC 48000 Hz stereo",
+      "identicalAdjacentFramesAt64x36": [],
+      "overallLumaBelow5": [
+        359
+      ]
+    }
+  },
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "bundleSha256": "421da905c27f61b69cfadee761f0a1ce53a55fd9ebf8a867a5be8d33a9a56d6a",
+  "assembly": {
+    "durationSeconds": 10,
+    "timingsSeconds": {
+      "open": 3.7,
+      "return": 5.2,
+      "seated": 9.2,
+      "end": 10
+    },
+    "exteriorMeshes": 198,
+    "exhibitGroups": 27,
+    "triangles": 122292,
+    "peakBoundsMm": {
+      "min": [
+        -635.6119995117188,
+        0,
+        -539.0287475585938
+      ],
+      "max": [
+        635.6119995117188,
+        1463.069580078125,
+        611.6518249511719
+      ],
+      "size": [
+        1271.2239990234375,
+        1463.069580078125,
+        1150.6805725097656
+      ]
+    },
+    "framesIncludingEndpoint": 241,
+    "sampledMatrices": 47718,
+    "maxResetMatrixDifference": 0,
+    "maxNonTranslationMatrixDifference": 2.220446049250313e-16,
+    "maxRelativeTranslationErrorMm": 2.8563464471519893e-13,
+    "maxForwardReverseDifference": 4.547473508864641e-13,
+    "maxTransformedFactoryRigErrorInLocalMm": 1.2234356742024301e-11,
+    "maxFactoryRigResetDifference": 0,
+    "minimumGroundHeightMm": 0,
+    "fiveCasterGroundSamples": 1205,
+    "maximumWheelGroundErrorMm": 0,
+    "surfaceAudit": {
+      "method": "445 poses at 120 Hz during opening; the return retraces the same curve. All cross-group mesh pairs are checked by a translated AABB hierarchy and the separating-axis triangle/triangle test, including coplanar axes. Lists surface contact (including tangency). No closed-solid containment or between-frame collision proof. Distances and sequencing are for the exploded exhibit.",
+      "testedCrossGroupPairsAcrossPoses": 8155515,
+      "assembledContactPairs": 91,
+      "fullyExplodedCrossGroupContactPairs": [],
+      "newTransientContacts": [],
+      "baselineContactReentries": {},
+      "samples": [
+        {
+          "seconds": 0,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.008333333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.016666666666666666,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.025000000000000005,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.03333333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.041666666666666664,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.05000000000000001,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.05833333333333334,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.06666666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.07500000000000001,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.08333333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.09166666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.10000000000000002,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.10833333333333334,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.11666666666666668,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.125,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.13333333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.1416666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.15000000000000002,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.15833333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.16666666666666666,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.17500000000000002,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.18333333333333335,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.19166666666666668,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.20000000000000004,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.20833333333333334,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.21666666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.225,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.23333333333333336,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.2416666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.25,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.25833333333333336,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.26666666666666666,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.275,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.2833333333333334,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.2916666666666667,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.30000000000000004,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.30833333333333335,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.31666666666666665,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.325,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.3333333333333333,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.34166666666666673,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.35000000000000003,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.35833333333333334,
+          "contactPairs": 91
+        },
+        {
+          "seconds": 0.3666666666666667,
+          "contactPairs": 89
+        },
+        {
+          "seconds": 0.375,
+          "contactPairs": 85
+        },
+        {
+          "seconds": 0.38333333333333336,
+          "contactPairs": 85
+        },
+        {
+          "seconds": 0.39166666666666666,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4000000000000001,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4083333333333334,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4166666666666667,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.42500000000000004,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.43333333333333335,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4416666666666667,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.45,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4583333333333333,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.46666666666666673,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.47500000000000003,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4833333333333334,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.4916666666666667,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.5,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.5083333333333334,
+          "contactPairs": 81
+        },
+        {
+          "seconds": 0.5166666666666667,
+          "contactPairs": 79
+        },
+        {
+          "seconds": 0.525,
+          "contactPairs": 79
+        },
+        {
+          "seconds": 0.5333333333333333,
+          "contactPairs": 77
+        },
+        {
+          "seconds": 0.5416666666666666,
+          "contactPairs": 77
+        },
+        {
+          "seconds": 0.55,
+          "contactPairs": 77
+        },
+        {
+          "seconds": 0.5583333333333333,
+          "contactPairs": 77
+        },
+        {
+          "seconds": 0.5666666666666668,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.5750000000000001,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.5833333333333334,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.5916666666666667,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.6000000000000001,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.6083333333333334,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.6166666666666667,
+          "contactPairs": 75
+        },
+        {
+          "seconds": 0.625,
+          "contactPairs": 73
+        },
+        {
+          "seconds": 0.6333333333333333,
+          "contactPairs": 73
+        },
+        {
+          "seconds": 0.6416666666666667,
+          "contactPairs": 71
+        },
+        {
+          "seconds": 0.65,
+          "contactPairs": 71
+        },
+        {
+          "seconds": 0.6583333333333333,
+          "contactPairs": 71
+        },
+        {
+          "seconds": 0.6666666666666666,
+          "contactPairs": 71
+        },
+        {
+          "seconds": 0.6749999999999999,
+          "contactPairs": 69
+        },
+        {
+          "seconds": 0.6833333333333335,
+          "contactPairs": 69
+        },
+        {
+          "seconds": 0.6916666666666668,
+          "contactPairs": 65
+        },
+        {
+          "seconds": 0.7000000000000001,
+          "contactPairs": 63
+        },
+        {
+          "seconds": 0.7083333333333334,
+          "contactPairs": 63
+        },
+        {
+          "seconds": 0.7166666666666667,
+          "contactPairs": 63
+        },
+        {
+          "seconds": 0.7250000000000001,
+          "contactPairs": 63
+        },
+        {
+          "seconds": 0.7333333333333334,
+          "contactPairs": 61
+        },
+        {
+          "seconds": 0.7416666666666667,
+          "contactPairs": 59
+        },
+        {
+          "seconds": 0.75,
+          "contactPairs": 57
+        },
+        {
+          "seconds": 0.7583333333333333,
+          "contactPairs": 55
+        },
+        {
+          "seconds": 0.7666666666666667,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.775,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.7833333333333333,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.7916666666666666,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8000000000000002,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8083333333333335,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8166666666666668,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8250000000000001,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8333333333333334,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8416666666666668,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8500000000000001,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8583333333333334,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8666666666666667,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.875,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8833333333333334,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.8916666666666667,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.9,
+          "contactPairs": 53
+        },
+        {
+          "seconds": 0.9083333333333333,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9166666666666666,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9250000000000002,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9333333333333335,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9416666666666668,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9500000000000001,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9583333333333334,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9666666666666668,
+          "contactPairs": 52
+        },
+        {
+          "seconds": 0.9750000000000001,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 0.9833333333333334,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 0.9916666666666667,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.0083333333333335,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.0166666666666668,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.0250000000000001,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.0333333333333334,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.0416666666666667,
+          "contactPairs": 51
+        },
+        {
+          "seconds": 1.05,
+          "contactPairs": 49
+        },
+        {
+          "seconds": 1.0583333333333333,
+          "contactPairs": 47
+        },
+        {
+          "seconds": 1.0666666666666667,
+          "contactPairs": 47
+        },
+        {
+          "seconds": 1.075,
+          "contactPairs": 47
+        },
+        {
+          "seconds": 1.0833333333333333,
+          "contactPairs": 45
+        },
+        {
+          "seconds": 1.0916666666666668,
+          "contactPairs": 43
+        },
+        {
+          "seconds": 1.1,
+          "contactPairs": 42
+        },
+        {
+          "seconds": 1.1083333333333334,
+          "contactPairs": 41
+        },
+        {
+          "seconds": 1.1166666666666667,
+          "contactPairs": 41
+        },
+        {
+          "seconds": 1.125,
+          "contactPairs": 39
+        },
+        {
+          "seconds": 1.1333333333333335,
+          "contactPairs": 39
+        },
+        {
+          "seconds": 1.1416666666666668,
+          "contactPairs": 39
+        },
+        {
+          "seconds": 1.1500000000000001,
+          "contactPairs": 38
+        },
+        {
+          "seconds": 1.1583333333333334,
+          "contactPairs": 38
+        },
+        {
+          "seconds": 1.1666666666666667,
+          "contactPairs": 37
+        },
+        {
+          "seconds": 1.175,
+          "contactPairs": 36
+        },
+        {
+          "seconds": 1.1833333333333333,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.1916666666666667,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.2000000000000002,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.2083333333333333,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.2166666666666668,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.2249999999999999,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.2333333333333334,
+          "contactPairs": 34
+        },
+        {
+          "seconds": 1.241666666666667,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.25,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.2583333333333335,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.2666666666666666,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.2750000000000001,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.2833333333333334,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.2916666666666667,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.3,
+          "contactPairs": 32
+        },
+        {
+          "seconds": 1.3083333333333333,
+          "contactPairs": 30
+        },
+        {
+          "seconds": 1.3166666666666667,
+          "contactPairs": 30
+        },
+        {
+          "seconds": 1.3250000000000002,
+          "contactPairs": 30
+        },
+        {
+          "seconds": 1.3333333333333333,
+          "contactPairs": 29
+        },
+        {
+          "seconds": 1.3416666666666668,
+          "contactPairs": 29
+        },
+        {
+          "seconds": 1.3499999999999999,
+          "contactPairs": 27
+        },
+        {
+          "seconds": 1.3583333333333334,
+          "contactPairs": 26
+        },
+        {
+          "seconds": 1.366666666666667,
+          "contactPairs": 25
+        },
+        {
+          "seconds": 1.375,
+          "contactPairs": 25
+        },
+        {
+          "seconds": 1.3833333333333335,
+          "contactPairs": 24
+        },
+        {
+          "seconds": 1.3916666666666666,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4000000000000001,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4083333333333334,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4166666666666667,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.425,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4333333333333333,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4416666666666667,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4500000000000002,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4583333333333333,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4666666666666668,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4749999999999999,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.4833333333333334,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.491666666666667,
+          "contactPairs": 23
+        },
+        {
+          "seconds": 1.5,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5083333333333335,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5166666666666666,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5250000000000001,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5333333333333334,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5416666666666667,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.55,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5583333333333333,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5666666666666667,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5750000000000002,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5833333333333333,
+          "contactPairs": 22
+        },
+        {
+          "seconds": 1.5916666666666668,
+          "contactPairs": 21
+        },
+        {
+          "seconds": 1.6000000000000003,
+          "contactPairs": 21
+        },
+        {
+          "seconds": 1.6083333333333334,
+          "contactPairs": 21
+        },
+        {
+          "seconds": 1.616666666666667,
+          "contactPairs": 21
+        },
+        {
+          "seconds": 1.625,
+          "contactPairs": 20
+        },
+        {
+          "seconds": 1.6333333333333335,
+          "contactPairs": 20
+        },
+        {
+          "seconds": 1.6416666666666668,
+          "contactPairs": 20
+        },
+        {
+          "seconds": 1.6500000000000001,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.6583333333333334,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.6666666666666667,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.675,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.6833333333333336,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.6916666666666667,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.7000000000000002,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.7083333333333333,
+          "contactPairs": 19
+        },
+        {
+          "seconds": 1.7166666666666668,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7250000000000003,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7333333333333334,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.741666666666667,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.75,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7583333333333335,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7666666666666668,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7750000000000001,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7833333333333334,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.7916666666666667,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8083333333333336,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8166666666666667,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8250000000000002,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8333333333333333,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8416666666666668,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8500000000000003,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8583333333333334,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.866666666666667,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.875,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8833333333333335,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.8916666666666668,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.9000000000000001,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.9083333333333334,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.9166666666666667,
+          "contactPairs": 18
+        },
+        {
+          "seconds": 1.925,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9333333333333336,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9416666666666667,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9500000000000002,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9583333333333333,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9666666666666668,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9750000000000003,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.9833333333333334,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 1.991666666666667,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.0083333333333333,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.016666666666667,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.025,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.0333333333333337,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.0416666666666665,
+          "contactPairs": 16
+        },
+        {
+          "seconds": 2.0500000000000003,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.0583333333333336,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.066666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.075,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.0833333333333335,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.091666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1083333333333334,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1166666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.125,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1333333333333333,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.141666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.15,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1583333333333337,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1666666666666665,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1750000000000003,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.1833333333333336,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.191666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2083333333333335,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.216666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.225,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2333333333333334,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2416666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.25,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2583333333333333,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.266666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.275,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2833333333333337,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.2916666666666665,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3000000000000003,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3083333333333336,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.316666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3249999999999997,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3333333333333335,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.341666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.35,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.358333333333334,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3666666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.375,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.3833333333333333,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.391666666666667,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.4000000000000004,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.408333333333333,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.4166666666666665,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.4250000000000003,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.4333333333333336,
+          "contactPairs": 11
+        },
+        {
+          "seconds": 2.441666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.4499999999999997,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.4583333333333335,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.466666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.475,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.483333333333334,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.4916666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5083333333333333,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.516666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5250000000000004,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.533333333333333,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5416666666666665,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5500000000000003,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5583333333333336,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.566666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5749999999999997,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.5833333333333335,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.591666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.6,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.608333333333334,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.6166666666666667,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.625,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.6333333333333333,
+          "contactPairs": 10
+        },
+        {
+          "seconds": 2.641666666666667,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.6500000000000004,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.658333333333333,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.6666666666666665,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.6750000000000003,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.6833333333333336,
+          "contactPairs": 6
+        },
+        {
+          "seconds": 2.691666666666667,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.6999999999999997,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.7083333333333335,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.716666666666667,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.725,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.733333333333334,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.7416666666666667,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.75,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.7583333333333333,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.766666666666667,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.7750000000000004,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.783333333333333,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.7916666666666665,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.8000000000000003,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.8083333333333336,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.816666666666667,
+          "contactPairs": 1
+        },
+        {
+          "seconds": 2.8249999999999997,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.8333333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.841666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.85,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.858333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.8666666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.875,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.8833333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.891666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9000000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.908333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9166666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9250000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9333333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.941666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9499999999999997,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9583333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.966666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.975,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.983333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 2.9916666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0083333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.016666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0250000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.033333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0416666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0500000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0583333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.066666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0749999999999997,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.0833333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.091666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.108333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1166666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.125,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1333333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.141666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1500000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.158333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1666666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1750000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.1833333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.191666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2000000000000006,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2083333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.216666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.225,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.233333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.241666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.25,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2583333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.266666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2750000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2833333333333337,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.2916666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.3000000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.3083333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.316666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.3250000000000006,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.3333333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.341666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.35,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.358333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.366666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.375,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.3833333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.391666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4000000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4083333333333337,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4166666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4250000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4333333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.441666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4500000000000006,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.4583333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.466666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.475,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.483333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.491666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5083333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.516666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5250000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5333333333333337,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5416666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5500000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5583333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.566666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5750000000000006,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.5833333333333335,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.591666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.608333333333334,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.616666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.625,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6333333333333333,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.641666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6500000000000004,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6583333333333337,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6666666666666665,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6750000000000003,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.6833333333333336,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.691666666666667,
+          "contactPairs": 0
+        },
+        {
+          "seconds": 3.7000000000000006,
+          "contactPairs": 0
+        }
+      ]
+    },
+    "groupInventory": [
+      {
+        "id": "star",
+        "label": "五星连体底座",
+        "carrier": null,
+        "meshes": [
+          "tilt-column-polished-hub",
+          "tapered-alloy-spoke-1",
+          "tapered-alloy-spoke-2",
+          "tapered-alloy-spoke-3",
+          "tapered-alloy-spoke-4",
+          "tapered-alloy-spoke-5"
+        ]
+      },
+      {
+        "id": "column",
+        "label": "气压升降柱",
+        "carrier": null,
+        "meshes": [
+          "gas-lift-barrel",
+          "gas-lift-wiper",
+          "gas-lift-ram",
+          "gas-lift-top-socket"
+        ]
+      },
+      {
+        "id": "underbody",
+        "label": "座下机构总成",
+        "carrier": null,
+        "meshes": [
+          "tilt-cradle-core",
+          "equipment-cover",
+          "pan-isolation-mount-L--29",
+          "pan-isolation-mount-L-164",
+          "pan-isolation-mount-R--29",
+          "pan-isolation-mount-R-164",
+          "recline-dial-spindle",
+          "recline-force-dial",
+          "recline-dial-rounded-face"
+        ]
+      },
+      {
+        "id": "coverPlate",
+        "label": "座下检修盖板",
+        "carrier": "underbody",
+        "meshes": [
+          "service-panel"
+        ]
+      },
+      {
+        "id": "fasteners",
+        "label": "盖板四颗外露紧固件",
+        "carrier": "coverPlate",
+        "meshes": [
+          "underside-fastener-L-8",
+          "underside-fastener-L-65",
+          "underside-fastener-R-8",
+          "underside-fastener-R-65"
+        ]
+      },
+      {
+        "id": "seatShell",
+        "label": "座壳与侧面调节件",
+        "carrier": null,
+        "meshes": [
+          "seat-lower-shell",
+          "seat-large-rocker-gasket",
+          "seat-large-rocker-body",
+          "seat-rocker-lower-finger-recess",
+          "seat-opposite-switch-surround",
+          "seat-height-lever",
+          "seat-tilt-lock-lever"
+        ]
+      },
+      {
+        "id": "seatTextile",
+        "label": "坐垫织面和包边",
+        "carrier": "seatShell",
+        "meshes": [
+          "seat-fabric",
+          "seat-edge-piping"
+        ]
+      },
+      {
+        "id": "spine",
+        "label": "后部承力背架",
+        "carrier": null,
+        "meshes": [
+          "spine-swept-alloy-casting",
+          "spine-telescoping-cover",
+          "spine-light-guide--1",
+          "upper-link-polished-stem--1",
+          "back-support-damper--1",
+          "damper-lower-sleeve--1",
+          "lower-back-transfer-link--1",
+          "upper-damper-mount--1",
+          "transfer-link-upper-pivot--1",
+          "lower-damper-eye-mount--1",
+          "transfer-link-lower-pivot--1",
+          "underseat-stay--1",
+          "underseat-stay-bearing--1",
+          "shoulder-frame-connection--1",
+          "spine-light-guide-1",
+          "upper-link-polished-stem-1",
+          "back-support-damper-1",
+          "damper-lower-sleeve-1",
+          "lower-back-transfer-link-1",
+          "upper-damper-mount-1",
+          "transfer-link-upper-pivot-1",
+          "lower-damper-eye-mount-1",
+          "transfer-link-lower-pivot-1",
+          "underseat-stay-1",
+          "underseat-stay-bearing-1",
+          "shoulder-frame-connection-1",
+          "arm-carrier-cradle-stay-L",
+          "arm-carrier-cradle-stay-R"
+        ]
+      },
+      {
+        "id": "rootPin",
+        "label": "背架根部横轴",
+        "carrier": "spine",
+        "meshes": [
+          "cast-root-pivot"
+        ]
+      },
+      {
+        "id": "backFrame",
+        "label": "胸背双窗框",
+        "carrier": null,
+        "meshes": [
+          "back-two-window-frame"
+        ]
+      },
+      {
+        "id": "backTextile",
+        "label": "胸背网面和压边",
+        "carrier": "backFrame",
+        "meshes": [
+          "back-fabric",
+          "back-upholstery-retaining-bead",
+          "back-edge-welt"
+        ]
+      },
+      {
+        "id": "head",
+        "label": "头枕与可见调节架",
+        "carrier": null,
+        "meshes": [
+          "head-rear-molded-shell",
+          "head-fabric",
+          "head-edge-welt",
+          "head-height-slide",
+          "head-height-notch-0",
+          "head-height-notch-1",
+          "head-height-notch-2",
+          "head-height-notch-3",
+          "head-tilt-pivot",
+          "head-rear-hanger",
+          "head-rear-crossbar--1",
+          "head-bracket-stud--1",
+          "head-hanger-base--1",
+          "head-rear-crossbar-1",
+          "head-bracket-stud-1",
+          "head-hanger-base-1"
+        ]
+      },
+      {
+        "id": "lumbar",
+        "label": "中央腰托",
+        "carrier": null,
+        "meshes": [
+          "lumbar-center-shell",
+          "lumbar-center-fabric",
+          "lumbar-center-welt",
+          "lumbar-carrier-housing--1",
+          "lumbar-carrier-slider--1",
+          "lumbar-carrier-end--1",
+          "lumbar-carrier-housing-1",
+          "lumbar-carrier-slider-1",
+          "lumbar-carrier-end-1"
+        ]
+      },
+      {
+        "id": "footrest",
+        "label": "脚托面板、双导轨与导向座",
+        "carrier": null,
+        "meshes": [
+          "footrest-transverse-front-bridge",
+          "footrest-guide-rear-bracket-L",
+          "footrest-rear-mount-L",
+          "footrest-rail-L",
+          "footrest-slide-housing-L",
+          "footrest-front-mount-L",
+          "footrest-fold-hinge-L",
+          "footrest-guide-rear-bracket-R",
+          "footrest-rear-mount-R",
+          "footrest-rail-R",
+          "footrest-slide-housing-R",
+          "footrest-front-mount-R",
+          "footrest-fold-hinge-R",
+          "footrest-folded-shell"
+        ]
+      },
+      {
+        "id": "armL",
+        "label": "左扶手总成",
+        "carrier": null,
+        "meshes": [
+          "curved-arm-crossmember-L",
+          "arm-base-socket-L",
+          "arm-height-ram-L",
+          "arm-height-wiper-L",
+          "arm-height-sleeve-L",
+          "arm-upper-hinge-collar-L",
+          "arm-height-release-L",
+          "arm-polished-tilt-knuckle-L",
+          "arm-pad-underplate-L",
+          "arm-soft-touch-pad-L",
+          "arm-tilt-pivot-L"
+        ]
+      },
+      {
+        "id": "wingL",
+        "label": "左腰翼",
+        "carrier": "lumbar",
+        "meshes": [
+          "lumbar-wing-L-carrier",
+          "lumbar-wing-L-front",
+          "lumbar-wing-hinge-L",
+          "lumbar-wing-pin-L"
+        ]
+      },
+      {
+        "id": "framePinsL",
+        "label": "左背架销轴",
+        "carrier": "spine",
+        "meshes": [
+          "frame-link-pivot--1-0",
+          "frame-link-pivot--1-1",
+          "frame-link-pivot--1-2"
+        ]
+      },
+      {
+        "id": "footPinL",
+        "label": "左脚托销轴",
+        "carrier": "footrest",
+        "meshes": [
+          "footrest-hinge-pin-L"
+        ]
+      },
+      {
+        "id": "armR",
+        "label": "右扶手与按键",
+        "carrier": null,
+        "meshes": [
+          "curved-arm-crossmember-R",
+          "arm-base-socket-R",
+          "arm-height-ram-R",
+          "arm-height-wiper-R",
+          "arm-height-sleeve-R",
+          "arm-upper-hinge-collar-R",
+          "arm-height-release-R",
+          "arm-polished-tilt-knuckle-R",
+          "arm-pad-underplate-R",
+          "arm-soft-touch-pad-R",
+          "arm-command-key-0",
+          "arm-command-indicator-0",
+          "arm-command-key-1",
+          "arm-command-indicator-1",
+          "arm-command-key-2",
+          "arm-command-indicator-2",
+          "arm-command-key-3",
+          "arm-command-indicator-3",
+          "arm-command-key-4",
+          "arm-command-indicator-4",
+          "arm-tilt-pivot-R"
+        ]
+      },
+      {
+        "id": "wingR",
+        "label": "右腰翼",
+        "carrier": "lumbar",
+        "meshes": [
+          "lumbar-wing-R-carrier",
+          "lumbar-wing-R-front",
+          "lumbar-wing-hinge-R",
+          "lumbar-wing-pin-R"
+        ]
+      },
+      {
+        "id": "framePinsR",
+        "label": "右背架销轴",
+        "carrier": "spine",
+        "meshes": [
+          "frame-link-pivot-1-0",
+          "frame-link-pivot-1-1",
+          "frame-link-pivot-1-2"
+        ]
+      },
+      {
+        "id": "footPinR",
+        "label": "右脚托销轴",
+        "carrier": "footrest",
+        "meshes": [
+          "footrest-hinge-pin-R"
+        ]
+      },
+      {
+        "id": "caster1",
+        "label": "脚轮总成 1",
+        "carrier": null,
+        "meshes": [
+          "swivel-collar-1",
+          "caster-fork-1",
+          "caster-axle-1",
+          "silent-tyre-1-inner",
+          "caster-hubcap-1-inner",
+          "caster-hub-inner-face-1-inner",
+          "silent-tyre-1-outer",
+          "caster-hubcap-1-outer",
+          "caster-hub-inner-face-1-outer"
+        ]
+      },
+      {
+        "id": "caster2",
+        "label": "脚轮总成 2",
+        "carrier": null,
+        "meshes": [
+          "swivel-collar-2",
+          "caster-fork-2",
+          "caster-axle-2",
+          "silent-tyre-2-inner",
+          "caster-hubcap-2-inner",
+          "caster-hub-inner-face-2-inner",
+          "silent-tyre-2-outer",
+          "caster-hubcap-2-outer",
+          "caster-hub-inner-face-2-outer"
+        ]
+      },
+      {
+        "id": "caster3",
+        "label": "脚轮总成 3",
+        "carrier": null,
+        "meshes": [
+          "swivel-collar-3",
+          "caster-fork-3",
+          "caster-axle-3",
+          "silent-tyre-3-inner",
+          "caster-hubcap-3-inner",
+          "caster-hub-inner-face-3-inner",
+          "silent-tyre-3-outer",
+          "caster-hubcap-3-outer",
+          "caster-hub-inner-face-3-outer"
+        ]
+      },
+      {
+        "id": "caster4",
+        "label": "脚轮总成 4",
+        "carrier": null,
+        "meshes": [
+          "swivel-collar-4",
+          "caster-fork-4",
+          "caster-axle-4",
+          "silent-tyre-4-inner",
+          "caster-hubcap-4-inner",
+          "caster-hub-inner-face-4-inner",
+          "silent-tyre-4-outer",
+          "caster-hubcap-4-outer",
+          "caster-hub-inner-face-4-outer"
+        ]
+      },
+      {
+        "id": "caster5",
+        "label": "脚轮总成 5",
+        "carrier": null,
+        "meshes": [
+          "swivel-collar-5",
+          "caster-fork-5",
+          "caster-axle-5",
+          "silent-tyre-5-inner",
+          "caster-hubcap-5-inner",
+          "caster-hub-inner-face-5-inner",
+          "silent-tyre-5-outer",
+          "caster-hubcap-5-outer",
+          "caster-hub-inner-face-5-outer"
+        ]
+      }
+    ]
+  },
+  "audioMaster": {
+    "seconds": 36,
+    "videoFPS": 24,
+    "videoFrames": 864,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 24,
+    "sampleFrames": 1728000,
+    "tracks": {
+      "music": {
+        "integratedLUFS": -17.46,
+        "truePeakDBTP": -3.54,
+        "loudnessRangeLU": 6.6,
+        "samplePeakDBFS": -3.558,
+        "clippedSamples": 0,
+        "sha256": "8f8ecd575c321389a612e6ddb6e7bc37cafce808fe730a47d3524aa7f11e69b6"
+      },
+      "sfx": {
+        "integratedLUFS": -19.3,
+        "truePeakDBTP": -1.94,
+        "loudnessRangeLU": 9.5,
+        "samplePeakDBFS": -1.95,
+        "clippedSamples": 0,
+        "sha256": "d69156d2554dd21ed2d4e55631d3bc3bc59a021ccfd52c496312e977e5f2e27e"
+      },
+      "mix": {
+        "integratedLUFS": -16.0,
+        "truePeakDBTP": -1.82,
+        "loudnessRangeLU": 6.2,
+        "samplePeakDBFS": -1.85,
+        "clippedSamples": 0,
+        "sha256": "1bb37baa08bb3657454d4f5ce0759842098d421a3a79b84718fa9e10b5e01a99"
+      }
+    },
+    "stemSumMaxErrorLSB": 0,
+    "keyOnsetFirst35msRmsDBFS": {
+      "trigger": -14.46,
+      "snap-a": -13.8,
+      "snap-b": -13.02,
+      "snap-c": -12.76,
+      "match": -14.75,
+      "bridge": -12.03,
+      "release": -13.62,
+      "dock-1": -15.73,
+      "dock-2": -15.0,
+      "dock-3": -14.44,
+      "dock-4": -13.14,
+      "lock": -11.01
+    },
+    "meter": "FFmpeg loudnorm, post-export PCM"
+  },
+  "imageReview": {
+    "reviewedFinalMovieFrames": [
+      22,
+      76,
+      173,
+      198,
+      228,
+      322,
+      388,
+      425,
+      474,
+      515,
+      566,
+      635,
+      687,
+      746,
+      824
+    ],
+    "sources": "Procedural X7 Max exterior and rig, 3D architecture and abstract graphics. No character model, live footage, photos or actor capture enter the scene.",
+    "scope": "Film review and digital exterior trajectories; physical part placement, factory assembly and 1 mm physical comparison unverified."
+  }
+}
