@@ -1,8 +1,8 @@
 {
   "outputs": {
     "Axis-Protocol.mp4": {
-      "sha256": "36b9d9f5395b403e4566466e7163107837d8eb1a3b1bd5251c80b10fad6bf003",
-      "bytes": 76271833,
+      "sha256": "12351ab1f2073cd54988bb1772ec0455685992d3ecf23b89a8f1bb2de67d8e10",
+      "bytes": 75828016,
       "decodedVideoFrames": 864,
       "fps": 24,
       "size": [
@@ -21,8 +21,8 @@
       ]
     },
     "Axis-Protocol-clean.mp4": {
-      "sha256": "2372ad8de1d65209377f61527023118069983ae0fb16e0da17dd46ca9a9f4675",
-      "bytes": 76345274,
+      "sha256": "9be727c687bfd434e4f3a7770677f5ca6bd1162c1170a8b9311efe4251e5671f",
+      "bytes": 75907744,
       "decodedVideoFrames": 864,
       "fps": 24,
       "size": [
@@ -2352,5 +2352,24 @@
     ],
     "sources": "Procedural X7 Max exterior and rig, 3D architecture and abstract graphics. No character model, live footage, photos or actor capture enter the scene.",
     "scope": "Film review and digital exterior trajectories; physical part placement, factory assembly and 1 mm physical comparison unverified."
+  },
+  "masterRevision": {
+    "framesRerenderedInclusive": [
+      497,
+      527
+    ],
+    "revisedBundleSha256": "929329c89ab787c2eafb619f8ca84d362dcc8cd7585ab03751b601cb044956c6",
+    "unmodifiedCompressedVideoPacketsPerWideEdition": 833,
+    "reviewedCameraFrames": [
+      497,
+      505,
+      510,
+      512,
+      515,
+      518,
+      522,
+      526
+    ],
+    "reason": "Adjusted underside fastener camera path to clear the foreground."
   }
 }
